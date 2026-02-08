@@ -1,0 +1,1764 @@
+08:04:04.677 [Debug] 66424: DCK.Station.PartInPosition: stationid 2 0 cameras ready
+08:04:04.677 [Info] 66424: DCK.Station.PartCode 4
+08:04:04.834 [Debug] 66424: DCK.Station.PartInPosition.Up: stationid 2 VIN = 78202680648522
+08:04:04.677 [Info] 66424: DCK.Station.PartCode 4
+08:04:04.834 [Debug] 66424: DCK.Station.PartInPosition.Up: stationid 2 VIN = 78202680648522
+08:04:04.834 [Debug] 66424: DCK.Station.PartInPosition.UP: Stationid 2 Code = 7; Model.ColorGroup= 1
+08:04:04.834 [Debug] 66424: DCK.Station.PartInPosition.Up: stationid 2 Color 7 arrived for model with partcode 4.
+08:04:04.834 [Debug] 66424: Station 2. Model partcode changed 4. 10 Cameras enabled 
+08:04:04.834 [Info] 66424: DCK.Station.PartInPosition: Checking autoShutter for camera id 1...
+08:04:04.834 [Info] 66424: DCK.Station.PartInPosition: AutoShutter for camera Cam 1 cannot be done because of autoshutter for this camera color is not activated
+08:04:04.834 [Info] 66424: DCK.Station.PartInPosition: Checking autoShutter for camera id 2...
+08:04:04.834 [Info] 66424: DCK.Station.PartInPosition: AutoShutter for camera Cam 2 cannot be done because of autoshutter for this camera color is not activated
+08:04:04.834 [Info] 66424: DCK.Station.PartInPosition: Checking autoShutter for camera id 3...
+08:04:04.834 [Info] 66424: DCK.Station.PartInPosition: AutoShutter for camera Cam 3 cannot be done because of autoshutter for this camera color is not activated
+08:04:04.834 [Info] 66424: DCK.Station.PartInPosition: Checking autoShutter for camera id 4...
+08:04:04.834 [Info] 66424: DCK.Station.PartInPosition: AutoShutter for camera Cam 4 cannot be done because of autoshutter for this camera color is not activated
+08:04:04.834 [Info] 66424: DCK.Station.PartInPosition: Checking autoShutter for camera id 5...
+08:04:04.834 [Info] 66424: DCK.Station.PartInPosition: AutoShutter for camera Cam 5 cannot be done because of autoshutter for this camera color is not activated
+08:04:04.834 [Info] 66424: DCK.Station.PartInPosition: Checking autoShutter for camera id 6...
+08:04:04.834 [Info] 66424: DCK.Station.PartInPosition: AutoShutter for camera Cam 6 cannot be done because of autoshutter for this camera color is not activated
+08:04:04.834 [Info] 66424: DCK.Station.PartInPosition: Checking autoShutter for camera id 7...
+08:04:04.834 [Info] 66424: DCK.Station.PartInPosition: AutoShutter for camera Cam 7 cannot be done because of autoshutter for this camera color is not activated
+08:04:04.834 [Info] 66424: DCK.Station.PartInPosition: Checking autoShutter for camera id 8...
+08:04:04.834 [Info] 66424: DCK.Station.PartInPosition: AutoShutter for camera Cam 8 cannot be done because of autoshutter for this camera color is not activated
+08:04:04.834 [Info] 66424: DCK.Station.PartInPosition: Checking autoShutter for camera id 9...
+08:04:04.834 [Info] 66424: DCK.Station.PartInPosition: AutoShutter for camera Cam 9 cannot be done because of autoshutter for this camera color is not activated
+08:04:04.834 [Info] 66424: DCK.Station.PartInPosition: Checking autoShutter for camera id 10...
+08:04:04.834 [Info] 66424: DCK.Station.PartInPosition: AutoShutter for camera Cam 10 cannot be done because of autoshutter for this camera color is not activated
+08:04:04.834 [Info] 66424: TStation.SetState: stationid 2 Scanning Memory 39903 MB Cache 1276
+08:04:04.834 [Debug] 66424: Begin Restart Timer (70 s)
+08:04:04.896 [Debug] 66424: DCK.Station.PartInPosition: Not doing autoshutter
+08:04:04.896 [Debug] 66424: DCK.Station.PartInPosition 2: True
+08:04:04.896 [Info] 66424: TStation.SetEnableAcquisition: True
+08:04:04.896 [Info] 66424: TStation.Initialize: start stationid 2 Scanning Memory 39902 MB Cache 1276
+08:04:04.896 [Debug] 66424: DCK.Process.StationInitialize: Station: 2
+08:04:04.896 [Debug] 66424: DCK.Process.StationInitialize: Station=2 SQI.JOB.DONE=false 06/02/26 08:04:04
+08:04:04.959 [Debug] 66424: DCK.CameraGrab.Enabled 1: True
+08:04:04.959 [Debug] 66424: DCK.CameraGrab.Enabled 2: True
+08:04:04.959 [Debug] 66424: DCK.CameraGrab.Enabled 3: True
+08:04:04.959 [Debug] 66424: DCK.CameraGrab.Enabled 4: True
+08:04:04.959 [Debug] 66424: DCK.CameraGrab.Enabled 5: True
+08:04:04.959 [Debug] 66424: DCK.CameraGrab.Enabled 6: True
+08:04:04.959 [Debug] 66424: DCK.CameraGrab.Enabled 7: True
+08:04:04.959 [Debug] 66424: DCK.CameraGrab.Enabled 8: True
+08:04:04.959 [Debug] 66424: DCK.CameraGrab.Enabled 9: True
+08:04:04.959 [Debug] 66424: DCK.CameraGrab.Enabled 10: True
+08:04:04.959 [Info] 44720: Cam 1 begin initialization. Temperature camera 0,00 sensor 0,00 fpga 0,00 
+08:04:04.959 [Info] 42216: Cam 2 begin initialization. Temperature camera 0,00 sensor 0,00 fpga 0,00 
+08:04:04.959 [Info] 44720: TCameraGrab.SetState: cam 1 Idle to Initializing
+08:04:04.959 [Info] 42216: TCameraGrab.SetState: cam 2 Idle to Initializing
+08:04:04.959 [Info] 42136: Cam 3 begin initialization. Temperature camera 0,00 sensor 0,00 fpga 0,00 
+08:04:04.959 [Info] 42136: TCameraGrab.SetState: cam 3 Idle to Initializing
+08:04:04.959 [Info] 123792: Cam 4 begin initialization. Temperature camera 0,00 sensor 0,00 fpga 0,00 
+08:04:04.959 [Info] 123792: TCameraGrab.SetState: cam 4 Idle to Initializing
+08:04:04.959 [Info] 45820: Cam 5 begin initialization. Temperature camera 0,00 sensor 0,00 fpga 0,00 
+08:04:04.959 [Info] 45820: TCameraGrab.SetState: cam 5 Idle to Initializing
+08:04:04.959 [Info] 129864: Cam 6 begin initialization. Temperature camera 0,00 sensor 0,00 fpga 0,00 
+08:04:04.959 [Info] 129864: TCameraGrab.SetState: cam 6 Idle to Initializing
+08:04:04.959 [Info] 97220: Cam 7 begin initialization. Temperature camera 0,00 sensor 0,00 fpga 0,00 
+08:04:04.959 [Info] 97220: TCameraGrab.SetState: cam 7 Idle to Initializing
+08:04:04.959 [Info] 116316: Cam 8 begin initialization. Temperature camera 0,00 sensor 0,00 fpga 0,00 
+08:04:04.959 [Info] 116316: TCameraGrab.SetState: cam 8 Idle to Initializing
+08:04:04.959 [Info] 41192: Cam 9 begin initialization. Temperature camera 0,00 sensor 0,00 fpga 0,00 
+08:04:04.959 [Info] 41192: TCameraGrab.SetState: cam 9 Idle to Initializing
+08:04:04.959 [Info] 102172: Cam 10 begin initialization. Temperature camera 0,00 sensor 0,00 fpga 0,00 
+08:04:04.959 [Info] 102172: TCameraGrab.SetState: cam 10 Idle to Initializing
+08:04:04.959 [Info] 44720: TCameraGrab.Initialize: Cam 1 Grab = false
+08:04:04.959 [Info] 44720: TCameraGrab.Initialize: Cam 1 Output enabled set to False
+08:04:04.959 [Info] 44720: TCameraGrab.Initialize: Cam 1 datasets.limit 1275 by size
+08:04:04.959 [Info] 44720: Cam 1 exposure set to 1009,00(1009,00) from CameraColor 
+08:04:04.959 [Info] 102172: TCameraGrab.Initialize: Cam 10 Grab = false
+08:04:04.959 [Info] 102172: TCameraGrab.Initialize: Cam 10 Output enabled set to False
+08:04:04.959 [Info] 102172: TCameraGrab.Initialize: Cam 10 datasets.limit 1339 by size
+08:04:04.959 [Info] 123792: TCameraGrab.Initialize: Cam 4 Grab = false
+08:04:04.959 [Info] 123792: TCameraGrab.Initialize: Cam 4 Output enabled set to False
+08:04:04.959 [Info] 123792: TCameraGrab.Initialize: Cam 4 datasets.limit 1237 by size
+08:04:04.959 [Info] 102172: Cam 10 exposure set to 1359,00(1359,00) from CameraColor 
+08:04:04.959 [Info] 42216: TCameraGrab.Initialize: Cam 2 Grab = false
+08:04:04.959 [Info] 42216: TCameraGrab.Initialize: Cam 2 Output enabled set to False
+08:04:04.959 [Info] 42216: TCameraGrab.Initialize: Cam 2 datasets.limit 1381 by size
+08:04:04.959 [Info] 123792: Cam 4 exposure set to 1108,00(1108,00) from CameraColor 
+08:04:04.959 [Info] 129864: TCameraGrab.Initialize: Cam 6 Grab = false
+08:04:04.959 [Info] 129864: TCameraGrab.Initialize: Cam 6 Output enabled set to False
+08:04:04.959 [Info] 129864: TCameraGrab.Initialize: Cam 6 datasets.limit 1404 by size
+08:04:04.959 [Info] 42216: Cam 2 exposure set to 1172,00(1172,00) from CameraColor 
+08:04:04.959 [Info] 116316: TCameraGrab.Initialize: Cam 8 Grab = false
+08:04:04.959 [Info] 116316: TCameraGrab.Initialize: Cam 8 Output enabled set to False
+08:04:04.959 [Info] 116316: TCameraGrab.Initialize: Cam 8 datasets.limit 1505 by size
+08:04:04.959 [Info] 45820: TCameraGrab.Initialize: Cam 5 Grab = false
+08:04:04.959 [Info] 45820: TCameraGrab.Initialize: Cam 5 Output enabled set to False
+08:04:04.959 [Info] 129864: Cam 6 exposure set to 1364,00(1364,00) from CameraColor 
+08:04:04.959 [Info] 45820: TCameraGrab.Initialize: Cam 5 datasets.limit 1369 by size
+08:04:04.959 [Info] 116316: Cam 8 exposure set to 1229,00(1229,00) from CameraColor 
+08:04:04.959 [Info] 41192: TCameraGrab.Initialize: Cam 9 Grab = false
+08:04:04.959 [Info] 41192: TCameraGrab.Initialize: Cam 9 Output enabled set to False
+08:04:04.959 [Info] 41192: TCameraGrab.Initialize: Cam 9 datasets.limit 1470 by size
+08:04:04.959 [Info] 45820: Cam 5 exposure set to 1263,00(1263,00) from CameraColor 
+08:04:04.959 [Info] 42136: TCameraGrab.Initialize: Cam 3 Grab = false
+08:04:04.959 [Info] 42136: TCameraGrab.Initialize: Cam 3 Output enabled set to False
+08:04:04.959 [Info] 42136: TCameraGrab.Initialize: Cam 3 datasets.limit 1434 by size
+08:04:04.959 [Info] 41192: Cam 9 exposure set to 1083,00(1083,00) from CameraColor 
+08:04:04.959 [Info] 44720: TGenICam.SetFrameRate: Camera uid:2_CAM1_1LL Framerate = 0,00
+08:04:04.959 [Info] 44720: Cam 1 Blacklevelraw set to 1(1) from CameraColor
+08:04:04.959 [Info] 42136: Cam 3 exposure set to 1219,00(1219,00) from CameraColor 
+08:04:04.959 [Info] 102172: TGenICam.SetFrameRate: Camera uid:2_CAM10_6LR Framerate = 0,00
+08:04:04.959 [Info] 102172: Cam 10 Blacklevelraw set to 1(1) from CameraColor
+08:04:04.959 [Info] 123792: TGenICam.SetFrameRate: Camera uid:2_CAM4_4LL Framerate = 0,00
+08:04:04.959 [Info] 123792: Cam 4 Blacklevelraw set to 1(1) from CameraColor
+08:04:04.959 [Info] 44720: Cam 1 Gain set to 1(1) from CameraGrab
+08:04:04.959 [Info] 42216: TGenICam.SetFrameRate: Camera uid:2_CAM2_2LL Framerate = 0,00
+08:04:04.959 [Info] 42216: Cam 2 Blacklevelraw set to 1(1) from CameraColor
+08:04:04.959 [Info] 129864: TGenICam.SetFrameRate: Camera uid:2_CAM6_2LR Framerate = 0,00
+08:04:04.959 [Info] 129864: Cam 6 Blacklevelraw set to 1(1) from CameraColor
+08:04:04.959 [Info] 102172: Cam 10 Gain set to 1(1) from CameraGrab
+08:04:04.959 [Info] 116316: TGenICam.SetFrameRate: Camera uid:2_CAM8_4LR Framerate = 0,00
+08:04:04.959 [Info] 116316: Cam 8 Blacklevelraw set to 1(1) from CameraColor
+08:04:04.959 [Info] 123792: Cam 4 Gain set to 1(1) from CameraGrab
+08:04:04.959 [Info] 45820: TGenICam.SetFrameRate: Camera uid:2_CAM5_5LL Framerate = 0,00
+08:04:04.959 [Info] 45820: Cam 5 Blacklevelraw set to 1(1) from CameraColor
+08:04:04.959 [Info] 41192: TGenICam.SetFrameRate: Camera uid:2_CAM9_5LR Framerate = 0,00
+08:04:04.959 [Info] 41192: Cam 9 Blacklevelraw set to 1(1) from CameraColor
+08:04:04.959 [Info] 44720: Cam 1 DigitalGain set to 39(39) from CameraGrab
+08:04:04.959 [Info] 42216: Cam 2 Gain set to 1(1) from CameraGrab
+08:04:04.959 [Info] 42136: TGenICam.SetFrameRate: Camera uid:2_CAM3_3LL Framerate = 0,00
+08:04:04.959 [Info] 42136: Cam 3 Blacklevelraw set to 1(1) from CameraColor
+08:04:04.959 [Info] 129864: Cam 6 Gain set to 1(1) from CameraGrab
+08:04:04.959 [Info] 102172: Cam 10 DigitalGain set to 39(39) from CameraGrab
+08:04:04.959 [Info] 116316: Cam 8 Gain set to 1(1) from CameraGrab
+08:04:04.959 [Info] 44720: Cam 1 setting grab
+08:04:04.959 [Info] 44720: Cam 1 preparing consumer thread
+08:04:04.959 [Info] 44720: TCameraGrab.SetState: cam 1 Initializing to Initialized
+08:04:04.959 [Info] 44720: Cam 1 initialized
+08:04:04.959 [Info] 123792: Cam 4 DigitalGain set to 39(39) from CameraGrab
+08:04:04.959 [Info] 22904: manto grab 1 clearing
+08:04:04.959 [Info] 22904: manto grab 1 clear
+08:04:04.959 [Info] 45820: Cam 5 Gain set to 1(1) from CameraGrab
+08:04:04.959 [Info] 13728: TCameraGrabThread.Execute: PylonStreamGrabberRegisterBuffer camera uid:2_CAM1_1LL CallbackHandle 0
+08:04:04.959 [Info] 13728: TCameraGrabThread.Execute: camera uid:2_CAM1_1LL FBuffersHandle length = 60
+08:04:04.959 [Info] 102172: Cam 10 setting grab
+08:04:04.959 [Info] 102172: Cam 10 preparing consumer thread
+08:04:04.959 [Info] 102172: TCameraGrab.SetState: cam 10 Initializing to Initialized
+08:04:04.959 [Info] 102172: Cam 10 initialized
+08:04:04.959 [Info] 59824: manto grab 10 clearing
+08:04:04.959 [Info] 42216: Cam 2 DigitalGain set to 39(39) from CameraGrab
+08:04:04.959 [Info] 59824: manto grab 10 clear
+08:04:04.959 [Info] 75000: TCameraGrabThread.Execute: PylonStreamGrabberRegisterBuffer camera uid:2_CAM10_6LR CallbackHandle 0
+08:04:04.959 [Info] 75000: TCameraGrabThread.Execute: camera uid:2_CAM10_6LR FBuffersHandle length = 60
+08:04:04.959 [Info] 41192: Cam 9 Gain set to 1(1) from CameraGrab
+08:04:04.959 [Info] 13728: TCameraGrabThread.Execute: PylonStreamGrabberGetWaitObject camera uid:2_CAM1_1LL 
+08:04:04.959 [Info] 13728: TCameraGrabThread.Execute: PylonDeviceGetNumStreamGrabberChannels camera uid:2_CAM1_1LL 1 
+08:04:04.959 [Info] 42136: Cam 3 Gain set to 1(1) from CameraGrab
+08:04:04.974 [Info] 123792: Cam 4 setting grab
+08:04:04.974 [Info] 123792: Cam 4 preparing consumer thread
+08:04:04.974 [Info] 123792: TCameraGrab.SetState: cam 4 Initializing to Initialized
+08:04:04.974 [Info] 123792: Cam 4 initialized
+08:04:04.974 [Info] 116972: manto grab 4 clearing
+08:04:04.974 [Info] 65184: TCameraGrabThread.Execute: PylonStreamGrabberRegisterBuffer camera uid:2_CAM4_4LL CallbackHandle 0
+08:04:04.974 [Info] 65184: TCameraGrabThread.Execute: camera uid:2_CAM4_4LL FBuffersHandle length = 60
+08:04:04.974 [Info] 116972: manto grab 4 clear
+08:04:04.974 [Info] 129864: Cam 6 DigitalGain set to 39(39) from CameraGrab
+08:04:04.974 [Info] 116316: Cam 8 DigitalGain set to 39(39) from CameraGrab
+08:04:04.974 [Info] 42216: Cam 2 setting grab
+08:04:04.974 [Info] 42216: Cam 2 preparing consumer thread
+08:04:04.974 [Info] 42216: TCameraGrab.SetState: cam 2 Initializing to Initialized
+08:04:04.974 [Info] 42216: Cam 2 initialized
+08:04:04.974 [Info] 39016: manto grab 2 clearing
+08:04:04.974 [Info] 104968: TCameraGrabThread.Execute: PylonStreamGrabberRegisterBuffer camera uid:2_CAM2_2LL CallbackHandle 0
+08:04:04.974 [Info] 104968: TCameraGrabThread.Execute: camera uid:2_CAM2_2LL FBuffersHandle length = 60
+08:04:04.974 [Info] 97220: TCameraGrab.Initialize: Cam 7 Grab = false
+08:04:04.974 [Info] 39016: manto grab 2 clear
+08:04:04.974 [Info] 97220: TCameraGrab.Initialize: Cam 7 Output enabled set to False
+08:04:04.974 [Info] 97220: TCameraGrab.Initialize: Cam 7 datasets.limit 1505 by size
+08:04:04.974 [Info] 45820: Cam 5 DigitalGain set to 39(39) from CameraGrab
+08:04:04.974 [Info] 129864: Cam 6 setting grab
+08:04:04.974 [Info] 129864: Cam 6 preparing consumer thread
+08:04:04.974 [Info] 116316: Cam 8 setting grab
+08:04:04.974 [Info] 129864: TCameraGrab.SetState: cam 6 Initializing to Initialized
+08:04:04.974 [Info] 129864: Cam 6 initialized
+08:04:04.974 [Info] 5820: manto grab 6 clearing
+08:04:04.974 [Info] 94620: TCameraGrabThread.Execute: PylonStreamGrabberRegisterBuffer camera uid:2_CAM6_2LR CallbackHandle 0
+08:04:04.974 [Info] 94620: TCameraGrabThread.Execute: camera uid:2_CAM6_2LR FBuffersHandle length = 60
+08:04:04.974 [Info] 5820: manto grab 6 clear
+08:04:04.974 [Info] 116316: Cam 8 preparing consumer thread
+08:04:04.974 [Info] 116316: TCameraGrab.SetState: cam 8 Initializing to Initialized
+08:04:04.974 [Info] 116316: Cam 8 initialized
+08:04:04.974 [Info] 16572: manto grab 8 clearing
+08:04:04.974 [Info] 16572: manto grab 8 clear
+08:04:04.974 [Info] 41192: Cam 9 DigitalGain set to 39(39) from CameraGrab
+08:04:04.974 [Info] 31608: TCameraGrabThread.Execute: PylonStreamGrabberRegisterBuffer camera uid:2_CAM8_4LR CallbackHandle 0
+08:04:04.974 [Info] 31608: TCameraGrabThread.Execute: camera uid:2_CAM8_4LR FBuffersHandle length = 60
+08:04:04.974 [Info] 97220: Cam 7 exposure set to 1179,00(1179,00) from CameraColor 
+08:04:04.974 [Info] 42136: Cam 3 DigitalGain set to 39(39) from CameraGrab
+08:04:04.974 [Info] 45820: Cam 5 setting grab
+08:04:04.974 [Info] 45820: Cam 5 preparing consumer thread
+08:04:04.974 [Info] 45820: TCameraGrab.SetState: cam 5 Initializing to Initialized
+08:04:04.974 [Info] 45820: Cam 5 initialized
+08:04:04.974 [Info] 120980: manto grab 5 clearing
+08:04:04.974 [Info] 12780: TCameraGrabThread.Execute: PylonStreamGrabberRegisterBuffer camera uid:2_CAM5_5LL CallbackHandle 0
+08:04:04.974 [Info] 12780: TCameraGrabThread.Execute: camera uid:2_CAM5_5LL FBuffersHandle length = 60
+08:04:04.974 [Info] 120980: manto grab 5 clear
+08:04:04.974 [Info] 41192: Cam 9 setting grab
+08:04:04.974 [Info] 41192: Cam 9 preparing consumer thread
+08:04:04.974 [Info] 41192: TCameraGrab.SetState: cam 9 Initializing to Initialized
+08:04:04.974 [Info] 41192: Cam 9 initialized
+08:04:04.974 [Info] 87704: manto grab 9 clearing
+08:04:04.974 [Info] 40412: TCameraGrabThread.Execute: PylonStreamGrabberRegisterBuffer camera uid:2_CAM9_5LR CallbackHandle 0
+08:04:04.974 [Info] 40412: TCameraGrabThread.Execute: camera uid:2_CAM9_5LR FBuffersHandle length = 60
+08:04:04.974 [Info] 87704: manto grab 9 clear
+08:04:04.974 [Info] 42136: Cam 3 setting grab
+08:04:04.974 [Info] 42136: Cam 3 preparing consumer thread
+08:04:04.974 [Info] 42136: TCameraGrab.SetState: cam 3 Initializing to Initialized
+08:04:04.974 [Info] 42136: Cam 3 initialized
+08:04:04.974 [Info] 111628: manto grab 3 clearing
+08:04:04.974 [Info] 45404: TCameraGrabThread.Execute: PylonStreamGrabberRegisterBuffer camera uid:2_CAM3_3LL CallbackHandle 0
+08:04:04.974 [Info] 45404: TCameraGrabThread.Execute: camera uid:2_CAM3_3LL FBuffersHandle length = 60
+08:04:04.974 [Info] 111628: manto grab 3 clear
+08:04:04.974 [Info] 97220: TGenICam.SetFrameRate: Camera uid:2_CAM7_3LR Framerate = 0,00
+08:04:04.974 [Info] 97220: Cam 7 Blacklevelraw set to 1(1) from CameraColor
+08:04:04.974 [Info] 97220: Cam 7 Gain set to 1(1) from CameraGrab
+08:04:04.974 [Info] 13728: TCameraGrabThread.Execute: PylonDeviceGetNodeMap camera uid:2_CAM1_1LL
+08:04:04.974 [Info] 13728: TCameraGrabThread.Execute: GenApiNodeMapGetNode camera uid:2_CAM1_1LL
+08:04:04.974 [Info] 13728: TCameraGrabThread.Execute: PylonWaitObjectsCreate camera uid:2_CAM1_1LL
+08:04:04.974 [Info] 13728: TCameraGrabThread.Execute: PylonWaitObjectsAdd camera uid:2_CAM1_1LL
+08:04:04.974 [Info] 97220: Cam 7 DigitalGain set to 39(39) from CameraGrab
+08:04:04.974 [Info] 13728: TCameraGrabThread.Execute: AcquisitionStart camera uid:2_CAM1_1LL
+08:04:04.974 [Info] 97220: Cam 7 setting grab
+08:04:04.974 [Info] 97220: Cam 7 preparing consumer thread
+08:04:04.974 [Info] 97220: TCameraGrab.SetState: cam 7 Initializing to Initialized
+08:04:04.974 [Info] 97220: Cam 7 initialized
+08:04:04.974 [Info] 15276: TCameraGrabThread.Execute: PylonStreamGrabberRegisterBuffer camera uid:2_CAM7_3LR CallbackHandle 0
+08:04:04.974 [Info] 31584: manto grab 7 clearing
+08:04:04.974 [Info] 15276: TCameraGrabThread.Execute: camera uid:2_CAM7_3LR FBuffersHandle length = 60
+08:04:04.974 [Info] 31584: manto grab 7 clear
+08:04:04.974 [Info] 75000: TCameraGrabThread.Execute: PylonStreamGrabberGetWaitObject camera uid:2_CAM10_6LR 
+08:04:04.974 [Info] 75000: TCameraGrabThread.Execute: PylonDeviceGetNumStreamGrabberChannels camera uid:2_CAM10_6LR 1 
+08:04:04.990 [Info] 65184: TCameraGrabThread.Execute: PylonStreamGrabberGetWaitObject camera uid:2_CAM4_4LL 
+08:04:04.990 [Info] 65184: TCameraGrabThread.Execute: PylonDeviceGetNumStreamGrabberChannels camera uid:2_CAM4_4LL 1 
+08:04:04.990 [Info] 104968: TCameraGrabThread.Execute: PylonStreamGrabberGetWaitObject camera uid:2_CAM2_2LL 
+08:04:04.990 [Info] 104968: TCameraGrabThread.Execute: PylonDeviceGetNumStreamGrabberChannels camera uid:2_CAM2_2LL 1 
+08:04:04.990 [Info] 94620: TCameraGrabThread.Execute: PylonStreamGrabberGetWaitObject camera uid:2_CAM6_2LR 
+08:04:04.990 [Info] 94620: TCameraGrabThread.Execute: PylonDeviceGetNumStreamGrabberChannels camera uid:2_CAM6_2LR 1 
+08:04:04.990 [Info] 31608: TCameraGrabThread.Execute: PylonStreamGrabberGetWaitObject camera uid:2_CAM8_4LR 
+08:04:04.990 [Info] 31608: TCameraGrabThread.Execute: PylonDeviceGetNumStreamGrabberChannels camera uid:2_CAM8_4LR 1 
+08:04:05.006 [Info] 12780: TCameraGrabThread.Execute: PylonStreamGrabberGetWaitObject camera uid:2_CAM5_5LL 
+08:04:05.006 [Info] 12780: TCameraGrabThread.Execute: PylonDeviceGetNumStreamGrabberChannels camera uid:2_CAM5_5LL 1 
+08:04:05.006 [Info] 40412: TCameraGrabThread.Execute: PylonStreamGrabberGetWaitObject camera uid:2_CAM9_5LR 
+08:04:05.006 [Info] 40412: TCameraGrabThread.Execute: PylonDeviceGetNumStreamGrabberChannels camera uid:2_CAM9_5LR 1 
+08:04:05.006 [Info] 45404: TCameraGrabThread.Execute: PylonStreamGrabberGetWaitObject camera uid:2_CAM3_3LL 
+08:04:05.006 [Info] 45404: TCameraGrabThread.Execute: PylonDeviceGetNumStreamGrabberChannels camera uid:2_CAM3_3LL 1 
+08:04:05.006 [Info] 15276: TCameraGrabThread.Execute: PylonStreamGrabberGetWaitObject camera uid:2_CAM7_3LR 
+08:04:05.006 [Info] 15276: TCameraGrabThread.Execute: PylonDeviceGetNumStreamGrabberChannels camera uid:2_CAM7_3LR 1 
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 1 enter grabbing=True
+08:04:05.021 [Info] 66424: TCamera.SetGrabbing: cam Cam 1 -> True. Enable Acquisition = True
+08:04:05.021 [Info] 66424: TCamera.SetState: cam Cam 1. Ignore False
+08:04:05.021 [Info] 66424: TCameraGrab.SetState: cam 1 Initialized to Capturing
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 1 LockGrabbing enter
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: found Camera 2 Ignore = True
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: All cameras grabbing := False
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 1 LockGrabbing exit
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 1 grabbing=True
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 2 enter grabbing=True
+08:04:05.021 [Info] 66424: TCamera.SetGrabbing: cam Cam 2 -> True. Enable Acquisition = True
+08:04:05.021 [Info] 66424: TCamera.SetState: cam Cam 2. Ignore False
+08:04:05.021 [Info] 66424: TCameraGrab.SetState: cam 2 Initialized to Capturing
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 2 LockGrabbing enter
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: found Camera 3 Ignore = True
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: All cameras grabbing := False
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 2 LockGrabbing exit
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 2 grabbing=True
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 3 enter grabbing=True
+08:04:05.021 [Info] 66424: TCamera.SetGrabbing: cam Cam 3 -> True. Enable Acquisition = True
+08:04:05.021 [Info] 66424: TCamera.SetState: cam Cam 3. Ignore False
+08:04:05.021 [Info] 66424: TCameraGrab.SetState: cam 3 Initialized to Capturing
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 3 LockGrabbing enter
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: found Camera 4 Ignore = True
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: All cameras grabbing := False
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 3 LockGrabbing exit
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 3 grabbing=True
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 4 enter grabbing=True
+08:04:05.021 [Info] 66424: TCamera.SetGrabbing: cam Cam 4 -> True. Enable Acquisition = True
+08:04:05.021 [Info] 66424: TCamera.SetState: cam Cam 4. Ignore False
+08:04:05.021 [Info] 66424: TCameraGrab.SetState: cam 4 Initialized to Capturing
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 4 LockGrabbing enter
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: found Camera 5 Ignore = True
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: All cameras grabbing := False
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 4 LockGrabbing exit
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 4 grabbing=True
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 5 enter grabbing=True
+08:04:05.021 [Info] 66424: TCamera.SetGrabbing: cam Cam 5 -> True. Enable Acquisition = True
+08:04:05.021 [Info] 66424: TCamera.SetState: cam Cam 5. Ignore False
+08:04:05.021 [Info] 66424: TCameraGrab.SetState: cam 5 Initialized to Capturing
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 5 LockGrabbing enter
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: found Camera 6 Ignore = True
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: All cameras grabbing := False
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 5 LockGrabbing exit
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 5 grabbing=True
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 6 enter grabbing=True
+08:04:05.021 [Info] 66424: TCamera.SetGrabbing: cam Cam 6 -> True. Enable Acquisition = True
+08:04:05.021 [Info] 66424: TCamera.SetState: cam Cam 6. Ignore False
+08:04:05.021 [Info] 66424: TCameraGrab.SetState: cam 6 Initialized to Capturing
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 6 LockGrabbing enter
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: found Camera 7 Ignore = True
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: All cameras grabbing := False
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 6 LockGrabbing exit
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 6 grabbing=True
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 7 enter grabbing=True
+08:04:05.021 [Info] 66424: TCamera.SetGrabbing: cam Cam 7 -> True. Enable Acquisition = True
+08:04:05.021 [Info] 66424: TCamera.SetState: cam Cam 7. Ignore False
+08:04:05.021 [Info] 66424: TCameraGrab.SetState: cam 7 Initialized to Capturing
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 7 LockGrabbing enter
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: found Camera 8 Ignore = True
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: All cameras grabbing := False
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 7 LockGrabbing exit
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 7 grabbing=True
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 8 enter grabbing=True
+08:04:05.021 [Info] 66424: TCamera.SetGrabbing: cam Cam 8 -> True. Enable Acquisition = True
+08:04:05.021 [Info] 66424: TCamera.SetState: cam Cam 8. Ignore False
+08:04:05.021 [Info] 66424: TCameraGrab.SetState: cam 8 Initialized to Capturing
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 8 LockGrabbing enter
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: found Camera 9 Ignore = True
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: All cameras grabbing := False
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 8 LockGrabbing exit
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 8 grabbing=True
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 9 enter grabbing=True
+08:04:05.021 [Info] 66424: TCamera.SetGrabbing: cam Cam 9 -> True. Enable Acquisition = True
+08:04:05.021 [Info] 66424: TCamera.SetState: cam Cam 9. Ignore False
+08:04:05.021 [Info] 66424: TCameraGrab.SetState: cam 9 Initialized to Capturing
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 9 LockGrabbing enter
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: found Camera 10 Ignore = True
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: All cameras grabbing := False
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 9 LockGrabbing exit
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 9 grabbing=True
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 10 enter grabbing=True
+08:04:05.021 [Info] 66424: TCamera.SetGrabbing: cam Cam 10 -> True. Enable Acquisition = True
+08:04:05.021 [Info] 66424: TCamera.SetState: cam Cam 10. Ignore False
+08:04:05.021 [Info] 66424: TCameraGrab.SetState: cam 10 Initialized to Capturing
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 10 LockGrabbing enter
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: All cameras grabbing := True
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 10 LockGrabbing exit
+08:04:05.021 [Info] 66424: TCameraGrab.SetGrabbing: Camid 10 grabbing=True
+08:04:05.037 [Info] 75000: TCameraGrabThread.Execute: PylonDeviceGetNodeMap camera uid:2_CAM10_6LR
+08:04:05.037 [Info] 75000: TCameraGrabThread.Execute: GenApiNodeMapGetNode camera uid:2_CAM10_6LR
+08:04:05.037 [Info] 75000: TCameraGrabThread.Execute: PylonWaitObjectsCreate camera uid:2_CAM10_6LR
+08:04:05.037 [Info] 75000: TCameraGrabThread.Execute: PylonWaitObjectsAdd camera uid:2_CAM10_6LR
+08:04:05.037 [Info] 75000: TCameraGrabThread.Execute: AcquisitionStart camera uid:2_CAM10_6LR
+08:04:05.052 [Info] 65184: TCameraGrabThread.Execute: PylonDeviceGetNodeMap camera uid:2_CAM4_4LL
+08:04:05.052 [Info] 65184: TCameraGrabThread.Execute: GenApiNodeMapGetNode camera uid:2_CAM4_4LL
+08:04:05.052 [Info] 65184: TCameraGrabThread.Execute: PylonWaitObjectsCreate camera uid:2_CAM4_4LL
+08:04:05.052 [Info] 65184: TCameraGrabThread.Execute: PylonWaitObjectsAdd camera uid:2_CAM4_4LL
+08:04:05.052 [Info] 65184: TCameraGrabThread.Execute: AcquisitionStart camera uid:2_CAM4_4LL
+08:04:05.068 [Info] 104968: TCameraGrabThread.Execute: PylonDeviceGetNodeMap camera uid:2_CAM2_2LL
+08:04:05.068 [Info] 104968: TCameraGrabThread.Execute: GenApiNodeMapGetNode camera uid:2_CAM2_2LL
+08:04:05.068 [Info] 104968: TCameraGrabThread.Execute: PylonWaitObjectsCreate camera uid:2_CAM2_2LL
+08:04:05.068 [Info] 104968: TCameraGrabThread.Execute: PylonWaitObjectsAdd camera uid:2_CAM2_2LL
+08:04:05.068 [Info] 104968: TCameraGrabThread.Execute: AcquisitionStart camera uid:2_CAM2_2LL
+08:04:05.084 [Info] 94620: TCameraGrabThread.Execute: PylonDeviceGetNodeMap camera uid:2_CAM6_2LR
+08:04:05.084 [Info] 94620: TCameraGrabThread.Execute: GenApiNodeMapGetNode camera uid:2_CAM6_2LR
+08:04:05.084 [Info] 94620: TCameraGrabThread.Execute: PylonWaitObjectsCreate camera uid:2_CAM6_2LR
+08:04:05.084 [Info] 94620: TCameraGrabThread.Execute: PylonWaitObjectsAdd camera uid:2_CAM6_2LR
+08:04:05.084 [Info] 94620: TCameraGrabThread.Execute: AcquisitionStart camera uid:2_CAM6_2LR
+08:04:05.099 [Info] 31608: TCameraGrabThread.Execute: PylonDeviceGetNodeMap camera uid:2_CAM8_4LR
+08:04:05.099 [Info] 31608: TCameraGrabThread.Execute: GenApiNodeMapGetNode camera uid:2_CAM8_4LR
+08:04:05.099 [Info] 31608: TCameraGrabThread.Execute: PylonWaitObjectsCreate camera uid:2_CAM8_4LR
+08:04:05.099 [Info] 31608: TCameraGrabThread.Execute: PylonWaitObjectsAdd camera uid:2_CAM8_4LR
+08:04:05.099 [Info] 31608: TCameraGrabThread.Execute: AcquisitionStart camera uid:2_CAM8_4LR
+08:04:05.115 [Info] 12780: TCameraGrabThread.Execute: PylonDeviceGetNodeMap camera uid:2_CAM5_5LL
+08:04:05.115 [Info] 12780: TCameraGrabThread.Execute: GenApiNodeMapGetNode camera uid:2_CAM5_5LL
+08:04:05.115 [Info] 12780: TCameraGrabThread.Execute: PylonWaitObjectsCreate camera uid:2_CAM5_5LL
+08:04:05.115 [Info] 12780: TCameraGrabThread.Execute: PylonWaitObjectsAdd camera uid:2_CAM5_5LL
+08:04:05.115 [Info] 12780: TCameraGrabThread.Execute: AcquisitionStart camera uid:2_CAM5_5LL
+08:04:05.130 [Info] 40412: TCameraGrabThread.Execute: PylonDeviceGetNodeMap camera uid:2_CAM9_5LR
+08:04:05.130 [Info] 40412: TCameraGrabThread.Execute: GenApiNodeMapGetNode camera uid:2_CAM9_5LR
+08:04:05.130 [Info] 40412: TCameraGrabThread.Execute: PylonWaitObjectsCreate camera uid:2_CAM9_5LR
+08:04:05.130 [Info] 40412: TCameraGrabThread.Execute: PylonWaitObjectsAdd camera uid:2_CAM9_5LR
+08:04:05.130 [Info] 40412: TCameraGrabThread.Execute: AcquisitionStart camera uid:2_CAM9_5LR
+08:04:05.146 [Info] 45404: TCameraGrabThread.Execute: PylonDeviceGetNodeMap camera uid:2_CAM3_3LL
+08:04:05.146 [Info] 45404: TCameraGrabThread.Execute: GenApiNodeMapGetNode camera uid:2_CAM3_3LL
+08:04:05.146 [Info] 45404: TCameraGrabThread.Execute: PylonWaitObjectsCreate camera uid:2_CAM3_3LL
+08:04:05.146 [Info] 45404: TCameraGrabThread.Execute: PylonWaitObjectsAdd camera uid:2_CAM3_3LL
+08:04:05.146 [Info] 45404: TCameraGrabThread.Execute: AcquisitionStart camera uid:2_CAM3_3LL
+08:04:05.162 [Info] 15276: TCameraGrabThread.Execute: PylonDeviceGetNodeMap camera uid:2_CAM7_3LR
+08:04:05.162 [Info] 15276: TCameraGrabThread.Execute: GenApiNodeMapGetNode camera uid:2_CAM7_3LR
+08:04:05.162 [Info] 15276: TCameraGrabThread.Execute: PylonWaitObjectsCreate camera uid:2_CAM7_3LR
+08:04:05.162 [Info] 15276: TCameraGrabThread.Execute: PylonWaitObjectsAdd camera uid:2_CAM7_3LR
+08:04:05.162 [Info] 15276: TCameraGrabThread.Execute: AcquisitionStart camera uid:2_CAM7_3LR
+08:04:07.489 [Debug] 40412: DCK.Camera.DoSnapped: camera Cam 9 doSnapped Ready. 1/10 cameras ready
+08:04:07.489 [Debug] 40412: DCK.Camera.DoSnapped: camera Cam 9 acquisition begin. FrameCount=0 (1).
+08:04:07.489 [Info] 40412: TStation.SetFirstCaptureStarts: stationid 2
+08:04:07.489 [Debug] 65184: DCK.Camera.DoSnapped: camera Cam 4 doSnapped Ready. 2/10 cameras ready
+08:04:07.489 [Debug] 65184: DCK.Camera.DoSnapped: camera Cam 4 acquisition begin. FrameCount=0 (1).
+08:04:07.489 [Debug] 15276: DCK.Camera.DoSnapped: camera Cam 7 doSnapped Ready. 3/10 cameras ready
+08:04:07.489 [Debug] 15276: DCK.Camera.DoSnapped: camera Cam 7 acquisition begin. FrameCount=0 (1).
+08:04:07.489 [Debug] 13728: DCK.Camera.DoSnapped: camera Cam 1 doSnapped Ready. 4/10 cameras ready
+08:04:07.489 [Debug] 13728: DCK.Camera.DoSnapped: camera Cam 1 acquisition begin. FrameCount=0 (1).
+08:04:07.489 [Debug] 31608: DCK.Camera.DoSnapped: camera Cam 8 doSnapped Ready. 5/10 cameras ready
+08:04:07.489 [Debug] 31608: DCK.Camera.DoSnapped: camera Cam 8 acquisition begin. FrameCount=0 (1).
+08:04:07.489 [Info] 65184: TCamera.DoSnapped: Camera Cam 4 frame 0
+08:04:07.489 [Debug] 12780: DCK.Camera.DoSnapped: camera Cam 5 doSnapped Ready. 6/10 cameras ready
+08:04:07.489 [Debug] 12780: DCK.Camera.DoSnapped: camera Cam 5 acquisition begin. FrameCount=0 (1).
+08:04:07.489 [Info] 13728: TCamera.DoSnapped: Camera Cam 1 frame 0
+08:04:07.489 [Info] 15276: TCamera.DoSnapped: Camera Cam 7 frame 0
+08:04:07.489 [Debug] 45404: DCK.Camera.DoSnapped: camera Cam 3 doSnapped Ready. 8/10 cameras ready
+08:04:07.489 [Debug] 104968: DCK.Camera.DoSnapped: camera Cam 2 doSnapped Ready. 7/10 cameras ready
+08:04:07.489 [Debug] 45404: DCK.Camera.DoSnapped: camera Cam 3 acquisition begin. FrameCount=0 (1).
+08:04:07.489 [Debug] 104968: DCK.Camera.DoSnapped: camera Cam 2 acquisition begin. FrameCount=0 (1).
+08:04:07.489 [Info] 31608: TCamera.DoSnapped: Camera Cam 8 frame 0
+08:04:07.489 [Debug] 75000: DCK.Camera.DoSnapped: camera Cam 10 doSnapped Ready. 9/10 cameras ready
+08:04:07.489 [Debug] 75000: DCK.Camera.DoSnapped: camera Cam 10 acquisition begin. FrameCount=0 (1).
+08:04:07.489 [Info] 12780: TCamera.DoSnapped: Camera Cam 5 frame 0
+08:04:07.489 [Debug] 28280: TCameraGrabMantoThread.Mantizer: begin camera Cam 4 mantizer thread 28280 kind BlobClearOnline(0 to 1236)
+08:04:07.489 [Debug] 110256: TCameraGrabMantoThread.Mantizer: begin camera Cam 7 mantizer thread 110256 kind BlobClearOnline(0 to 1504)
+08:04:07.489 [Debug] 76304: TCameraGrabMantoThread.Mantizer: begin camera Cam 1 mantizer thread 76304 kind BlobClearOnline(0 to 1274)
+08:04:07.489 [Info] 104968: TCamera.DoSnapped: Camera Cam 2 frame 0
+08:04:07.489 [Info] 45404: TCamera.DoSnapped: Camera Cam 3 frame 0
+08:04:07.489 [Info] 75000: TCamera.DoSnapped: Camera Cam 10 frame 0
+08:04:07.489 [Debug] 82940: TCameraGrabMantoThread.Mantizer: begin camera Cam 8 mantizer thread 82940 kind BlobClearOnline(0 to 1504)
+08:04:07.489 [Debug] 55580: TCameraGrabMantoThread.Mantizer: begin camera Cam 5 mantizer thread 55580 kind BlobClearOnline(0 to 1368)
+08:04:07.489 [Debug] 57520: TCameraGrabMantoThread.Mantizer: begin camera Cam 3 mantizer thread 57520 kind BlobClearOnline(0 to 1433)
+08:04:07.489 [Debug] 114520: TCameraGrabMantoThread.Mantizer: begin camera Cam 2 mantizer thread 114520 kind BlobClearOnline(0 to 1380)
+08:04:07.489 [Info] 116972: DCK.TCameraGrabMantoThread.Execute camera 4 model assigned Tiguan L
+08:04:07.489 [Info] 116972: DCK.TCameraGrabMantoThread.Execute camera 4 kind assigned BlobClearOnline
+08:04:07.489 [Info] 116972: TCameraGrabMantoThread.Process.cgmkBlobClearOnline: Calibration camera id 4 first frame 0
+08:04:07.489 [Info] 22904: DCK.TCameraGrabMantoThread.Execute camera 1 model assigned Tiguan L
+08:04:07.489 [Debug] 39852: TCameraGrabMantoThread.Mantizer: begin camera Cam 10 mantizer thread 39852 kind BlobClearOnline(0 to 1338)
+08:04:07.489 [Info] 22904: DCK.TCameraGrabMantoThread.Execute camera 1 kind assigned BlobClearOnline
+08:04:07.489 [Info] 31584: DCK.TCameraGrabMantoThread.Execute camera 7 model assigned Tiguan L
+08:04:07.489 [Info] 31584: DCK.TCameraGrabMantoThread.Execute camera 7 kind assigned BlobClearOnline
+08:04:07.489 [Info] 22904: TCameraGrabMantoThread.Process.cgmkBlobClearOnline: Calibration camera id 1 first frame 0
+08:04:07.489 [Info] 31584: TCameraGrabMantoThread.Process.cgmkBlobClearOnline: Calibration camera id 7 first frame 0
+08:04:07.489 [Info] 16572: DCK.TCameraGrabMantoThread.Execute camera 8 model assigned Tiguan L
+08:04:07.489 [Info] 16572: DCK.TCameraGrabMantoThread.Execute camera 8 kind assigned BlobClearOnline
+08:04:07.489 [Info] 16572: TCameraGrabMantoThread.Process.cgmkBlobClearOnline: Calibration camera id 8 first frame 0
+08:04:07.489 [Info] 120980: DCK.TCameraGrabMantoThread.Execute camera 5 model assigned Tiguan L
+08:04:07.489 [Info] 120980: DCK.TCameraGrabMantoThread.Execute camera 5 kind assigned BlobClearOnline
+08:04:07.489 [Info] 120980: TCameraGrabMantoThread.Process.cgmkBlobClearOnline: Calibration camera id 5 first frame 0
+08:04:07.489 [Info] 111628: DCK.TCameraGrabMantoThread.Execute camera 3 model assigned Tiguan L
+08:04:07.489 [Info] 111628: DCK.TCameraGrabMantoThread.Execute camera 3 kind assigned BlobClearOnline
+08:04:07.489 [Info] 111628: TCameraGrabMantoThread.Process.cgmkBlobClearOnline: Calibration camera id 3 first frame 0
+08:04:07.489 [Info] 39016: DCK.TCameraGrabMantoThread.Execute camera 2 model assigned Tiguan L
+08:04:07.489 [Info] 39016: DCK.TCameraGrabMantoThread.Execute camera 2 kind assigned BlobClearOnline
+08:04:07.489 [Info] 59824: DCK.TCameraGrabMantoThread.Execute camera 10 model assigned Tiguan L
+08:04:07.489 [Debug] 94620: DCK.Camera.DoSnapped: camera Cam 6 doSnapped Ready. 10/10 cameras ready
+08:04:07.489 [Debug] 94620: DCK.Camera.DoSnapped: camera Cam 6 acquisition begin. FrameCount=0 (1).
+08:04:07.489 [Info] 59824: DCK.TCameraGrabMantoThread.Execute camera 10 kind assigned BlobClearOnline
+08:04:07.489 [Info] 39016: TCameraGrabMantoThread.Process.cgmkBlobClearOnline: Calibration camera id 2 first frame 0
+08:04:07.489 [Info] 59824: TCameraGrabMantoThread.Process.cgmkBlobClearOnline: Calibration camera id 10 first frame 0
+08:04:07.489 [Info] 94620: TCamera.DoSnapped: Camera Cam 6 frame 0
+08:04:07.489 [Debug] 128472: TCameraGrabMantoThread.Mantizer: begin camera Cam 6 mantizer thread 128472 kind BlobClearOnline(0 to 1403)
+08:04:07.489 [Info] 5820: DCK.TCameraGrabMantoThread.Execute camera 6 model assigned Tiguan L
+08:04:07.489 [Info] 5820: DCK.TCameraGrabMantoThread.Execute camera 6 kind assigned BlobClearOnline
+08:04:07.489 [Info] 5820: TCameraGrabMantoThread.Process.cgmkBlobClearOnline: Calibration camera id 6 first frame 0
+08:04:07.489 [Info] 40412: TCamera.DoSnapped: Camera Cam 9 frame 0
+08:04:07.489 [Debug] 135532: TCameraGrabMantoThread.Mantizer: begin camera Cam 9 mantizer thread 135532 kind BlobClearOnline(0 to 1469)
+08:04:07.489 [Info] 87704: DCK.TCameraGrabMantoThread.Execute camera 9 model assigned Tiguan L
+08:04:07.489 [Info] 87704: DCK.TCameraGrabMantoThread.Execute camera 9 kind assigned BlobClearOnline
+08:04:07.489 [Info] 87704: TCameraGrabMantoThread.Process.cgmkBlobClearOnline: Calibration camera id 9 first frame 0
+08:04:07.505 [Info] 114644: TProcess.CommanderConnect: conected
+08:04:07.536 [Info] 114520: TCameraGrabMantoThread.Mantizer: camera Cam 2 mantizer frame 0
+08:04:07.646 [Info] 114644: TCommanderServer.DoExecute: station token add colorcode.2T2T
+08:04:07.646 [Info] 114644: TStationEntityCommand.DoRun: stationid 2 new token colorcode.2T2T
+08:04:07.646 [Info] 114644: TProcess.CommanderDisconnect: disconected
+08:04:07.646 [Info] 114644: TProcess.CommanderException: Connection Closed Gracefully.
+08:04:09.942 [Info] 40412: TCamera.DoSnapped: Camera Cam 9 frame 100
+08:04:09.942 [Info] 15276: TCamera.DoSnapped: Camera Cam 7 frame 100
+08:04:09.942 [Info] 65184: TCamera.DoSnapped: Camera Cam 4 frame 100
+08:04:09.942 [Info] 13728: TCamera.DoSnapped: Camera Cam 1 frame 100
+08:04:09.942 [Info] 12780: TCamera.DoSnapped: Camera Cam 5 frame 100
+08:04:09.942 [Info] 31608: TCamera.DoSnapped: Camera Cam 8 frame 100
+08:04:09.942 [Info] 104968: TCamera.DoSnapped: Camera Cam 2 frame 100
+08:04:09.942 [Info] 45404: TCamera.DoSnapped: Camera Cam 3 frame 100
+08:04:09.942 [Info] 75000: TCamera.DoSnapped: Camera Cam 10 frame 100
+08:04:09.942 [Info] 94620: TCamera.DoSnapped: Camera Cam 6 frame 100
+08:04:12.395 [Info] 40412: TCamera.DoSnapped: Camera Cam 9 frame 200
+08:04:12.395 [Info] 15276: TCamera.DoSnapped: Camera Cam 7 frame 200
+08:04:12.395 [Info] 65184: TCamera.DoSnapped: Camera Cam 4 frame 200
+08:04:12.395 [Info] 13728: TCamera.DoSnapped: Camera Cam 1 frame 200
+08:04:12.395 [Info] 12780: TCamera.DoSnapped: Camera Cam 5 frame 200
+08:04:12.395 [Info] 31608: TCamera.DoSnapped: Camera Cam 8 frame 200
+08:04:12.395 [Info] 104968: TCamera.DoSnapped: Camera Cam 2 frame 200
+08:04:12.395 [Info] 45404: TCamera.DoSnapped: Camera Cam 3 frame 200
+08:04:12.395 [Info] 75000: TCamera.DoSnapped: Camera Cam 10 frame 200
+08:04:12.395 [Info] 94620: TCamera.DoSnapped: Camera Cam 6 frame 200
+08:04:14.847 [Info] 40412: TCamera.DoSnapped: Camera Cam 9 frame 300
+08:04:14.847 [Info] 65184: TCamera.DoSnapped: Camera Cam 4 frame 300
+08:04:14.847 [Info] 15276: TCamera.DoSnapped: Camera Cam 7 frame 300
+08:04:14.847 [Info] 13728: TCamera.DoSnapped: Camera Cam 1 frame 300
+08:04:14.847 [Info] 31608: TCamera.DoSnapped: Camera Cam 8 frame 300
+08:04:14.847 [Info] 104968: TCamera.DoSnapped: Camera Cam 2 frame 300
+08:04:14.847 [Info] 12780: TCamera.DoSnapped: Camera Cam 5 frame 300
+08:04:14.847 [Info] 45404: TCamera.DoSnapped: Camera Cam 3 frame 300
+08:04:14.847 [Info] 75000: TCamera.DoSnapped: Camera Cam 10 frame 300
+08:04:14.847 [Info] 94620: TCamera.DoSnapped: Camera Cam 6 frame 300
+08:04:17.284 [Info] 40412: TCamera.DoSnapped: Camera Cam 9 frame 400
+08:04:17.284 [Info] 13728: TCamera.DoSnapped: Camera Cam 1 frame 400
+08:04:17.284 [Info] 65184: TCamera.DoSnapped: Camera Cam 4 frame 400
+08:04:17.284 [Info] 15276: TCamera.DoSnapped: Camera Cam 7 frame 400
+08:04:17.284 [Info] 12780: TCamera.DoSnapped: Camera Cam 5 frame 400
+08:04:17.284 [Info] 31608: TCamera.DoSnapped: Camera Cam 8 frame 400
+08:04:17.284 [Info] 45404: TCamera.DoSnapped: Camera Cam 3 frame 400
+08:04:17.284 [Info] 104968: TCamera.DoSnapped: Camera Cam 2 frame 400
+08:04:17.284 [Info] 75000: TCamera.DoSnapped: Camera Cam 10 frame 400
+08:04:17.284 [Info] 94620: TCamera.DoSnapped: Camera Cam 6 frame 400
+08:04:18.081 [Debug] 39016: TStereo.Run: Id P1 begin normal
+08:04:18.081 [Debug] 39016: TStereo.Run: P1 points left(1014,15 1113,30) right(195,79 1124,30)
+08:04:18.081 [Debug] 39016: TStereo.Run: Id P1 end
+08:04:19.737 [Info] 40412: TCamera.DoSnapped: Camera Cam 9 frame 500
+08:04:19.737 [Info] 13728: TCamera.DoSnapped: Camera Cam 1 frame 500
+08:04:19.737 [Info] 65184: TCamera.DoSnapped: Camera Cam 4 frame 500
+08:04:19.737 [Info] 15276: TCamera.DoSnapped: Camera Cam 7 frame 500
+08:04:19.737 [Info] 31608: TCamera.DoSnapped: Camera Cam 8 frame 500
+08:04:19.737 [Info] 12780: TCamera.DoSnapped: Camera Cam 5 frame 500
+08:04:19.737 [Info] 45404: TCamera.DoSnapped: Camera Cam 3 frame 500
+08:04:19.737 [Info] 104968: TCamera.DoSnapped: Camera Cam 2 frame 500
+08:04:19.737 [Info] 75000: TCamera.DoSnapped: Camera Cam 10 frame 500
+08:04:19.737 [Info] 55580: TCameraGrabMantoThread.Mantizer: camera Cam 5 mantizer frame 500
+08:04:19.737 [Info] 94620: TCamera.DoSnapped: Camera Cam 6 frame 500
+08:04:19.768 [Info] 128472: TCameraGrabMantoThread.Mantizer: camera Cam 6 mantizer frame 500
+08:04:19.799 [Info] 28280: TCameraGrabMantoThread.Mantizer: camera Cam 4 mantizer frame 500
+08:04:19.799 [Info] 110256: TCameraGrabMantoThread.Mantizer: camera Cam 7 mantizer frame 500
+08:04:19.799 [Info] 57520: TCameraGrabMantoThread.Mantizer: camera Cam 3 mantizer frame 500
+08:04:19.815 [Info] 114520: TCameraGrabMantoThread.Mantizer: camera Cam 2 mantizer frame 500
+08:04:19.878 [Info] 82940: TCameraGrabMantoThread.Mantizer: camera Cam 8 mantizer frame 500
+08:04:22.190 [Info] 40412: TCamera.DoSnapped: Camera Cam 9 frame 600
+08:04:22.190 [Info] 13728: TCamera.DoSnapped: Camera Cam 1 frame 600
+08:04:22.190 [Info] 65184: TCamera.DoSnapped: Camera Cam 4 frame 600
+08:04:22.190 [Info] 15276: TCamera.DoSnapped: Camera Cam 7 frame 600
+08:04:22.190 [Info] 31608: TCamera.DoSnapped: Camera Cam 8 frame 600
+08:04:22.190 [Info] 12780: TCamera.DoSnapped: Camera Cam 5 frame 600
+08:04:22.190 [Info] 45404: TCamera.DoSnapped: Camera Cam 3 frame 600
+08:04:22.190 [Info] 104968: TCamera.DoSnapped: Camera Cam 2 frame 600
+08:04:22.190 [Info] 75000: TCamera.DoSnapped: Camera Cam 10 frame 600
+08:04:22.190 [Info] 94620: TCamera.DoSnapped: Camera Cam 6 frame 600
+08:04:24.642 [Info] 15276: TCamera.DoSnapped: Camera Cam 7 frame 700
+08:04:24.642 [Info] 40412: TCamera.DoSnapped: Camera Cam 9 frame 700
+08:04:24.642 [Info] 65184: TCamera.DoSnapped: Camera Cam 4 frame 700
+08:04:24.642 [Info] 13728: TCamera.DoSnapped: Camera Cam 1 frame 700
+08:04:24.642 [Info] 31608: TCamera.DoSnapped: Camera Cam 8 frame 700
+08:04:24.642 [Info] 12780: TCamera.DoSnapped: Camera Cam 5 frame 700
+08:04:24.642 [Info] 45404: TCamera.DoSnapped: Camera Cam 3 frame 700
+08:04:24.642 [Info] 104968: TCamera.DoSnapped: Camera Cam 2 frame 700
+08:04:24.642 [Info] 75000: TCamera.DoSnapped: Camera Cam 10 frame 700
+08:04:24.642 [Info] 94620: TCamera.DoSnapped: Camera Cam 6 frame 700
+08:04:27.095 [Info] 65184: TCamera.DoSnapped: Camera Cam 4 frame 800
+08:04:27.095 [Info] 40412: TCamera.DoSnapped: Camera Cam 9 frame 800
+08:04:27.095 [Info] 104968: TCamera.DoSnapped: Camera Cam 2 frame 800
+08:04:27.095 [Info] 12780: TCamera.DoSnapped: Camera Cam 5 frame 800
+08:04:27.095 [Info] 45404: TCamera.DoSnapped: Camera Cam 3 frame 800
+08:04:27.095 [Info] 75000: TCamera.DoSnapped: Camera Cam 10 frame 800
+08:04:27.095 [Info] 94620: TCamera.DoSnapped: Camera Cam 6 frame 800
+08:04:27.110 [Info] 13728: TCamera.DoSnapped: Camera Cam 1 frame 800
+08:04:27.142 [Info] 31608: TCamera.DoSnapped: Camera Cam 8 frame 800
+08:04:27.157 [Info] 15276: TCamera.DoSnapped: Camera Cam 7 frame 800
+08:04:29.548 [Info] 13728: TCamera.DoSnapped: Camera Cam 1 frame 900
+08:04:29.548 [Info] 40412: TCamera.DoSnapped: Camera Cam 9 frame 900
+08:04:29.548 [Info] 65184: TCamera.DoSnapped: Camera Cam 4 frame 900
+08:04:29.548 [Info] 15276: TCamera.DoSnapped: Camera Cam 7 frame 900
+08:04:29.548 [Info] 104968: TCamera.DoSnapped: Camera Cam 2 frame 900
+08:04:29.548 [Info] 45404: TCamera.DoSnapped: Camera Cam 3 frame 900
+08:04:29.548 [Info] 75000: TCamera.DoSnapped: Camera Cam 10 frame 900
+08:04:29.548 [Info] 12780: TCamera.DoSnapped: Camera Cam 5 frame 900
+08:04:29.548 [Info] 94620: TCamera.DoSnapped: Camera Cam 6 frame 900
+08:04:29.610 [Info] 31608: TCamera.DoSnapped: Camera Cam 8 frame 900
+08:04:32.000 [Info] 40412: TCamera.DoSnapped: Camera Cam 9 frame 1000
+08:04:32.000 [Info] 13728: TCamera.DoSnapped: Camera Cam 1 frame 1000
+08:04:32.000 [Info] 65184: TCamera.DoSnapped: Camera Cam 4 frame 1000
+08:04:32.000 [Info] 15276: TCamera.DoSnapped: Camera Cam 7 frame 1000
+08:04:32.000 [Info] 31608: TCamera.DoSnapped: Camera Cam 8 frame 1000
+08:04:32.000 [Info] 12780: TCamera.DoSnapped: Camera Cam 5 frame 1000
+08:04:32.000 [Info] 45404: TCamera.DoSnapped: Camera Cam 3 frame 1000
+08:04:32.000 [Info] 104968: TCamera.DoSnapped: Camera Cam 2 frame 1000
+08:04:32.000 [Info] 75000: TCamera.DoSnapped: Camera Cam 10 frame 1000
+08:04:32.000 [Info] 94620: TCamera.DoSnapped: Camera Cam 6 frame 1000
+08:04:32.547 [Info] 128472: TCameraGrabMantoThread.Mantizer: camera Cam 6 mantizer frame 1000
+08:04:32.563 [Info] 135532: TCameraGrabMantoThread.Mantizer: camera Cam 9 mantizer frame 1000
+08:04:32.625 [Info] 76304: TCameraGrabMantoThread.Mantizer: camera Cam 1 mantizer frame 1000
+08:04:32.641 [Info] 28280: TCameraGrabMantoThread.Mantizer: camera Cam 4 mantizer frame 1000
+08:04:32.656 [Info] 82940: TCameraGrabMantoThread.Mantizer: camera Cam 8 mantizer frame 1000
+08:04:32.672 [Info] 55580: TCameraGrabMantoThread.Mantizer: camera Cam 5 mantizer frame 1000
+08:04:32.703 [Info] 114520: TCameraGrabMantoThread.Mantizer: camera Cam 2 mantizer frame 1000
+08:04:32.734 [Info] 39852: TCameraGrabMantoThread.Mantizer: camera Cam 10 mantizer frame 1000
+08:04:32.953 [Info] 57520: TCameraGrabMantoThread.Mantizer: camera Cam 3 mantizer frame 1000
+08:04:33.234 [Info] 110256: TCameraGrabMantoThread.Mantizer: camera Cam 7 mantizer frame 1000
+08:04:34.453 [Info] 40412: TCamera.DoSnapped: Camera Cam 9 frame 1100
+08:04:34.453 [Info] 13728: TCamera.DoSnapped: Camera Cam 1 frame 1100
+08:04:34.453 [Info] 15276: TCamera.DoSnapped: Camera Cam 7 frame 1100
+08:04:34.453 [Info] 65184: TCamera.DoSnapped: Camera Cam 4 frame 1100
+08:04:34.453 [Info] 12780: TCamera.DoSnapped: Camera Cam 5 frame 1100
+08:04:34.453 [Info] 75000: TCamera.DoSnapped: Camera Cam 10 frame 1100
+08:04:34.453 [Info] 31608: TCamera.DoSnapped: Camera Cam 8 frame 1100
+08:04:34.453 [Info] 45404: TCamera.DoSnapped: Camera Cam 3 frame 1100
+08:04:34.453 [Info] 104968: TCamera.DoSnapped: Camera Cam 2 frame 1100
+08:04:34.453 [Info] 94620: TCamera.DoSnapped: Camera Cam 6 frame 1100
+08:04:36.897 [Info] 40412: TCamera.DoSnapped: Camera Cam 9 frame 1200
+08:04:36.897 [Info] 13728: TCamera.DoSnapped: Camera Cam 1 frame 1200
+08:04:36.897 [Info] 65184: TCamera.DoSnapped: Camera Cam 4 frame 1200
+08:04:36.897 [Info] 31608: TCamera.DoSnapped: Camera Cam 8 frame 1200
+08:04:36.897 [Info] 104968: TCamera.DoSnapped: Camera Cam 2 frame 1200
+08:04:36.897 [Info] 45404: TCamera.DoSnapped: Camera Cam 3 frame 1200
+08:04:36.897 [Info] 94620: TCamera.DoSnapped: Camera Cam 6 frame 1200
+08:04:36.928 [Info] 15276: TCamera.DoSnapped: Camera Cam 7 frame 1200
+08:04:36.928 [Info] 75000: TCamera.DoSnapped: Camera Cam 10 frame 1200
+08:04:36.928 [Info] 12780: TCamera.DoSnapped: Camera Cam 5 frame 1200
+08:04:37.803 [Info] 65184: TStation.SetEndCaptureTime: stationid 2
+08:04:37.803 [Info] 65184: TCamera.SetState: cam Cam 4. Ignore True
+08:04:37.803 [Debug] 65184: DCK.Camera.DoSnapped: camera Cam 4 acquisition duration 30314 ms. FrameCount=1237 [queue 0 pending][binarization 3 pending] [40,81 FPS]
+08:04:38.162 [Debug] 28280: TCameraGrabMantoThread.Mantizer: camera Cam 4 total times: 258,43 1,52 189,60 2,97 62,27 0,01 0,63 1,23 19907,85 10515,80 136,19 94,33 0,03 0,07 0,00 32 841 1995 854
+08:04:38.162 [Debug] 28280: TCameraGrabMantoThread.Mantizer: waiting tasks in Cam 4 (0 - 1236)
+08:04:38.162 [Debug] 28280: TCameraGrabMantoThread.Mantizer: end waiting tasks in Cam 4 (0 - 1236)(1995 blobs 854 whiteblobs)
+08:04:38.162 [Info] 28280: TCameraGrabManto.ProcessBasketNew: Cam Cam 4 start
+08:04:38.194 [Info] 28280: TCameraGrabManto.ProcessBasketNew: Cam Cam 4 33 ms(blobs 2849 total 3200 joined 2511 discard 77 notDiscard). join 20,97 discard 12,91 regress 0,00
+08:04:38.194 [Debug] 28280: TCameraGrabMantoThread.Mantizer: end camera Cam 4 mantizer thread 28280(999 images added)(33 ms waiting) (1443,00 in process)(854 whiteblobsoutside)
+08:04:38.194 [Debug] 65184: DCK.Camera.DoSnapped: camera Cam 4 mantizer finished after 384 ms
+08:04:38.194 [Debug] 65184: DCK.Camera.DoSnapped: camera Cam 4 manto built thread 65184 39741 MB
+08:04:38.194 [Debug] 71996: DCK.Camera.CameraGrabManto.Build: rotating 4 
+08:04:38.209 [Debug] 71996: DCK.Camera.CameraGrabManto.Build: manto ready 4 
+08:04:38.209 [Debug] 71996: DCK.Camera.CameraGrabManto.Build: station 2 camid 4. Saved manto d:\ESPQI results\2026\2\6\4_78202680648522_2T2T_0804\manto_online_4_4_78202680648522_2T2T_0804.bmp
+08:04:38.319 [Debug] 81548: DCK.Camera.CameraGrabManto.Build: stationid 2 camid 4. Saved lines d:\ESPQI results\2026\2\6\4_78202680648522_2T2T_0804\manto_lines_4_4_78202680648522_2T2T_0804.bmp
+08:04:38.319 [Debug] 65184: DCK.Camera.CameraGrabManto.Build: camera 4 Result -1
+08:04:38.319 [Debug] 65184: DCK.Camera.CameraGrabManto.Build: camera 4 Built -1
+08:04:38.319 [Debug] 65184: DCK.Camera.DoSnapped: camera Cam 4 acquisitiondone Memory 39763 
+08:04:38.319 [Debug] 66424: DCK.Station.CameraAcquisitionDone: stationid 2 Cam=4
+08:04:38.647 [Debug] 39016: TStereo.Run: Id P3 begin normal
+08:04:38.647 [Debug] 39016: TStereo.Run: P3 points left(1298,14 719,19) right(471,17 719,16)
+08:04:38.647 [Debug] 39016: TStereo.Run: Id P3 end
+08:04:38.709 [Debug] 76304: TCameraGrabMantoThread.Mantizer: camera Cam 1 total times: 196,80 0,77 131,16 1,03 58,66 0,01 2,52 0,63 18537,51 12371,92 302,56 0,00 0,01 0,03 0,00 51 570 3832 839
+08:04:38.709 [Debug] 76304: TCameraGrabMantoThread.Mantizer: waiting tasks in Cam 1 (0 - 1274)
+08:04:38.709 [Debug] 76304: TCameraGrabMantoThread.Mantizer: end waiting tasks in Cam 1 (0 - 1274)(3832 blobs 839 whiteblobs)
+08:04:38.709 [Info] 76304: TCameraGrabManto.ProcessBasketNew: Cam Cam 1 start
+08:04:38.740 [Info] 13728: TStation.SetEndCaptureTime: stationid 2
+08:04:38.740 [Info] 13728: TCamera.SetState: cam Cam 1. Ignore True
+08:04:38.740 [Debug] 13728: DCK.Camera.DoSnapped: camera Cam 1 acquisition duration 31251 ms. FrameCount=1275 [queue 0 pending][binarization 0 pending] [40,80 FPS]
+08:04:39.303 [Info] 76304: TCameraGrabManto.ProcessBasketNew: Cam Cam 1 584 ms(blobs 4671 total 5679 joined 3690 discard 254 notDiscard). join 49,02 discard 535,52 regress 0,00
+08:04:39.303 [Debug] 76304: TCameraGrabMantoThread.Mantizer: end camera Cam 1 mantizer thread 76304(529 images added)(584 ms waiting) (1339,00 in process)(839 whiteblobsoutside)
+08:04:39.303 [Debug] 13728: DCK.Camera.DoSnapped: camera Cam 1 mantizer finished after 560 ms
+08:04:39.303 [Debug] 13728: DCK.Camera.DoSnapped: camera Cam 1 manto built thread 13728 39743 MB
+08:04:39.303 [Debug] 53628: DCK.Camera.CameraGrabManto.Build: rotating 1 
+08:04:39.303 [Debug] 53628: DCK.Camera.CameraGrabManto.Build: manto ready 1 
+08:04:39.318 [Debug] 53628: DCK.Camera.CameraGrabManto.Build: station 2 camid 1. Saved manto d:\ESPQI results\2026\2\6\4_78202680648522_2T2T_0804\manto_online_1_4_78202680648522_2T2T_0804.bmp
+08:04:39.350 [Info] 40412: TCamera.DoSnapped: Camera Cam 9 frame 1300
+08:04:39.350 [Info] 15276: TCamera.DoSnapped: Camera Cam 7 frame 1300
+08:04:39.350 [Info] 31608: TCamera.DoSnapped: Camera Cam 8 frame 1300
+08:04:39.350 [Info] 12780: TCamera.DoSnapped: Camera Cam 5 frame 1300
+08:04:39.350 [Info] 104968: TCamera.DoSnapped: Camera Cam 2 frame 1300
+08:04:39.350 [Info] 45404: TCamera.DoSnapped: Camera Cam 3 frame 1300
+08:04:39.350 [Info] 75000: TCamera.DoSnapped: Camera Cam 10 frame 1300
+08:04:39.350 [Info] 94620: TCamera.DoSnapped: Camera Cam 6 frame 1300
+08:04:39.365 [Debug] 16128: DCK.Camera.CameraGrabManto.Build: stationid 2 camid 1. Saved lines d:\ESPQI results\2026\2\6\4_78202680648522_2T2T_0804\manto_lines_1_4_78202680648522_2T2T_0804.bmp
+08:04:39.365 [Debug] 13728: DCK.Camera.CameraGrabManto.Build: camera 1 Result -1
+08:04:39.365 [Debug] 13728: DCK.Camera.CameraGrabManto.Build: camera 1 Built -1
+08:04:39.365 [Debug] 13728: DCK.Camera.DoSnapped: camera Cam 1 acquisitiondone Memory 39761 
+08:04:39.365 [Debug] 66424: DCK.Station.CameraAcquisitionDone: stationid 2 Cam=1
+08:04:40.271 [Debug] 39852: TCameraGrabMantoThread.Mantizer: camera Cam 10 total times: 238,10 1,15 161,70 2,30 69,43 0,03 1,94 1,04 17843,68 14650,56 268,14 15,90 0,02 0,03 0,00 48 808 5001 930
+08:04:40.271 [Debug] 39852: TCameraGrabMantoThread.Mantizer: waiting tasks in Cam 10 (0 - 1338)
+08:04:40.271 [Debug] 39852: TCameraGrabMantoThread.Mantizer: end waiting tasks in Cam 10 (0 - 1338)(5001 blobs 930 whiteblobs)
+08:04:40.271 [Info] 39852: TCameraGrabManto.ProcessBasketNew: Cam Cam 10 start
+08:04:40.303 [Info] 75000: TStation.SetEndCaptureTime: stationid 2
+08:04:40.303 [Info] 75000: TCamera.SetState: cam Cam 10. Ignore True
+08:04:40.303 [Debug] 75000: DCK.Camera.DoSnapped: camera Cam 10 acquisition duration 32814 ms. FrameCount=1339 [queue 0 pending][binarization 0 pending] [40,81 FPS]
+08:04:40.365 [Info] 39852: TCameraGrabManto.ProcessBasketNew: Cam Cam 10 84 ms(blobs 5931 total 8862 joined 4252 discard 407 notDiscard). join 63,76 discard 21,10 regress 0,00
+08:04:40.365 [Debug] 39852: TCameraGrabMantoThread.Mantizer: end camera Cam 10 mantizer thread 39852(726 images added)(84 ms waiting) (2218,00 in process)(930 whiteblobsoutside)
+08:04:40.365 [Debug] 75000: DCK.Camera.DoSnapped: camera Cam 10 mantizer finished after 61 ms
+08:04:40.365 [Debug] 75000: DCK.Camera.DoSnapped: camera Cam 10 manto built thread 75000 39753 MB
+08:04:40.365 [Debug] 42244: DCK.Camera.CameraGrabManto.Build: rotating 10 
+08:04:40.381 [Debug] 42244: DCK.Camera.CameraGrabManto.Build: manto ready 10 
+08:04:40.381 [Debug] 42244: DCK.Camera.CameraGrabManto.Build: station 2 camid 10. Saved manto d:\ESPQI results\2026\2\6\4_78202680648522_2T2T_0804\manto_online_10_4_78202680648522_2T2T_0804.bmp
+08:04:40.459 [Debug] 33672: DCK.Camera.CameraGrabManto.Build: stationid 2 camid 10. Saved lines d:\ESPQI results\2026\2\6\4_78202680648522_2T2T_0804\manto_lines_10_4_78202680648522_2T2T_0804.bmp
+08:04:40.459 [Debug] 75000: DCK.Camera.CameraGrabManto.Build: camera 10 Result -1
+08:04:40.459 [Debug] 75000: DCK.Camera.CameraGrabManto.Build: camera 10 Built -1
+08:04:40.459 [Debug] 75000: DCK.Camera.DoSnapped: camera Cam 10 acquisitiondone Memory 39776 
+08:04:40.459 [Debug] 66424: DCK.Station.CameraAcquisitionDone: stationid 2 Cam=10
+08:04:41.006 [Debug] 55580: TCameraGrabMantoThread.Mantizer: camera Cam 5 total times: 224,86 1,46 138,46 2,85 79,95 0,01 1,29 0,90 21104,11 12034,98 340,08 32,07 0,02 0,05 0,00 46 1120 2891 1124
+08:04:41.006 [Debug] 55580: TCameraGrabMantoThread.Mantizer: waiting tasks in Cam 5 (0 - 1368)
+08:04:41.006 [Debug] 55580: TCameraGrabMantoThread.Mantizer: end waiting tasks in Cam 5 (0 - 1368)(2891 blobs 1124 whiteblobs)
+08:04:41.006 [Info] 55580: TCameraGrabManto.ProcessBasketNew: Cam Cam 5 start
+08:04:41.037 [Info] 12780: TStation.SetEndCaptureTime: stationid 2
+08:04:41.037 [Info] 12780: TCamera.SetState: cam Cam 5. Ignore True
+08:04:41.037 [Debug] 12780: DCK.Camera.DoSnapped: camera Cam 5 acquisition duration 33548 ms. FrameCount=1369 [queue 0 pending][binarization 0 pending] [40,81 FPS]
+08:04:41.052 [Info] 55580: TCameraGrabManto.ProcessBasketNew: Cam Cam 5 46 ms(blobs 4015 total 5714 joined 3363 discard 158 notDiscard). join 35,28 discard 11,52 regress 0,00
+08:04:41.052 [Debug] 55580: TCameraGrabMantoThread.Mantizer: end camera Cam 5 mantizer thread 55580(825 images added)(46 ms waiting) (2421,00 in process)(1124 whiteblobsoutside)
+08:04:41.052 [Debug] 12780: DCK.Camera.DoSnapped: camera Cam 5 mantizer finished after 22 ms
+08:04:41.052 [Debug] 12780: DCK.Camera.DoSnapped: camera Cam 5 manto built thread 12780 39768 MB
+08:04:41.052 [Debug] 28772: DCK.Camera.CameraGrabManto.Build: rotating 5 
+08:04:41.068 [Debug] 28772: DCK.Camera.CameraGrabManto.Build: manto ready 5 
+08:04:41.084 [Debug] 28772: DCK.Camera.CameraGrabManto.Build: station 2 camid 5. Saved manto d:\ESPQI results\2026\2\6\4_78202680648522_2T2T_0804\manto_online_5_4_78202680648522_2T2T_0804.bmp
+08:04:41.162 [Debug] 124008: DCK.Camera.CameraGrabManto.Build: stationid 2 camid 5. Saved lines d:\ESPQI results\2026\2\6\4_78202680648522_2T2T_0804\manto_lines_5_4_78202680648522_2T2T_0804.bmp
+08:04:41.162 [Debug] 12780: DCK.Camera.CameraGrabManto.Build: camera 5 Result -1
+08:04:41.162 [Debug] 12780: DCK.Camera.CameraGrabManto.Build: camera 5 Built -1
+08:04:41.162 [Debug] 12780: DCK.Camera.DoSnapped: camera Cam 5 acquisitiondone Memory 39792 
+08:04:41.162 [Debug] 66424: DCK.Station.CameraAcquisitionDone: stationid 2 Cam=5
+08:04:41.302 [Info] 114520: TCameraGrabMantoThread.Mantizer: camera Cam 2 mantizer frame 1380
+08:04:41.318 [Debug] 114520: TCameraGrabMantoThread.Mantizer: camera Cam 2 total times: 282,30 1,41 190,80 2,70 83,47 0,03 1,42 1,16 20722,50 12947,98 86,84 51,05 0,02 0,04 0,00 35 835 3912 470
+08:04:41.318 [Debug] 114520: TCameraGrabMantoThread.Mantizer: waiting tasks in Cam 2 (0 - 1380)
+08:04:41.318 [Debug] 114520: TCameraGrabMantoThread.Mantizer: end waiting tasks in Cam 2 (0 - 1380)(3912 blobs 470 whiteblobs)
+08:04:41.318 [Info] 114520: TCameraGrabManto.ProcessBasketNew: Cam Cam 2 start
+08:04:41.334 [Info] 104968: TStation.SetEndCaptureTime: stationid 2
+08:04:41.334 [Info] 104968: TCamera.SetState: cam Cam 2. Ignore True
+08:04:41.334 [Debug] 104968: DCK.Camera.DoSnapped: camera Cam 2 acquisition duration 33845 ms. FrameCount=1381 [queue 0 pending][binarization 0 pending] [40,80 FPS]
+08:04:41.349 [Info] 114520: TCameraGrabManto.ProcessBasketNew: Cam Cam 2 38 ms(blobs 4382 total 4426 joined 3683 discard 168 notDiscard). join 28,85 discard 9,88 regress 0,00
+08:04:41.349 [Debug] 114520: TCameraGrabMantoThread.Mantizer: end camera Cam 2 mantizer thread 114520(1381 images added)(38 ms waiting) (2053,00 in process)(470 whiteblobsoutside)
+08:04:41.349 [Debug] 104968: DCK.Camera.DoSnapped: camera Cam 2 mantizer finished after 17 ms
+08:04:41.349 [Debug] 104968: DCK.Camera.DoSnapped: camera Cam 2 manto built thread 104968 39784 MB
+08:04:41.349 [Debug] 66548: DCK.Camera.CameraGrabManto.Build: rotating 2 
+08:04:41.365 [Debug] 66548: DCK.Camera.CameraGrabManto.Build: manto ready 2 
+08:04:41.381 [Debug] 66548: DCK.Camera.CameraGrabManto.Build: station 2 camid 2. Saved manto d:\ESPQI results\2026\2\6\4_78202680648522_2T2T_0804\manto_online_2_4_78202680648522_2T2T_0804.bmp
+08:04:41.490 [Debug] 40620: DCK.Camera.CameraGrabManto.Build: stationid 2 camid 2. Saved lines d:\ESPQI results\2026\2\6\4_78202680648522_2T2T_0804\manto_lines_2_4_78202680648522_2T2T_0804.bmp
+08:04:41.490 [Debug] 104968: DCK.Camera.CameraGrabManto.Build: camera 2 Result -1
+08:04:41.490 [Debug] 104968: DCK.Camera.CameraGrabManto.Build: camera 2 Built -1
+08:04:41.490 [Debug] 104968: DCK.Camera.DoSnapped: camera Cam 2 acquisitiondone Memory 39812 
+08:04:41.490 [Debug] 66424: DCK.Station.CameraAcquisitionDone: stationid 2 Cam=2
+08:04:41.802 [Info] 40412: TCamera.DoSnapped: Camera Cam 9 frame 1400
+08:04:41.802 [Info] 15276: TCamera.DoSnapped: Camera Cam 7 frame 1400
+08:04:41.802 [Info] 31608: TCamera.DoSnapped: Camera Cam 8 frame 1400
+08:04:41.802 [Info] 45404: TCamera.DoSnapped: Camera Cam 3 frame 1400
+08:04:41.802 [Info] 94620: TCamera.DoSnapped: Camera Cam 6 frame 1400
+08:04:41.865 [Debug] 128472: TCameraGrabMantoThread.Mantizer: camera Cam 6 total times: 289,60 1,25 196,97 2,21 85,35 0,02 1,21 1,07 18034,74 16155,52 82,17 93,37 0,02 0,05 0,00 38 1118 4278 513
+08:04:41.865 [Debug] 128472: TCameraGrabMantoThread.Mantizer: waiting tasks in Cam 6 (0 - 1403)
+08:04:41.865 [Debug] 128472: TCameraGrabMantoThread.Mantizer: end waiting tasks in Cam 6 (0 - 1403)(4278 blobs 513 whiteblobs)
+08:04:41.865 [Info] 128472: TCameraGrabManto.ProcessBasketNew: Cam Cam 6 start
+08:04:41.896 [Info] 94620: TStation.SetEndCaptureTime: stationid 2
+08:04:41.896 [Info] 94620: TCamera.SetState: cam Cam 6. Ignore True
+08:04:41.896 [Debug] 94620: DCK.Camera.DoSnapped: camera Cam 6 acquisition duration 34407 ms. FrameCount=1404 [queue 0 pending][binarization 0 pending] [40,81 FPS]
+08:04:41.912 [Info] 128472: TCameraGrabManto.ProcessBasketNew: Cam Cam 6 41 ms(blobs 4791 total 4865 joined 4026 discard 179 notDiscard). join 33,28 discard 8,06 regress 0,00
+08:04:41.912 [Debug] 128472: TCameraGrabMantoThread.Mantizer: end camera Cam 6 mantizer thread 128472(896 images added)(41 ms waiting) (832,00 in process)(513 whiteblobsoutside)
+08:04:41.912 [Debug] 94620: DCK.Camera.DoSnapped: camera Cam 6 mantizer finished after 16 ms
+08:04:41.912 [Debug] 94620: DCK.Camera.DoSnapped: camera Cam 6 manto built thread 94620 39804 MB
+08:04:41.912 [Debug] 73556: DCK.Camera.CameraGrabManto.Build: rotating 6 
+08:04:41.927 [Debug] 73556: DCK.Camera.CameraGrabManto.Build: manto ready 6 
+08:04:41.943 [Debug] 73556: DCK.Camera.CameraGrabManto.Build: station 2 camid 6. Saved manto d:\ESPQI results\2026\2\6\4_78202680648522_2T2T_0804\manto_online_6_4_78202680648522_2T2T_0804.bmp
+08:04:42.052 [Debug] 31548: DCK.Camera.CameraGrabManto.Build: stationid 2 camid 6. Saved lines d:\ESPQI results\2026\2\6\4_78202680648522_2T2T_0804\manto_lines_6_4_78202680648522_2T2T_0804.bmp
+08:04:42.052 [Debug] 94620: DCK.Camera.CameraGrabManto.Build: camera 6 Result -1
+08:04:42.052 [Debug] 94620: DCK.Camera.CameraGrabManto.Build: camera 6 Built -1
+08:04:42.052 [Debug] 94620: DCK.Camera.DoSnapped: camera Cam 6 acquisitiondone Memory 39833 
+08:04:42.052 [Debug] 66424: DCK.Station.CameraAcquisitionDone: stationid 2 Cam=6
+08:04:42.599 [Debug] 57520: TCameraGrabMantoThread.Mantizer: camera Cam 3 total times: 298,15 1,57 191,36 3,77 98,40 0,02 1,01 1,84 14628,28 20380,98 39,70 46,87 0,03 0,08 0,00 135 379 4616 458
+08:04:42.599 [Debug] 57520: TCameraGrabMantoThread.Mantizer: waiting tasks in Cam 3 (0 - 1433)
+08:04:42.599 [Debug] 57520: TCameraGrabMantoThread.Mantizer: end waiting tasks in Cam 3 (0 - 1433)(4616 blobs 458 whiteblobs)
+08:04:42.599 [Info] 57520: TCameraGrabManto.ProcessBasketNew: Cam Cam 3 start
+08:04:42.630 [Info] 45404: TStation.SetEndCaptureTime: stationid 2
+08:04:42.630 [Info] 45404: TCamera.SetState: cam Cam 3. Ignore True
+08:04:42.630 [Debug] 45404: DCK.Camera.DoSnapped: camera Cam 3 acquisition duration 35141 ms. FrameCount=1434 [queue 0 pending][binarization 0 pending] [40,81 FPS]
+08:04:42.662 [Info] 57520: TCameraGrabManto.ProcessBasketNew: Cam Cam 3 61 ms(blobs 5074 total 5157 joined 4275 discard 200 notDiscard). join 50,78 discard 10,29 regress 0,00
+08:04:42.662 [Debug] 57520: TCameraGrabMantoThread.Mantizer: end camera Cam 3 mantizer thread 57520(1080 images added)(61 ms waiting) (2316,00 in process)(458 whiteblobsoutside)
+08:04:42.662 [Debug] 45404: DCK.Camera.DoSnapped: camera Cam 3 mantizer finished after 37 ms
+08:04:42.662 [Debug] 45404: DCK.Camera.DoSnapped: camera Cam 3 manto built thread 45404 39825 MB
+08:04:42.662 [Debug] 78364: DCK.Camera.CameraGrabManto.Build: rotating 3 
+08:04:42.693 [Debug] 78364: DCK.Camera.CameraGrabManto.Build: manto ready 3 
+08:04:42.708 [Debug] 78364: DCK.Camera.CameraGrabManto.Build: station 2 camid 3. Saved manto d:\ESPQI results\2026\2\6\4_78202680648522_2T2T_0804\manto_online_3_4_78202680648522_2T2T_0804.bmp
+08:04:42.849 [Debug] 41188: DCK.Camera.CameraGrabManto.Build: stationid 2 camid 3. Saved lines d:\ESPQI results\2026\2\6\4_78202680648522_2T2T_0804\manto_lines_3_4_78202680648522_2T2T_0804.bmp
+08:04:42.849 [Debug] 45404: DCK.Camera.CameraGrabManto.Build: camera 3 Result -1
+08:04:42.849 [Debug] 45404: DCK.Camera.CameraGrabManto.Build: camera 3 Built -1
+08:04:42.849 [Debug] 45404: DCK.Camera.DoSnapped: camera Cam 3 acquisitiondone Memory 39858 
+08:04:42.849 [Debug] 66424: DCK.Station.CameraAcquisitionDone: stationid 2 Cam=3
+08:04:43.489 [Debug] 135532: TCameraGrabMantoThread.Mantizer: camera Cam 9 total times: 246,57 1,59 178,52 2,35 62,59 0,01 0,95 0,70 26387,62 9265,63 254,65 64,59 0,02 0,06 0,00 16 1096 1489 612
+08:04:43.489 [Debug] 135532: TCameraGrabMantoThread.Mantizer: waiting tasks in Cam 9 (0 - 1469)
+08:04:43.489 [Debug] 135532: TCameraGrabMantoThread.Mantizer: end waiting tasks in Cam 9 (0 - 1469)(1489 blobs 612 whiteblobs)
+08:04:43.489 [Info] 135532: TCameraGrabManto.ProcessBasketNew: Cam Cam 9 start
+08:04:43.505 [Info] 135532: TCameraGrabManto.ProcessBasketNew: Cam Cam 9 14 ms(blobs 2101 total 2288 joined 1782 discard 73 notDiscard). join 10,54 discard 4,22 regress 0,00
+08:04:43.505 [Debug] 135532: TCameraGrabMantoThread.Mantizer: end camera Cam 9 mantizer thread 135532(863 images added)(14 ms waiting) (1559,00 in process)(612 whiteblobsoutside)
+08:04:43.505 [Info] 40412: TStation.SetEndCaptureTime: stationid 2
+08:04:43.505 [Info] 40412: TCamera.SetState: cam Cam 9. Ignore True
+08:04:43.505 [Debug] 40412: DCK.Camera.DoSnapped: camera Cam 9 acquisition duration 36016 ms. FrameCount=1470 [queue 0 pending][binarization 0 pending] [40,82 FPS]
+08:04:43.505 [Debug] 40412: DCK.Camera.DoSnapped: camera Cam 9 mantizer finished after 0 ms
+08:04:43.505 [Debug] 40412: DCK.Camera.DoSnapped: camera Cam 9 manto built thread 40412 39849 MB
+08:04:43.505 [Debug] 124440: DCK.Camera.CameraGrabManto.Build: rotating 9 
+08:04:43.521 [Debug] 124440: DCK.Camera.CameraGrabManto.Build: manto ready 9 
+08:04:43.521 [Debug] 124440: DCK.Camera.CameraGrabManto.Build: station 2 camid 9. Saved manto d:\ESPQI results\2026\2\6\4_78202680648522_2T2T_0804\manto_online_9_4_78202680648522_2T2T_0804.bmp
+08:04:43.630 [Debug] 109016: DCK.Camera.CameraGrabManto.Build: stationid 2 camid 9. Saved lines d:\ESPQI results\2026\2\6\4_78202680648522_2T2T_0804\manto_lines_9_4_78202680648522_2T2T_0804.bmp
+08:04:43.630 [Debug] 40412: DCK.Camera.CameraGrabManto.Build: camera 9 Result -1
+08:04:43.630 [Debug] 40412: DCK.Camera.CameraGrabManto.Build: camera 9 Built -1
+08:04:43.630 [Debug] 40412: DCK.Camera.DoSnapped: camera Cam 9 acquisitiondone Memory 39874 
+08:04:43.630 [Debug] 66424: DCK.Station.CameraAcquisitionDone: stationid 2 Cam=9
+08:04:44.239 [Info] 15276: TCamera.DoSnapped: Camera Cam 7 frame 1500
+08:04:44.239 [Info] 31608: TCamera.DoSnapped: Camera Cam 8 frame 1500
+08:04:44.349 [Debug] 82940: TCameraGrabMantoThread.Mantizer: camera Cam 8 total times: 296,44 1,47 201,97 2,98 86,41 0,03 1,20 1,52 18413,97 18270,06 124,10 33,19 0,03 0,07 0,00 54 805 3562 678
+08:04:44.349 [Debug] 110256: TCameraGrabMantoThread.Mantizer: camera Cam 7 total times: 314,52 1,60 209,71 4,90 96,86 0,02 1,00 2,04 18137,69 18552,59 91,45 31,94 0,03 0,07 0,00 70 343 4942 560
+08:04:44.349 [Debug] 82940: TCameraGrabMantoThread.Mantizer: waiting tasks in Cam 8 (0 - 1504)
+08:04:44.349 [Debug] 110256: TCameraGrabMantoThread.Mantizer: waiting tasks in Cam 7 (0 - 1504)
+08:04:44.349 [Debug] 82940: TCameraGrabMantoThread.Mantizer: end waiting tasks in Cam 8 (0 - 1504)(3562 blobs 678 whiteblobs)
+08:04:44.349 [Debug] 110256: TCameraGrabMantoThread.Mantizer: end waiting tasks in Cam 7 (0 - 1504)(4942 blobs 560 whiteblobs)
+08:04:44.349 [Info] 82940: TCameraGrabManto.ProcessBasketNew: Cam Cam 8 start
+08:04:44.349 [Info] 110256: TCameraGrabManto.ProcessBasketNew: Cam Cam 7 start
+08:04:44.364 [Info] 15276: TStation.SetEndCaptureTime: stationid 2
+08:04:44.364 [Info] 15276: TCamera.SetState: cam Cam 7. Ignore True
+08:04:44.364 [Debug] 15276: DCK.Camera.DoSnapped: camera Cam 7 acquisition duration 36875 ms. FrameCount=1505 [queue 0 pending][binarization 0 pending] [40,81 FPS]
+08:04:44.364 [Info] 31608: TStation.SetEndCaptureTime: stationid 2
+08:04:44.364 [Info] 31608: TCamera.SetState: cam Cam 8. Ignore True
+08:04:44.364 [Debug] 31608: DCK.Camera.DoSnapped: camera Cam 8 acquisition duration 36875 ms. FrameCount=1505 [queue 0 pending][binarization 0 pending] [40,81 FPS]
+08:04:44.396 [Info] 82940: TCameraGrabManto.ProcessBasketNew: Cam Cam 8 53 ms(blobs 4240 total 3699 joined 3845 discard 106 notDiscard). join 36,17 discard 17,80 regress 0,00
+08:04:44.396 [Debug] 82940: TCameraGrabMantoThread.Mantizer: end camera Cam 8 mantizer thread 82940(1056 images added)(54 ms waiting) (2418,00 in process)(678 whiteblobsoutside)
+08:04:44.396 [Debug] 31608: DCK.Camera.DoSnapped: camera Cam 8 mantizer finished after 30 ms
+08:04:44.396 [Debug] 31608: DCK.Camera.DoSnapped: camera Cam 8 manto built thread 31608 39865 MB
+08:04:44.396 [Debug] 56840: DCK.Camera.CameraGrabManto.Build: rotating 8 
+08:04:44.396 [Info] 110256: TCameraGrabManto.ProcessBasketNew: Cam Cam 7 56 ms(blobs 5502 total 3864 joined 4862 discard 153 notDiscard). join 39,10 discard 17,32 regress 0,00
+08:04:44.396 [Debug] 110256: TCameraGrabMantoThread.Mantizer: end camera Cam 7 mantizer thread 110256(1040 images added)(56 ms waiting) (1380,00 in process)(560 whiteblobsoutside)
+08:04:44.396 [Debug] 15276: DCK.Camera.DoSnapped: camera Cam 7 mantizer finished after 32 ms
+08:04:44.396 [Debug] 15276: DCK.Camera.DoSnapped: camera Cam 7 manto built thread 15276 39865 MB
+08:04:44.396 [Debug] 38444: DCK.Camera.CameraGrabManto.Build: rotating 7 
+08:04:44.411 [Debug] 56840: DCK.Camera.CameraGrabManto.Build: manto ready 8 
+08:04:44.427 [Debug] 56840: DCK.Camera.CameraGrabManto.Build: station 2 camid 8. Saved manto d:\ESPQI results\2026\2\6\4_78202680648522_2T2T_0804\manto_online_8_4_78202680648522_2T2T_0804.bmp
+08:04:44.427 [Debug] 38444: DCK.Camera.CameraGrabManto.Build: manto ready 7 
+08:04:44.427 [Debug] 38444: DCK.Camera.CameraGrabManto.Build: station 2 camid 7. Saved manto d:\ESPQI results\2026\2\6\4_78202680648522_2T2T_0804\manto_online_7_4_78202680648522_2T2T_0804.bmp
+08:04:44.536 [Debug] 105692: DCK.Camera.CameraGrabManto.Build: stationid 2 camid 8. Saved lines d:\ESPQI results\2026\2\6\4_78202680648522_2T2T_0804\manto_lines_8_4_78202680648522_2T2T_0804.bmp
+08:04:44.536 [Debug] 31608: DCK.Camera.CameraGrabManto.Build: camera 8 Result -1
+08:04:44.536 [Debug] 31608: DCK.Camera.CameraGrabManto.Build: camera 8 Built -1
+08:04:44.536 [Debug] 31608: DCK.Camera.DoSnapped: camera Cam 8 acquisitiondone Memory 39918 
+08:04:44.536 [Debug] 66424: DCK.Station.CameraAcquisitionDone: stationid 2 Cam=8
+08:04:44.567 [Debug] 39636: DCK.Camera.CameraGrabManto.Build: stationid 2 camid 7. Saved lines d:\ESPQI results\2026\2\6\4_78202680648522_2T2T_0804\manto_lines_7_4_78202680648522_2T2T_0804.bmp
+08:04:44.567 [Debug] 15276: DCK.Camera.CameraGrabManto.Build: camera 7 Result -1
+08:04:44.567 [Debug] 15276: DCK.Camera.CameraGrabManto.Build: camera 7 Built -1
+08:04:44.567 [Debug] 15276: DCK.Camera.DoSnapped: camera Cam 7 acquisitiondone Memory 39918 
+08:04:44.567 [Debug] 66424: DCK.Station.CameraAcquisitionDone: stationid 2 Cam=7
+08:04:44.567 [Debug] 66424: DCK.Station.CameraAcquisitionDone: stationid 2 AllAcquisitionDone
+08:04:44.567 [Debug] 66424: DCK.Station.StationAcquisitionDone: Station=2
+08:04:44.567 [Debug] 66424: DCK.Station.StationAcquisitionDone: Station=2 SQI.JOB.DONE=true 06/02/26 08:04:44
+08:04:44.567 [Debug] 49932: DCK.Station.Initialize.Inspecting stationid 2
+08:04:44.567 [Debug] 49932: TStation.ResetMasterEvent: stationid 2 MasterDone ResetEvent
+08:04:44.567 [Debug] 49932: DCK.Station.Initialize.Inspecting: stationid 2 begin inspection
+08:04:44.567 [Debug] 49932: TStationSide.Reset: Side.Id=6
+08:04:44.567 [Debug] 49932: TStationSide.Reset: Side.Id=9
+08:04:44.567 [Debug] 49932: TStationSide.Reset: Side.Id=10
+08:04:44.567 [Debug] 49932: TStationSide.Reset: Side.Id=5
+08:04:44.567 [Debug] 49932: TStationSide.Reset: Side.Id=8
+08:04:44.567 [Debug] 115540: TStationSide.Inspect: station 2 Side.Id=6 Begin
+08:04:44.567 [Debug] 49932: TStationSide.Reset: Side.Id=4
+08:04:44.567 [Debug] 29604: TStationSide.Inspect: station 2 Side.Id=9 Begin
+08:04:44.567 [Debug] 83520: TStationSide.Inspect: station 2 Side.Id=10 Begin
+08:04:44.567 [Debug] 49932: TStationSide.Reset: Side.Id=7
+08:04:44.567 [Debug] 29492: TStationSide.Inspect: station 2 Side.Id=5 Begin
+08:04:44.567 [Debug] 49932: TStationSide.Reset: Side.Id=3
+08:04:44.567 [Debug] 61620: TStationSide.Inspect: station 2 Side.Id=8 Begin
+08:04:44.567 [Debug] 124324: TStationSide.Inspect: station 2 Side.Id=4 Begin
+08:04:44.567 [Debug] 49932: TStationSide.Reset: Side.Id=2
+08:04:44.567 [Debug] 62016: TStationSide.Inspect: station 2 Side.Id=7 Begin
+08:04:44.567 [Debug] 49932: TStationSide.Reset: Side.Id=1
+08:04:44.567 [Debug] 135416: TStationSide.Inspect: station 2 Side.Id=3 Begin
+08:04:44.567 [Info] 49932: TStation.WaitForInspect: stationid 2 waiting sideId 6...
+08:04:44.567 [Debug] 65332: TStationSide.Inspect: station 2 Side.Id=2 Begin
+08:04:44.567 [Debug] 96648: DCK.HoleAutoFeature.DoApply: BEGIN ROOF LEFT LINE c9 Memory 39921 MB
+08:04:44.567 [Debug] 29132: DCK.HoleAutoFeature.DoApply: BEGIN ROOF LEFT LINE c5 Memory 39921 MB
+08:04:44.567 [Debug] 57784: DCK.HoleAutoFeature.DoApply: BEGIN ROOF LEFT LINE c10 Memory 39922 MB
+08:04:44.567 [Debug] 27316: TStationSide.Inspect: station 2 Side.Id=1 Begin
+08:04:44.567 [Debug] 132752: DCK.HoleAutoFeature.DoApply: BEGIN ROOF LEFT LINE c4 Memory 39923 MB
+08:04:44.567 [Debug] 44724: DCK.HoleAutoFeature.DoApply: BEGIN REAR LEFT SIDE c7 Memory 39924 MB
+08:04:44.583 [Debug] 74256: DCK.HoleAutoFeature.DoApply: BEGIN FRONT LEFT SIDE c1 Memory 39910 MB
+08:04:44.583 [Debug] 115608: DCK.HoleAutoFeature.DoApply: BEGIN FRONT LEFT DOOR c6 Memory 39910 MB
+08:04:44.599 [Debug] 60640: DCK.HoleAutoFeature.DoApply: BEGIN REAR LEFT DOOR c7 Memory 39910 MB
+08:04:44.614 [Debug] 138544: DCK.HoleAutoFeature.DoApply: BEGIN FRONT LEFT SIDE c4 Memory 39910 MB
+08:04:44.614 [Debug] 60652: DCK.HoleAutoFeature.DoApply: BEGIN REAR LEFT DOOR c4 Memory 39910 MB
+08:04:44.630 [Debug] 13044: DCK.HoleAutoFeature.DoApply: BEGIN FRONT LEFT DOOR c2 Memory 39910 MB
+08:04:44.646 [Debug] 66424: DCK.CameraGrab.Enabled 1: False
+08:04:44.646 [Info] 66424: TCameraGrab.SetGrabbing: Camid 1 enter grabbing=False
+08:04:44.646 [Info] 66424: TCamera.SetGrabbing: cam Cam 1 -> False. Enable Acquisition = True
+08:04:44.646 [Info] 66424: TCameraGrab.SetGrabbing: Camid 1 grabbing=False
+08:04:44.646 [Debug] 66424: DCK.CameraGrab.Enabled 2: False
+08:04:44.646 [Info] 66424: TCameraGrab.SetGrabbing: Camid 2 enter grabbing=False
+08:04:44.646 [Info] 66424: TCamera.SetGrabbing: cam Cam 2 -> False. Enable Acquisition = True
+08:04:44.646 [Info] 66424: TCameraGrab.SetGrabbing: Camid 2 grabbing=False
+08:04:44.646 [Debug] 66424: DCK.CameraGrab.Enabled 3: False
+08:04:44.646 [Info] 66424: TCameraGrab.SetGrabbing: Camid 3 enter grabbing=False
+08:04:44.646 [Info] 66424: TCamera.SetGrabbing: cam Cam 3 -> False. Enable Acquisition = True
+08:04:44.646 [Info] 66424: TCameraGrab.SetGrabbing: Camid 3 grabbing=False
+08:04:44.646 [Debug] 66424: DCK.CameraGrab.Enabled 4: False
+08:04:44.646 [Info] 66424: TCameraGrab.SetGrabbing: Camid 4 enter grabbing=False
+08:04:44.646 [Info] 66424: TCamera.SetGrabbing: cam Cam 4 -> False. Enable Acquisition = True
+08:04:44.646 [Info] 66424: TCameraGrab.SetGrabbing: Camid 4 grabbing=False
+08:04:44.646 [Debug] 66424: DCK.CameraGrab.Enabled 5: False
+08:04:44.646 [Info] 66424: TCameraGrab.SetGrabbing: Camid 5 enter grabbing=False
+08:04:44.646 [Info] 66424: TCamera.SetGrabbing: cam Cam 5 -> False. Enable Acquisition = True
+08:04:44.646 [Info] 66424: TCameraGrab.SetGrabbing: Camid 5 grabbing=False
+08:04:44.646 [Debug] 66424: DCK.CameraGrab.Enabled 6: False
+08:04:44.646 [Info] 66424: TCameraGrab.SetGrabbing: Camid 6 enter grabbing=False
+08:04:44.646 [Info] 66424: TCamera.SetGrabbing: cam Cam 6 -> False. Enable Acquisition = True
+08:04:44.646 [Info] 66424: TCameraGrab.SetGrabbing: Camid 6 grabbing=False
+08:04:44.646 [Debug] 66424: DCK.CameraGrab.Enabled 7: False
+08:04:44.646 [Info] 66424: TCameraGrab.SetGrabbing: Camid 7 enter grabbing=False
+08:04:44.646 [Info] 66424: TCamera.SetGrabbing: cam Cam 7 -> False. Enable Acquisition = True
+08:04:44.646 [Info] 66424: TCameraGrab.SetGrabbing: Camid 7 grabbing=False
+08:04:44.646 [Debug] 66424: DCK.CameraGrab.Enabled 8: False
+08:04:44.646 [Info] 66424: TCameraGrab.SetGrabbing: Camid 8 enter grabbing=False
+08:04:44.646 [Info] 66424: TCamera.SetGrabbing: cam Cam 8 -> False. Enable Acquisition = True
+08:04:44.646 [Info] 66424: TCameraGrab.SetGrabbing: Camid 8 grabbing=False
+08:04:44.646 [Debug] 66424: DCK.CameraGrab.Enabled 9: False
+08:04:44.646 [Info] 66424: TCameraGrab.SetGrabbing: Camid 9 enter grabbing=False
+08:04:44.646 [Info] 66424: TCamera.SetGrabbing: cam Cam 9 -> False. Enable Acquisition = True
+08:04:44.646 [Info] 66424: TCameraGrab.SetGrabbing: Camid 9 grabbing=False
+08:04:44.646 [Debug] 66424: DCK.CameraGrab.Enabled 10: False
+08:04:44.646 [Info] 66424: TCameraGrab.SetGrabbing: Camid 10 enter grabbing=False
+08:04:44.646 [Info] 66424: TCamera.SetGrabbing: cam Cam 10 -> False. Enable Acquisition = True
+08:04:44.646 [Info] 66424: TCameraGrab.SetGrabbing: Camid 10 grabbing=False
+08:04:44.646 [Debug] 18452: DCK.HoleAutoFeature.DoApply: BEGIN REAR LEFT SIDE c4 Memory 39910 MB
+08:04:44.646 [Debug] 66424: DCK.Station.PartInPosition.Down: Id = 2 State = Inspect
+08:04:44.646 [Info] 66424: TStation.SetEnableAcquisition: False
+08:04:44.646 [Debug] 66424: TCameraGrab.Finalize: SQI.CameraGrab.Finalize Grab : [Camera=1 Grab=1] ImageDataSet.Count=1275
+08:04:44.646 [Info] 66424: TCameraGrab.SetState: cam 1 Capturing to Finalizing
+08:04:44.646 [Info] 66424: TCameraGrab.Finalize: Cam 1 Grab = false. Temperature: Camera 0,00 Sensor 0,00 FPGA 0,00
+08:04:44.646 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM1_1LL] Stopping FGrabThread
+08:04:44.661 [Info] 13728: TCameraGrabThread.Execute: camera uid:2_CAM1_1LL end while Terminated = False callbackhandle = 1 waitobjects = 6471 FStopped = True 
+08:04:44.661 [Debug] 84880: DCK.HoleAutoFeature.DoApply: BEGIN REAR LEFT SIDE c6 Memory 39910 MB
+08:04:44.661 [Info] 13728: TCameraGrabThread.Execute: AcquisitionStop camera uid:2_CAM1_1LL
+08:04:44.661 [Info] 13728: TCameraGrabThread.Execute: PylonWaitObjectsDestroy camera uid:2_CAM1_1LL
+08:04:44.661 [Info] 13728: TCameraGrabThread.Execute: WaitObjects := 0 camera uid:2_CAM1_1LL
+08:04:44.661 [Info] 13728: TCameraGrabThread.Execute: PylonStreamGrabberCancelGrab camera uid:2_CAM1_1LL 
+08:04:44.677 [Debug] 87400: DCK.HoleAutoFeature.DoApply: BEGIN FRONT LEFT SIDE c2 Memory 39910 MB
+08:04:44.677 [Debug] 87400: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c2 master mask prepared in 0 ms Memory 39910 MB
+08:04:44.692 [Debug] 111504: DCK.HoleAutoFeature.DoApply: BEGIN FRONT LEFT SIDE c3 Memory 39990 MB
+08:04:44.708 [Info] 13728: TCameraGrabThread.Execute: PylonStreamGrabberFinishGrab camera uid:2_CAM1_1LL 
+08:04:44.708 [Info] 13728: TCameraGrabThread.Execute: PylonStreamGrabberClose camera uid:2_CAM1_1LL 
+08:04:44.708 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM1_1LL] After Stop
+08:04:44.708 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM1_1LL] After nil
+08:04:44.708 [Info] 66424: TCameraGrab.Finalize: Cam 1 Output enabled set to False
+08:04:44.708 [Info] 66424: TCameraGrab.SetState: cam 1 Finalizing to Idle
+08:04:44.708 [Debug] 66424: TCameraGrab.Finalize: SQI.CameraGrab.Finalize Grab : [Camera=2 Grab=1] ImageDataSet.Count=1381
+08:04:44.708 [Info] 66424: TCameraGrab.SetState: cam 2 Capturing to Finalizing
+08:04:44.708 [Info] 66424: TCameraGrab.Finalize: Cam 2 Grab = false. Temperature: Camera 0,00 Sensor 0,00 FPGA 0,00
+08:04:44.708 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM2_2LL] Stopping FGrabThread
+08:04:44.708 [Debug] 69880: DCK.HoleAutoFeature.DoApply: BEGIN FRONT LEFT DOOR c7 Memory 40077 MB
+08:04:44.708 [Info] 104968: TCameraGrabThread.Execute: camera uid:2_CAM2_2LL end while Terminated = False callbackhandle = 1 waitobjects = 6474 FStopped = True 
+08:04:44.708 [Info] 104968: TCameraGrabThread.Execute: AcquisitionStop camera uid:2_CAM2_2LL
+08:04:44.708 [Info] 104968: TCameraGrabThread.Execute: PylonWaitObjectsDestroy camera uid:2_CAM2_2LL
+08:04:44.708 [Info] 104968: TCameraGrabThread.Execute: WaitObjects := 0 camera uid:2_CAM2_2LL
+08:04:44.708 [Info] 104968: TCameraGrabThread.Execute: PylonStreamGrabberCancelGrab camera uid:2_CAM2_2LL 
+08:04:44.724 [Debug] 69584: DCK.HoleAutoFeature.DoApply: BEGIN REAR LEFT SIDE c8 Memory 40096 MB
+08:04:44.724 [Debug] 74896: DCK.HoleAutoFeature.DoApply: BEGIN FRONT LEFT SIDE c8 Memory 40091 MB
+08:04:44.724 [Debug] 21468: DCK.HoleAutoFeature.DoApply: BEGIN REAR LEFT DOOR c8 Memory 40061 MB
+08:04:44.739 [Debug] 66640: DCK.HoleAutoFeature.DoApply: BEGIN REAR LEFT DOOR c6 Memory 40007 MB
+08:04:44.755 [Info] 104968: TCameraGrabThread.Execute: PylonStreamGrabberFinishGrab camera uid:2_CAM2_2LL 
+08:04:44.755 [Info] 104968: TCameraGrabThread.Execute: PylonStreamGrabberClose camera uid:2_CAM2_2LL 
+08:04:44.755 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM2_2LL] After Stop
+08:04:44.755 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM2_2LL] After nil
+08:04:44.755 [Info] 66424: TCameraGrab.Finalize: Cam 2 Output enabled set to False
+08:04:44.755 [Info] 66424: TCameraGrab.SetState: cam 2 Finalizing to Idle
+08:04:44.755 [Debug] 66424: TCameraGrab.Finalize: SQI.CameraGrab.Finalize Grab : [Camera=3 Grab=1] ImageDataSet.Count=1434
+08:04:44.755 [Info] 66424: TCameraGrab.SetState: cam 3 Capturing to Finalizing
+08:04:44.755 [Info] 66424: TCameraGrab.Finalize: Cam 3 Grab = false. Temperature: Camera 0,00 Sensor 0,00 FPGA 0,00
+08:04:44.755 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM3_3LL] Stopping FGrabThread
+08:04:44.755 [Info] 45404: TCameraGrabThread.Execute: camera uid:2_CAM3_3LL end while Terminated = False callbackhandle = 1 waitobjects = 6479 FStopped = True 
+08:04:44.755 [Info] 45404: TCameraGrabThread.Execute: AcquisitionStop camera uid:2_CAM3_3LL
+08:04:44.755 [Info] 45404: TCameraGrabThread.Execute: PylonWaitObjectsDestroy camera uid:2_CAM3_3LL
+08:04:44.755 [Info] 45404: TCameraGrabThread.Execute: WaitObjects := 0 camera uid:2_CAM3_3LL
+08:04:44.755 [Info] 45404: TCameraGrabThread.Execute: PylonStreamGrabberCancelGrab camera uid:2_CAM3_3LL 
+08:04:44.802 [Debug] 27364: DCK.HoleAutoFeature.DoApply: BEGIN REAR LEFT SIDE c2 Memory 39918 MB
+08:04:44.802 [Info] 45404: TCameraGrabThread.Execute: PylonStreamGrabberFinishGrab camera uid:2_CAM3_3LL 
+08:04:44.802 [Info] 45404: TCameraGrabThread.Execute: PylonStreamGrabberClose camera uid:2_CAM3_3LL 
+08:04:44.802 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM3_3LL] After Stop
+08:04:44.802 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM3_3LL] After nil
+08:04:44.802 [Info] 66424: TCameraGrab.Finalize: Cam 3 Output enabled set to False
+08:04:44.802 [Info] 66424: TCameraGrab.SetState: cam 3 Finalizing to Idle
+08:04:44.802 [Debug] 66424: TCameraGrab.Finalize: SQI.CameraGrab.Finalize Grab : [Camera=4 Grab=1] ImageDataSet.Count=1237
+08:04:44.802 [Info] 66424: TCameraGrab.SetState: cam 4 Capturing to Finalizing
+08:04:44.802 [Info] 66424: TCameraGrab.Finalize: Cam 4 Grab = false. Temperature: Camera 0,00 Sensor 0,00 FPGA 0,00
+08:04:44.802 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM4_4LL] Stopping FGrabThread
+08:04:44.802 [Info] 65184: TCameraGrabThread.Execute: camera uid:2_CAM4_4LL end while Terminated = False callbackhandle = 1 waitobjects = 6473 FStopped = True 
+08:04:44.817 [Info] 65184: TCameraGrabThread.Execute: AcquisitionStop camera uid:2_CAM4_4LL
+08:04:44.817 [Info] 65184: TCameraGrabThread.Execute: PylonWaitObjectsDestroy camera uid:2_CAM4_4LL
+08:04:44.817 [Info] 65184: TCameraGrabThread.Execute: WaitObjects := 0 camera uid:2_CAM4_4LL
+08:04:44.817 [Info] 65184: TCameraGrabThread.Execute: PylonStreamGrabberCancelGrab camera uid:2_CAM4_4LL 
+08:04:44.817 [Debug] 80432: DCK.HoleAutoFeature.DoApply: BEGIN FRONT LEFT SIDE c6 Memory 39920 MB
+08:04:44.817 [Info] 65184: TCameraGrabThread.Execute: PylonStreamGrabberFinishGrab camera uid:2_CAM4_4LL 
+08:04:44.817 [Info] 65184: TCameraGrabThread.Execute: PylonStreamGrabberClose camera uid:2_CAM4_4LL 
+08:04:44.817 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM4_4LL] After Stop
+08:04:44.817 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM4_4LL] After nil
+08:04:44.817 [Info] 66424: TCameraGrab.Finalize: Cam 4 Output enabled set to False
+08:04:44.817 [Info] 66424: TCameraGrab.SetState: cam 4 Finalizing to Idle
+08:04:44.817 [Debug] 66424: TCameraGrab.Finalize: SQI.CameraGrab.Finalize Grab : [Camera=5 Grab=1] ImageDataSet.Count=1369
+08:04:44.817 [Info] 66424: TCameraGrab.SetState: cam 5 Capturing to Finalizing
+08:04:44.817 [Info] 66424: TCameraGrab.Finalize: Cam 5 Grab = false. Temperature: Camera 0,00 Sensor 0,00 FPGA 0,00
+08:04:44.817 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM5_5LL] Stopping FGrabThread
+08:04:44.833 [Info] 12780: TCameraGrabThread.Execute: camera uid:2_CAM5_5LL end while Terminated = False callbackhandle = 1 waitobjects = 6477 FStopped = True 
+08:04:44.833 [Debug] 113888: DCK.HoleAutoFeature.DoApply: BEGIN REAR LEFT DOOR c2 Memory 39922 MB
+08:04:44.833 [Info] 12780: TCameraGrabThread.Execute: AcquisitionStop camera uid:2_CAM5_5LL
+08:04:44.833 [Info] 12780: TCameraGrabThread.Execute: PylonWaitObjectsDestroy camera uid:2_CAM5_5LL
+08:04:44.833 [Info] 12780: TCameraGrabThread.Execute: WaitObjects := 0 camera uid:2_CAM5_5LL
+08:04:44.833 [Info] 12780: TCameraGrabThread.Execute: PylonStreamGrabberCancelGrab camera uid:2_CAM5_5LL 
+08:04:44.833 [Info] 12780: TCameraGrabThread.Execute: PylonStreamGrabberFinishGrab camera uid:2_CAM5_5LL 
+08:04:44.833 [Info] 12780: TCameraGrabThread.Execute: PylonStreamGrabberClose camera uid:2_CAM5_5LL 
+08:04:44.833 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM5_5LL] After Stop
+08:04:44.833 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM5_5LL] After nil
+08:04:44.849 [Info] 66424: TCameraGrab.Finalize: Cam 5 Output enabled set to False
+08:04:44.849 [Info] 66424: TCameraGrab.SetState: cam 5 Finalizing to Idle
+08:04:44.849 [Debug] 66424: TCameraGrab.Finalize: SQI.CameraGrab.Finalize Grab : [Camera=6 Grab=1] ImageDataSet.Count=1404
+08:04:44.849 [Info] 66424: TCameraGrab.SetState: cam 6 Capturing to Finalizing
+08:04:44.849 [Info] 66424: TCameraGrab.Finalize: Cam 6 Grab = false. Temperature: Camera 0,00 Sensor 0,00 FPGA 0,00
+08:04:44.849 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM6_2LR] Stopping FGrabThread
+08:04:44.849 [Debug] 24892: DCK.HoleAutoFeature.DoApply: BEGIN FRONT LEFT DOOR c4 Memory 39921 MB
+08:04:44.849 [Info] 94620: TCameraGrabThread.Execute: camera uid:2_CAM6_2LR end while Terminated = False callbackhandle = 1 waitobjects = 6475 FStopped = True 
+08:04:44.864 [Info] 94620: TCameraGrabThread.Execute: AcquisitionStop camera uid:2_CAM6_2LR
+08:04:44.864 [Info] 94620: TCameraGrabThread.Execute: PylonWaitObjectsDestroy camera uid:2_CAM6_2LR
+08:04:44.864 [Info] 94620: TCameraGrabThread.Execute: WaitObjects := 0 camera uid:2_CAM6_2LR
+08:04:44.864 [Info] 94620: TCameraGrabThread.Execute: PylonStreamGrabberCancelGrab camera uid:2_CAM6_2LR 
+08:04:44.864 [Debug] 124372: DCK.HoleAutoFeature.DoApply: BEGIN REAR LEFT DOOR c1 Memory 39919 MB
+08:04:44.864 [Info] 94620: TCameraGrabThread.Execute: PylonStreamGrabberFinishGrab camera uid:2_CAM6_2LR 
+08:04:44.864 [Info] 94620: TCameraGrabThread.Execute: PylonStreamGrabberClose camera uid:2_CAM6_2LR 
+08:04:44.864 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM6_2LR] After Stop
+08:04:44.864 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM6_2LR] After nil
+08:04:44.864 [Info] 66424: TCameraGrab.Finalize: Cam 6 Output enabled set to False
+08:04:44.864 [Info] 66424: TCameraGrab.SetState: cam 6 Finalizing to Idle
+08:04:44.864 [Debug] 66424: TCameraGrab.Finalize: SQI.CameraGrab.Finalize Grab : [Camera=7 Grab=1] ImageDataSet.Count=1505
+08:04:44.864 [Info] 66424: TCameraGrab.SetState: cam 7 Capturing to Finalizing
+08:04:44.864 [Info] 66424: TCameraGrab.Finalize: Cam 7 Grab = false. Temperature: Camera 0,00 Sensor 0,00 FPGA 0,00
+08:04:44.864 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM7_3LR] Stopping FGrabThread
+08:04:44.880 [Info] 15276: TCameraGrabThread.Execute: camera uid:2_CAM7_3LR end while Terminated = False callbackhandle = 1 waitobjects = 6480 FStopped = True 
+08:04:44.880 [Debug] 43912: DCK.HoleAutoFeature.DoApply: BEGIN FRONT LEFT DOOR c1 Memory 39920 MB
+08:04:44.880 [Info] 15276: TCameraGrabThread.Execute: AcquisitionStop camera uid:2_CAM7_3LR
+08:04:44.880 [Info] 15276: TCameraGrabThread.Execute: PylonWaitObjectsDestroy camera uid:2_CAM7_3LR
+08:04:44.880 [Info] 15276: TCameraGrabThread.Execute: WaitObjects := 0 camera uid:2_CAM7_3LR
+08:04:44.880 [Info] 15276: TCameraGrabThread.Execute: PylonStreamGrabberCancelGrab camera uid:2_CAM7_3LR 
+08:04:44.895 [Info] 15276: TCameraGrabThread.Execute: PylonStreamGrabberFinishGrab camera uid:2_CAM7_3LR 
+08:04:44.895 [Info] 15276: TCameraGrabThread.Execute: PylonStreamGrabberClose camera uid:2_CAM7_3LR 
+08:04:44.895 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM7_3LR] After Stop
+08:04:44.895 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM7_3LR] After nil
+08:04:44.895 [Info] 66424: TCameraGrab.Finalize: Cam 7 Output enabled set to False
+08:04:44.895 [Info] 66424: TCameraGrab.SetState: cam 7 Finalizing to Idle
+08:04:44.895 [Debug] 66424: TCameraGrab.Finalize: SQI.CameraGrab.Finalize Grab : [Camera=8 Grab=1] ImageDataSet.Count=1505
+08:04:44.895 [Info] 66424: TCameraGrab.SetState: cam 8 Capturing to Finalizing
+08:04:44.895 [Info] 66424: TCameraGrab.Finalize: Cam 8 Grab = false. Temperature: Camera 0,00 Sensor 0,00 FPGA 0,00
+08:04:44.895 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM8_4LR] Stopping FGrabThread
+08:04:44.895 [Debug] 83008: DCK.HoleAutoFeature.DoApply: BEGIN FRONT LEFT DOOR c3 Memory 39913 MB
+08:04:44.911 [Info] 31608: TCameraGrabThread.Execute: camera uid:2_CAM8_4LR end while Terminated = False callbackhandle = 1 waitobjects = 6476 FStopped = True 
+08:04:44.911 [Info] 31608: TCameraGrabThread.Execute: AcquisitionStop camera uid:2_CAM8_4LR
+08:04:44.911 [Info] 31608: TCameraGrabThread.Execute: PylonWaitObjectsDestroy camera uid:2_CAM8_4LR
+08:04:44.911 [Info] 31608: TCameraGrabThread.Execute: WaitObjects := 0 camera uid:2_CAM8_4LR
+08:04:44.911 [Info] 31608: TCameraGrabThread.Execute: PylonStreamGrabberCancelGrab camera uid:2_CAM8_4LR 
+08:04:44.911 [Info] 31608: TCameraGrabThread.Execute: PylonStreamGrabberFinishGrab camera uid:2_CAM8_4LR 
+08:04:44.911 [Info] 31608: TCameraGrabThread.Execute: PylonStreamGrabberClose camera uid:2_CAM8_4LR 
+08:04:44.911 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM8_4LR] After Stop
+08:04:44.911 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM8_4LR] After nil
+08:04:44.911 [Info] 66424: TCameraGrab.Finalize: Cam 8 Output enabled set to False
+08:04:44.911 [Info] 66424: TCameraGrab.SetState: cam 8 Finalizing to Idle
+08:04:44.911 [Debug] 66424: TCameraGrab.Finalize: SQI.CameraGrab.Finalize Grab : [Camera=9 Grab=1] ImageDataSet.Count=1470
+08:04:44.911 [Info] 66424: TCameraGrab.SetState: cam 9 Capturing to Finalizing
+08:04:44.911 [Info] 66424: TCameraGrab.Finalize: Cam 9 Grab = false. Temperature: Camera 0,00 Sensor 0,00 FPGA 0,00
+08:04:44.911 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM9_5LR] Stopping FGrabThread
+08:04:44.927 [Info] 40412: TCameraGrabThread.Execute: camera uid:2_CAM9_5LR end while Terminated = False callbackhandle = 1 waitobjects = 6478 FStopped = True 
+08:04:44.927 [Debug] 14424: DCK.HoleAutoFeature.DoApply: BEGIN REAR LEFT SIDE c9 Memory 39913 MB
+08:04:44.927 [Debug] 6336: DCK.HoleAutoFeature.DoApply: BEGIN REAR LEFT SIDE c5 Memory 39913 MB
+08:04:44.927 [Debug] 68708: DCK.HoleAutoFeature.DoApply: BEGIN REAR LEFT DOOR c5 Memory 39913 MB
+08:04:44.927 [Info] 40412: TCameraGrabThread.Execute: AcquisitionStop camera uid:2_CAM9_5LR
+08:04:44.927 [Info] 40412: TCameraGrabThread.Execute: PylonWaitObjectsDestroy camera uid:2_CAM9_5LR
+08:04:44.927 [Info] 40412: TCameraGrabThread.Execute: WaitObjects := 0 camera uid:2_CAM9_5LR
+08:04:44.927 [Info] 40412: TCameraGrabThread.Execute: PylonStreamGrabberCancelGrab camera uid:2_CAM9_5LR 
+08:04:44.942 [Debug] 71244: DCK.HoleAutoFeature.DoApply: BEGIN FRONT LEFT DOOR c8 Memory 39913 MB
+08:04:44.942 [Info] 40412: TCameraGrabThread.Execute: PylonStreamGrabberFinishGrab camera uid:2_CAM9_5LR 
+08:04:44.942 [Info] 40412: TCameraGrabThread.Execute: PylonStreamGrabberClose camera uid:2_CAM9_5LR 
+08:04:44.942 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM9_5LR] After Stop
+08:04:44.942 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM9_5LR] After nil
+08:04:44.942 [Info] 66424: TCameraGrab.Finalize: Cam 9 Output enabled set to False
+08:04:44.942 [Info] 66424: TCameraGrab.SetState: cam 9 Finalizing to Idle
+08:04:44.942 [Debug] 66424: TCameraGrab.Finalize: SQI.CameraGrab.Finalize Grab : [Camera=10 Grab=1] ImageDataSet.Count=1339
+08:04:44.942 [Info] 66424: TCameraGrab.SetState: cam 10 Capturing to Finalizing
+08:04:44.942 [Info] 66424: TCameraGrab.Finalize: Cam 10 Grab = false. Temperature: Camera 0,00 Sensor 0,00 FPGA 0,00
+08:04:44.942 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM10_6LR] Stopping FGrabThread
+08:04:44.942 [Debug] 87400: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c2 mask solve done in 273 ms Memory 39910 MB
+08:04:44.942 [Debug] 87400: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c2 T[11,714966,-1,495804], R[-0,000556,0,000556], S[0,999262,1,000000] mask c:\eines\dent check\data\mask\4_tiguan l\cam2_master.ebm set in 273 ms serialnumber 78202680648522 Memory 39910 MB
+08:04:44.942 [Debug] 87400: DCK.HoleAutoFeature.DoApply: translate (902,67, 85,65) Memory 39910 MB
+08:04:44.942 [Debug] 87400: DCK.HoleAutoFeature.DoApply: stretch (15809,03, 481,32) Memory 39910 MB
+08:04:44.942 [Debug] 68708: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c5 data arrived Memory 39910 Cache 1276 MB
+08:04:44.942 [Debug] 71244: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c8 data arrived Memory 39910 Cache 1276 MB
+08:04:44.942 [Debug] 6336: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c5 data arrived Memory 39910 Cache 1276 MB
+08:04:44.942 [Debug] 57784: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c10 data arrived Memory 39910 Cache 1276 MB
+08:04:44.942 [Debug] 111504: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c3 data arrived Memory 39910 Cache 1276 MB
+08:04:44.942 [Debug] 14424: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c9 data arrived Memory 39910 Cache 1276 MB
+08:04:44.942 [Debug] 21468: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c8 data arrived Memory 39910 Cache 1276 MB
+08:04:44.942 [Warning] 6336: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c5 mask NOT prepared in 0 ms Memory 39910 Cache 1276 MB
+08:04:44.942 [Debug] 96648: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c9 data arrived Memory 39910 Cache 1276 MB
+08:04:44.942 [Debug] 69880: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c7 data arrived Memory 39910 Cache 1276 MB
+08:04:44.942 [Warning] 21468: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c8 mask NOT prepared in 0 ms Memory 39910 Cache 1276 MB
+08:04:44.942 [Debug] 43912: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c1 data arrived Memory 39910 Cache 1276 MB
+08:04:44.942 [Debug] 84880: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c6 data arrived Memory 39910 Cache 1276 MB
+08:04:44.942 [Debug] 27364: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c2 data arrived Memory 39910 Cache 1276 MB
+08:04:44.942 [Debug] 74256: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c1 data arrived Memory 39910 Cache 1276 MB
+08:04:44.942 [Warning] 96648: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c9 mask NOT prepared in 0 ms Memory 39910 Cache 1276 MB
+08:04:44.942 [Debug] 132752: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c4 data arrived Memory 39910 Cache 1276 MB
+08:04:44.942 [Warning] 27364: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c2 mask NOT prepared in 0 ms Memory 39910 Cache 1276 MB
+08:04:44.942 [Debug] 74896: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c8 data arrived Memory 39910 Cache 1276 MB
+08:04:44.942 [Debug] 83008: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c3 data arrived Memory 39910 Cache 1276 MB
+08:04:44.942 [Warning] 74256: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c1 mask NOT prepared in 0 ms Memory 39910 Cache 1276 MB
+08:04:44.942 [Debug] 29132: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c5 data arrived Memory 39910 Cache 1276 MB
+08:04:44.942 [Debug] 27364: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c2 mask finished in 0 ms Memory 39910 Cache 1276 MB
+08:04:44.942 [Warning] 74896: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c8 mask NOT prepared in 0 ms Memory 39910 Cache 1276 MB
+08:04:44.942 [Warning] 83008: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c3 mask NOT prepared in 0 ms Memory 39910 Cache 1276 MB
+08:04:44.942 [Debug] 113888: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c2 data arrived Memory 39910 Cache 1276 MB
+08:04:44.942 [Debug] 69584: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c8 data arrived Memory 39910 Cache 1276 MB
+08:04:44.942 [Debug] 44724: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c7 data arrived Memory 39910 Cache 1276 MB
+08:04:44.942 [Warning] 113888: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c2 mask NOT prepared in 0 ms Memory 39910 Cache 1276 MB
+08:04:44.942 [Warning] 69584: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c8 mask NOT prepared in 0 ms Memory 39910 Cache 1276 MB
+08:04:44.942 [Warning] 29132: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c5 mask NOT prepared in 0 ms Memory 39910 Cache 1276 MB
+08:04:44.942 [Warning] 44724: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c7 mask NOT prepared in 0 ms Memory 39910 Cache 1276 MB
+08:04:44.942 [Debug] 113888: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c2 mask finished in 0 ms Memory 39910 Cache 1276 MB
+08:04:44.942 [Debug] 124372: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c1 data arrived Memory 39910 Cache 1276 MB
+08:04:44.942 [Warning] 124372: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c1 mask NOT prepared in 0 ms Memory 39910 Cache 1276 MB
+08:04:44.942 [Debug] 80432: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c6 data arrived Memory 39910 Cache 1276 MB
+08:04:44.942 [Warning] 80432: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c6 mask NOT prepared in 0 ms Memory 39910 Cache 1276 MB
+08:04:44.942 [Debug] 60640: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c7 data arrived Memory 39910 Cache 1276 MB
+08:04:44.942 [Warning] 60640: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c7 mask NOT prepared in 0 ms Memory 39910 Cache 1276 MB
+08:04:44.942 [Debug] 13044: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c2 data arrived Memory 39910 Cache 1276 MB
+08:04:44.942 [Debug] 18452: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c4 data arrived Memory 39910 Cache 1276 MB
+08:04:44.942 [Warning] 13044: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c2 mask NOT prepared in 0 ms Memory 39910 Cache 1276 MB
+08:04:44.942 [Debug] 13044: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c2 mask finished in 0 ms Memory 39910 Cache 1276 MB
+08:04:44.942 [Warning] 18452: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c4 mask NOT prepared in 0 ms Memory 39910 Cache 1276 MB
+08:04:44.942 [Debug] 14424: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c9 mask processed done in 0 ms Memory 39911 Cache 1276 MB
+08:04:44.942 [Debug] 43912: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c1 mask processed done in 0 ms Memory 39911 Cache 1276 MB
+08:04:44.942 [Debug] 71244: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c8 mask processed done in 0 ms Memory 39911 Cache 1276 MB
+08:04:44.942 [Debug] 132752: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c4 mask processed done in 0 ms Memory 39911 Cache 1276 MB
+08:04:44.942 [Debug] 84880: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c6 mask processed done in 0 ms Memory 39911 Cache 1276 MB
+08:04:44.942 [Debug] 68708: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c5 mask processed done in 0 ms Memory 39911 Cache 1276 MB
+08:04:44.942 [Debug] 24892: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c4 data arrived Memory 39905 Cache 1276 MB
+08:04:44.942 [Warning] 24892: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c4 mask NOT prepared in 0 ms Memory 39905 Cache 1276 MB
+08:04:44.942 [Debug] 60652: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c4 data arrived Memory 39905 Cache 1276 MB
+08:04:44.942 [Warning] 60652: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c4 mask NOT prepared in 0 ms Memory 39905 Cache 1276 MB
+08:04:44.942 [Debug] 138544: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c4 data arrived Memory 39905 Cache 1276 MB
+08:04:44.942 [Warning] 138544: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c4 mask NOT prepared in 0 ms Memory 39905 Cache 1276 MB
+08:04:44.942 [Debug] 69880: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c7 mask processed done in 3 ms Memory 39901 Cache 1276 MB
+08:04:44.958 [Info] 75000: TCameraGrabThread.Execute: camera uid:2_CAM10_6LR end while Terminated = False callbackhandle = 1 waitobjects = 6472 FStopped = True 
+08:04:44.958 [Debug] 57784: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c10 mask processed done in 4 ms Memory 39900 Cache 1276 MB
+08:04:44.958 [Debug] 111504: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c3 mask processed done in 4 ms Memory 39900 Cache 1276 MB
+08:04:44.958 [Debug] 66876: DCK.HoleAutoFeature.DoApply: BEGIN REAR LEFT DOOR c3 Memory 39895 MB
+08:04:44.958 [Debug] 66876: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c3 data arrived Memory 39895 Cache 1276 MB
+08:04:44.958 [Warning] 66876: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c3 mask NOT prepared in 0 ms Memory 39895 Cache 1276 MB
+08:04:44.958 [Info] 75000: TCameraGrabThread.Execute: AcquisitionStop camera uid:2_CAM10_6LR
+08:04:44.958 [Info] 75000: TCameraGrabThread.Execute: PylonWaitObjectsDestroy camera uid:2_CAM10_6LR
+08:04:44.958 [Info] 75000: TCameraGrabThread.Execute: WaitObjects := 0 camera uid:2_CAM10_6LR
+08:04:44.958 [Info] 75000: TCameraGrabThread.Execute: PylonStreamGrabberCancelGrab camera uid:2_CAM10_6LR 
+08:04:44.958 [Debug] 66640: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c6 data arrived Memory 39896 Cache 1276 MB
+08:04:44.958 [Warning] 66640: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c6 mask NOT prepared in 0 ms Memory 39896 Cache 1276 MB
+08:04:44.958 [Debug] 115608: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c6 data arrived Memory 39896 Cache 1276 MB
+08:04:44.958 [Warning] 115608: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c6 mask NOT prepared in 0 ms Memory 39896 Cache 1276 MB
+08:04:44.958 [Debug] 96648: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c9 mask finished in 16 ms Memory 39910 Cache 1276 MB
+08:04:44.958 [Debug] 14424: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c9 mask solve done in 16 ms Memory 39910 Cache 1276 MB
+08:04:44.958 [Debug] 14424: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c9 mask finished in 16 ms Memory 39910 Cache 1276 MB
+08:04:44.958 [Info] 75000: TCameraGrabThread.Execute: PylonStreamGrabberFinishGrab camera uid:2_CAM10_6LR 
+08:04:44.958 [Info] 75000: TCameraGrabThread.Execute: PylonStreamGrabberClose camera uid:2_CAM10_6LR 
+08:04:44.958 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM10_6LR] After Stop
+08:04:44.958 [Debug] 66424: TCamera.SetGrab [Camera=uid:2_CAM10_6LR] After nil
+08:04:44.958 [Info] 66424: TCameraGrab.Finalize: Cam 10 Output enabled set to False
+08:04:44.958 [Info] 66424: TCameraGrab.SetState: cam 10 Finalizing to Idle
+08:04:44.974 [Debug] 43912: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c1 mask solve done in 35 ms Memory 40001 Cache 1276 MB
+08:04:44.974 [Debug] 43912: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c1 mask finished in 35 ms Memory 40001 Cache 1276 MB
+08:04:44.974 [Debug] 124372: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c1 mask finished in 35 ms Memory 40001 Cache 1276 MB
+08:04:44.989 [Debug] 74256: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c1 mask finished in 35 ms Memory 40001 Cache 1276 MB
+08:04:44.989 [Debug] 57784: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c10 mask solve done in 39 ms Memory 40025 Cache 1276 MB
+08:04:44.989 [Debug] 57784: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c10 mask finished in 39 ms Memory 40026 Cache 1276 MB
+08:04:44.989 [Debug] 29132: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c5 mask finished in 43 ms Memory 40044 Cache 1276 MB
+08:04:44.989 [Debug] 6336: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c5 mask finished in 43 ms Memory 40044 Cache 1276 MB
+08:04:44.989 [Debug] 68708: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c5 mask solve done in 43 ms Memory 40045 Cache 1276 MB
+08:04:44.989 [Debug] 68708: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c5 mask finished in 43 ms Memory 40045 Cache 1276 MB
+08:04:44.989 [Debug] 18452: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c4 mask finished in 44 ms Memory 40052 Cache 1276 MB
+08:04:44.989 [Debug] 132752: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c4 mask solve done in 44 ms Memory 40053 Cache 1276 MB
+08:04:44.989 [Debug] 132752: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c4 mask finished in 44 ms Memory 40053 Cache 1276 MB
+08:04:44.989 [Debug] 115608: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c6 mask finished in 36 ms Memory 40068 Cache 1276 MB
+08:04:44.989 [Debug] 80432: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c6 mask finished in 47 ms Memory 40068 Cache 1276 MB
+08:04:44.989 [Debug] 66640: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c6 mask finished in 36 ms Memory 40068 Cache 1276 MB
+08:04:44.989 [Debug] 84880: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c6 mask solve done in 47 ms Memory 40069 Cache 1276 MB
+08:04:44.989 [Debug] 84880: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c6 mask finished in 47 ms Memory 40069 Cache 1276 MB
+08:04:45.005 [Debug] 63672: DCK.HoleAutoFeature.DoApply: BEGIN REAR LEFT DOOR c9 Memory 40089 MB
+08:04:45.005 [Debug] 63672: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c9 data arrived Memory 40089 Cache 1276 MB
+08:04:45.005 [Warning] 63672: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c9 mask NOT prepared in 0 ms Memory 40089 Cache 1276 MB
+08:04:45.005 [Debug] 63672: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c9 mask finished in 0 ms Memory 40089 Cache 1276 MB
+08:04:45.005 [Debug] 69880: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c7 mask solve done in 55 ms Memory 40114 Cache 1276 MB
+08:04:45.005 [Debug] 69880: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c7 mask finished in 55 ms Memory 40114 Cache 1276 MB
+08:04:45.005 [Debug] 60640: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c7 mask finished in 55 ms Memory 40114 Cache 1276 MB
+08:04:45.005 [Debug] 44724: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c7 mask finished in 55 ms Memory 40115 Cache 1276 MB
+08:04:45.005 [Debug] 83008: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c3 mask finished in 56 ms Memory 40117 Cache 1276 MB
+08:04:45.005 [Debug] 66876: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c3 mask finished in 49 ms Memory 40117 Cache 1276 MB
+08:04:45.005 [Debug] 111504: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c3 mask solve done in 56 ms Memory 40117 Cache 1276 MB
+08:04:45.005 [Debug] 111504: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c3 mask finished in 56 ms Memory 40117 Cache 1276 MB
+08:04:45.005 [Debug] 138544: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c4 mask finished in 58 ms Memory 40139 Cache 1276 MB
+08:04:45.005 [Debug] 60652: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c4 mask finished in 58 ms Memory 40140 Cache 1276 MB
+08:04:45.005 [Debug] 24892: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c4 mask finished in 59 ms Memory 40140 Cache 1276 MB
+08:04:45.005 [Debug] 69584: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c8 mask finished in 62 ms Memory 40148 Cache 1276 MB
+08:04:45.005 [Debug] 71244: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c8 mask solve done in 62 ms Memory 40149 Cache 1276 MB
+08:04:45.005 [Debug] 71244: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c8 mask finished in 62 ms Memory 40149 Cache 1276 MB
+08:04:45.020 [Debug] 74896: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c8 mask finished in 79 ms Memory 40229 Cache 1276 MB
+08:04:45.020 [Debug] 21468: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c8 mask finished in 79 ms Memory 40229 Cache 1276 MB
+08:04:45.442 [Debug] 93320: DCK.HoleAutoFeature.DoApply: BEGIN REAR LEFT SIDE c3 Memory 40337 MB
+08:04:45.442 [Debug] 93320: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c3 data arrived Memory 40337 Cache 1276 MB
+08:04:45.442 [Warning] 93320: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c3 mask NOT prepared in 0 ms Memory 40337 Cache 1276 MB
+08:04:45.442 [Debug] 93320: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c3 mask finished in 0 ms Memory 40337 Cache 1276 MB
+08:04:45.505 [Debug] 57784: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c10 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 515 ms Memory 40322 MB
+08:04:45.505 [Debug] 57784: DCK.HoleAutoFeature.DoApply: manto masked ROOF LEFT LINE c10. r = [1252,1,11699,1195] Memory 40322 
+08:04:45.505 [Debug] 57784: TFeature.drawExclusionZones: end part ROOF LEFT LINE cam 10 in 0 ms(0 exclusion zones)
+08:04:45.505 [Debug] 43912: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c1 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 530 ms Memory 40331 MB
+08:04:45.505 [Debug] 43912: DCK.HoleAutoFeature.DoApply: manto masked FRONT LEFT DOOR c1. r = [1417,1,4926,878] Memory 40331 
+08:04:45.505 [Debug] 43912: TFeature.drawExclusionZones: end part FRONT LEFT DOOR cam 1 in 0 ms(0 exclusion zones)
+08:04:45.505 [Debug] 124372: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c1 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 530 ms Memory 40329 MB
+08:04:45.505 [Debug] 124372: DCK.HoleAutoFeature.DoApply: manto masked REAR LEFT DOOR c1. r = [4920,-1,7807,527] Memory 40329 
+08:04:45.505 [Debug] 124372: TFeature.drawExclusionZones: end part REAR LEFT DOOR cam 1 in 0 ms(0 exclusion zones)
+08:04:45.505 [Debug] 74256: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c1 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 530 ms Memory 40329 MB
+08:04:45.505 [Debug] 74256: DCK.HoleAutoFeature.DoApply: manto masked FRONT LEFT SIDE c1. r = [926,1,1514,1043] Memory 40329 
+08:04:45.505 [Debug] 74256: TFeature.drawExclusionZones: end part FRONT LEFT SIDE cam 1 in 0 ms(0 exclusion zones)
+08:04:45.520 [Debug] 14424: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c9 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 549 ms Memory 40321 MB
+08:04:45.520 [Debug] 96648: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c9 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 550 ms Memory 40321 MB
+08:04:45.520 [Debug] 96648: DCK.HoleAutoFeature.DoApply: manto masked ROOF LEFT LINE c9. r = [8863,-3,12721,1084] Memory 40321 
+08:04:45.520 [Debug] 14424: DCK.HoleAutoFeature.DoApply: manto masked REAR LEFT SIDE c9. r = [8863,735,12823,1194] Memory 40321 
+08:04:45.520 [Debug] 14424: TFeature.drawExclusionZones: end part REAR LEFT SIDE cam 9 in 0 ms(0 exclusion zones)
+08:04:45.520 [Debug] 96648: TFeature.drawExclusionZones: end part ROOF LEFT LINE cam 9 in 0 ms(0 exclusion zones)
+08:04:45.520 [Debug] 63672: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c9 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 515 ms Memory 40321 MB
+08:04:45.520 [Debug] 63672: DCK.HoleAutoFeature.DoApply: manto masked REAR LEFT DOOR c9. r = [5849,930,8994,1197] Memory 40321 
+08:04:45.520 [Debug] 63672: TFeature.drawExclusionZones: end part REAR LEFT DOOR cam 9 in 0 ms(0 exclusion zones)
+08:04:45.536 [Debug] 63672: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c9 mask $40 in 17 ms Memory 40398 MB
+08:04:45.552 [Debug] 14424: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c9 mask $40 in 30 ms Memory 40445 MB
+08:04:45.567 [Debug] 74256: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c1 mask $40 in 32 ms Memory 40494 MB
+08:04:45.567 [Debug] 124372: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c1 mask $40 in 33 ms Memory 40503 MB
+08:04:45.583 [Debug] 43912: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c1 mask $40 in 43 ms Memory 40538 MB
+08:04:45.583 [Debug] 57784: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c10 mask $40 in 72 ms Memory 40561 MB
+08:04:45.614 [Debug] 96648: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c9 mask $40 in 86 ms Memory 40609 MB
+08:04:45.614 [Debug] 29132: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c5 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 629 ms Memory 40591 MB
+08:04:45.614 [Debug] 29132: DCK.HoleAutoFeature.DoApply: manto masked ROOF LEFT LINE c5. r = [1218,1,11927,1195] Memory 40589 
+08:04:45.614 [Debug] 29132: TFeature.drawExclusionZones: end part ROOF LEFT LINE cam 5 in 0 ms(0 exclusion zones)
+08:04:45.614 [Debug] 6336: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c5 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 629 ms Memory 40589 MB
+08:04:45.614 [Debug] 6336: DCK.HoleAutoFeature.DoApply: manto masked REAR LEFT SIDE c5. r = [9342,667,12219,1195] Memory 40589 
+08:04:45.614 [Debug] 6336: TFeature.drawExclusionZones: end part REAR LEFT SIDE cam 5 in 0 ms(0 exclusion zones)
+08:04:45.614 [Debug] 68708: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c5 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 629 ms Memory 40589 MB
+08:04:45.614 [Debug] 68708: DCK.HoleAutoFeature.DoApply: manto masked REAR LEFT DOOR c5. r = [5936,907,9432,1196] Memory 40589 
+08:04:45.614 [Debug] 68708: TFeature.drawExclusionZones: end part REAR LEFT DOOR cam 5 in 0 ms(0 exclusion zones)
+08:04:45.614 [Debug] 14424: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c9 erosion in 66 ms Memory 40587 MB
+08:04:45.630 [Debug] 14424: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c9 
+08:04:45.645 [Debug] 68708: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c5 mask $40 in 17 ms Memory 40589 MB
+08:04:45.645 [Debug] 63672: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c9 erosion in 107 ms Memory 40580 MB
+08:04:45.645 [Debug] 6336: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c5 mask $40 in 19 ms Memory 40580 MB
+08:04:45.645 [Debug] 63672: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c9 
+08:04:45.661 [Debug] 63672: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c9 Fill r[5849,930,8994,1197] Memory 40639 MB
+08:04:45.661 [Debug] 63672: TFeature.drawExclusionZones: end part REAR LEFT DOOR cam 9 in 0 ms(0 exclusion zones)
+08:04:45.661 [Debug] 43912: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c1 erosion in 86 ms Memory 40644 MB
+08:04:45.677 [Debug] 63672: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c9 reducing 0 to 0 tasks size sendinterludio Memory 40637 MB
+08:04:45.677 [Debug] 63672: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c9 waiting 0 tasks sendinterludio Memory 40637 MB
+08:04:45.677 [Debug] 63672: DCK.HoleAutoFeature.DoApply: END REAR LEFT DOOR c9. Region=[5849,930,8994,1197]. 4 polygon points Memory 40637 MB
+08:04:45.677 [Info] 63672: THoleAutoFeature.DoApply.Times 9 674,85 515,68 0,00 515,66 0,00 24,30 107,77 25,51 3,35 3,25 1,99 0,69 0,21 0,00 0,61 0,01 0,00 0,00 0,00 0,00 0,00 0,00
+08:04:45.692 [Debug] 52876: DCK.HoleAutoFeature.DoApply: BEGIN FRONT LEFT SIDE c7 Memory 40633 MB
+08:04:45.692 [Debug] 52876: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c7 data arrived Memory 40633 Cache 1276 MB
+08:04:45.692 [Warning] 52876: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c7 mask NOT prepared in 0 ms Memory 40633 Cache 1276 MB
+08:04:45.692 [Debug] 52876: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c7 mask finished in 0 ms Memory 40633 Cache 1276 MB
+08:04:45.692 [Debug] 74256: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c1 erosion in 125 ms Memory 40650 MB
+08:04:45.692 [Debug] 87400: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c2 mask assigned in 749 ms Memory 40630 MB
+08:04:45.692 [Debug] 113888: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c2 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from  set in 748 ms Memory 40630 MB
+08:04:45.692 [Debug] 87400: DCK.HoleAutoFeature.DoApply: manto masked FRONT LEFT SIDE c2. r = [-12,2,3650,1199] Memory 40630 
+08:04:45.692 [Debug] 113888: DCK.HoleAutoFeature.DoApply: manto masked REAR LEFT DOOR c2. r = [8535,-3,13705,1194] Memory 40630 
+08:04:45.692 [Debug] 87400: TFeature.drawExclusionZones: end part FRONT LEFT SIDE cam 2 in 0 ms(0 exclusion zones)
+08:04:45.692 [Debug] 113888: TFeature.drawExclusionZones: end part REAR LEFT DOOR cam 2 in 0 ms(0 exclusion zones)
+08:04:45.692 [Debug] 27364: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c2 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from  set in 749 ms Memory 40630 MB
+08:04:45.692 [Debug] 27364: DCK.HoleAutoFeature.DoApply: manto masked REAR LEFT SIDE c2. r = [13535,-6,17310,760] Memory 40630 
+08:04:45.692 [Debug] 27364: TFeature.drawExclusionZones: end part REAR LEFT SIDE cam 2 in 0 ms(0 exclusion zones)
+08:04:45.692 [Debug] 13044: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c2 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from  set in 748 ms Memory 40630 MB
+08:04:45.692 [Debug] 13044: DCK.HoleAutoFeature.DoApply: manto masked FRONT LEFT DOOR c2. r = [3607,0,8656,1197] Memory 40630 
+08:04:45.692 [Debug] 13044: TFeature.drawExclusionZones: end part FRONT LEFT DOOR cam 2 in 0 ms(0 exclusion zones)
+08:04:45.708 [Debug] 83008: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c3 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 698 ms Memory 40656 MB
+08:04:45.708 [Debug] 83008: DCK.HoleAutoFeature.DoApply: manto masked FRONT LEFT DOOR c3. r = [5790,-2,10941,1195] Memory 40656 
+08:04:45.708 [Debug] 83008: TFeature.drawExclusionZones: end part FRONT LEFT DOOR cam 3 in 0 ms(0 exclusion zones)
+08:04:45.708 [Debug] 111504: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c3 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 698 ms Memory 40654 MB
+08:04:45.708 [Debug] 111504: DCK.HoleAutoFeature.DoApply: manto masked FRONT LEFT SIDE c3. r = [1417,1,5964,1198] Memory 40654 
+08:04:45.708 [Debug] 111504: TFeature.drawExclusionZones: end part FRONT LEFT SIDE cam 3 in 0 ms(0 exclusion zones)
+08:04:45.708 [Debug] 66876: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c3 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 698 ms Memory 40654 MB
+08:04:45.708 [Debug] 66876: DCK.HoleAutoFeature.DoApply: manto masked REAR LEFT DOOR c3. r = [10760,-4,16147,1193] Memory 40654 
+08:04:45.708 [Debug] 66876: TFeature.drawExclusionZones: end part REAR LEFT DOOR cam 3 in 0 ms(0 exclusion zones)
+08:04:45.708 [Debug] 93320: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c3 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 264 ms Memory 40654 MB
+08:04:45.708 [Debug] 93320: DCK.HoleAutoFeature.DoApply: manto masked REAR LEFT SIDE c3. r = [15758,-7,19690,1191] Memory 40654 
+08:04:45.708 [Debug] 93320: TFeature.drawExclusionZones: end part REAR LEFT SIDE cam 3 in 0 ms(0 exclusion zones)
+08:04:45.708 [Debug] 124372: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c1 erosion in 135 ms Memory 40656 MB
+08:04:45.708 [Warning] 24744: DiscoverMask REAR LEFT SIDE cam 9 blob [L=8966,T=739,R=12308,B=1182] check borders delete 1165 points resulting only 6507 valid points. Restoring original contour 7672 points
+08:04:45.708 [Debug] 115608: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c6 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 716 ms Memory 40628 MB
+08:04:45.708 [Debug] 115608: DCK.HoleAutoFeature.DoApply: manto masked FRONT LEFT DOOR c6. r = [4316,-1,9118,1196] Memory 40628 
+08:04:45.708 [Debug] 115608: TFeature.drawExclusionZones: end part FRONT LEFT DOOR cam 6 in 0 ms(0 exclusion zones)
+08:04:45.708 [Debug] 66640: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c6 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 716 ms Memory 40628 MB
+08:04:45.708 [Debug] 66640: DCK.HoleAutoFeature.DoApply: manto masked REAR LEFT DOOR c6. r = [9082,-3,14060,1194] Memory 40628 
+08:04:45.708 [Debug] 66640: TFeature.drawExclusionZones: end part REAR LEFT DOOR cam 6 in 0 ms(0 exclusion zones)
+08:04:45.708 [Debug] 80432: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c6 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 716 ms Memory 40628 MB
+08:04:45.708 [Debug] 80432: DCK.HoleAutoFeature.DoApply: manto masked FRONT LEFT SIDE c6. r = [1264,1,4386,1199] Memory 40628 
+08:04:45.708 [Debug] 80432: TFeature.drawExclusionZones: end part FRONT LEFT SIDE cam 6 in 0 ms(0 exclusion zones)
+08:04:45.708 [Debug] 84880: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c6 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 716 ms Memory 40628 MB
+08:04:45.708 [Debug] 84880: DCK.HoleAutoFeature.DoApply: manto masked REAR LEFT SIDE c6. r = [13669,-6,17431,1168] Memory 40628 
+08:04:45.708 [Debug] 84880: TFeature.drawExclusionZones: end part REAR LEFT SIDE cam 6 in 0 ms(0 exclusion zones)
+08:04:45.723 [Debug] 43912: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c1 
+08:04:45.739 [Debug] 14424: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c9 Fill r[8863,735,12823,1194] Memory 40730 MB
+08:04:45.739 [Debug] 14424: TFeature.drawExclusionZones: end part REAR LEFT SIDE cam 9 in 0 ms(0 exclusion zones)
+08:04:45.755 [Debug] 124372: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c1 
+08:04:45.755 [Debug] 60640: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c7 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 752 ms Memory 40796 MB
+08:04:45.755 [Debug] 60640: DCK.HoleAutoFeature.DoApply: manto masked REAR LEFT DOOR c7. r = [10762,-4,15854,1193] Memory 40796 
+08:04:45.755 [Debug] 60640: TFeature.drawExclusionZones: end part REAR LEFT DOOR cam 7 in 0 ms(0 exclusion zones)
+08:04:45.755 [Debug] 69880: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c7 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 752 ms Memory 40796 MB
+08:04:45.755 [Debug] 69880: DCK.HoleAutoFeature.DoApply: manto masked FRONT LEFT DOOR c7. r = [5780,-2,10924,1195] Memory 40796 
+08:04:45.755 [Debug] 69880: TFeature.drawExclusionZones: end part FRONT LEFT DOOR cam 7 in 0 ms(0 exclusion zones)
+08:04:45.755 [Debug] 44724: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c7 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 752 ms Memory 40797 MB
+08:04:45.755 [Debug] 44724: DCK.HoleAutoFeature.DoApply: manto masked REAR LEFT SIDE c7. r = [15476,-7,19637,1191] Memory 40797 
+08:04:45.755 [Debug] 44724: TFeature.drawExclusionZones: end part REAR LEFT SIDE cam 7 in 0 ms(0 exclusion zones)
+08:04:45.755 [Debug] 52876: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c7 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 69 ms Memory 40797 MB
+08:04:45.755 [Debug] 52876: DCK.HoleAutoFeature.DoApply: manto masked FRONT LEFT SIDE c7. r = [1662,1,5947,1198] Memory 40797 
+08:04:45.755 [Debug] 52876: TFeature.drawExclusionZones: end part FRONT LEFT SIDE cam 7 in 0 ms(0 exclusion zones)
+08:04:45.755 [Debug] 29132: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c5 mask $40 in 107 ms Memory 40797 MB
+08:04:45.755 [Debug] 18452: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c4 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 768 ms Memory 40815 MB
+08:04:45.755 [Debug] 138544: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c4 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 753 ms Memory 40815 MB
+08:04:45.755 [Debug] 138544: DCK.HoleAutoFeature.DoApply: manto masked FRONT LEFT SIDE c4. r = [1228,245,5448,1199] Memory 40815 
+08:04:45.755 [Debug] 18452: DCK.HoleAutoFeature.DoApply: manto masked REAR LEFT SIDE c4. r = [13369,185,15638,1193] Memory 40815 
+08:04:45.755 [Debug] 138544: TFeature.drawExclusionZones: end part FRONT LEFT SIDE cam 4 in 0 ms(0 exclusion zones)
+08:04:45.755 [Debug] 18452: TFeature.drawExclusionZones: end part REAR LEFT SIDE cam 4 in 0 ms(0 exclusion zones)
+08:04:45.755 [Debug] 132752: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c4 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 769 ms Memory 40814 MB
+08:04:45.755 [Debug] 132752: DCK.HoleAutoFeature.DoApply: manto masked ROOF LEFT LINE c4. r = [4516,-1,7020,444] Memory 40814 
+08:04:45.755 [Debug] 132752: TFeature.drawExclusionZones: end part ROOF LEFT LINE cam 4 in 0 ms(0 exclusion zones)
+08:04:45.755 [Debug] 24892: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c4 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 753 ms Memory 40814 MB
+08:04:45.755 [Debug] 24892: DCK.HoleAutoFeature.DoApply: manto masked FRONT LEFT DOOR c4. r = [5208,413,9321,1196] Memory 40814 
+08:04:45.755 [Debug] 24892: TFeature.drawExclusionZones: end part FRONT LEFT DOOR cam 4 in 0 ms(0 exclusion zones)
+08:04:45.755 [Debug] 60652: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c4 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 753 ms Memory 40814 MB
+08:04:45.755 [Debug] 60652: DCK.HoleAutoFeature.DoApply: manto masked REAR LEFT DOOR c4. r = [9161,177,13540,1194] Memory 40814 
+08:04:45.755 [Debug] 60652: TFeature.drawExclusionZones: end part REAR LEFT DOOR cam 4 in 0 ms(0 exclusion zones)
+08:04:45.755 [Debug] 57784: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c10 erosion in 174 ms Memory 40813 MB
+08:04:45.770 [Debug] 74256: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c1 
+08:04:45.770 [Debug] 69584: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c8 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 767 ms Memory 40877 MB
+08:04:45.770 [Debug] 74896: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c8 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 750 ms Memory 40877 MB
+08:04:45.770 [Debug] 69584: DCK.HoleAutoFeature.DoApply: manto masked REAR LEFT SIDE c8. r = [13125,-6,16729,1192] Memory 40877 
+08:04:45.770 [Debug] 74896: DCK.HoleAutoFeature.DoApply: manto masked FRONT LEFT SIDE c8. r = [1378,342,4677,1199] Memory 40877 
+08:04:45.770 [Debug] 74896: TFeature.drawExclusionZones: end part FRONT LEFT SIDE cam 8 in 0 ms(0 exclusion zones)
+08:04:45.770 [Debug] 69584: TFeature.drawExclusionZones: end part REAR LEFT SIDE cam 8 in 0 ms(0 exclusion zones)
+08:04:45.770 [Debug] 71244: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c8 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 767 ms Memory 40877 MB
+08:04:45.770 [Debug] 71244: DCK.HoleAutoFeature.DoApply: manto masked FRONT LEFT DOOR c8. r = [4523,296,9045,1197] Memory 40877 
+08:04:45.770 [Debug] 71244: TFeature.drawExclusionZones: end part FRONT LEFT DOOR cam 8 in 0 ms(0 exclusion zones)
+08:04:45.770 [Debug] 21468: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c8 mask assigned T[11,71,-1,50], R[0,00,0,00], S[1,00,1,00] from C:\Eines\Dent check\Data\mask\4_Tiguan L\Cam2_Master.ebm set in 750 ms Memory 40877 MB
+08:04:45.770 [Debug] 21468: DCK.HoleAutoFeature.DoApply: manto masked REAR LEFT DOOR c8. r = [8901,80,13269,1194] Memory 40877 
+08:04:45.770 [Debug] 21468: TFeature.drawExclusionZones: end part REAR LEFT DOOR cam 8 in 0 ms(0 exclusion zones)
+08:04:45.786 [Debug] 27364: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c2 mask $40 in 71 ms Memory 40886 MB
+08:04:45.802 [Debug] 74256: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c1 Fill r[926,1,1514,1043] Memory 40984 MB
+08:04:45.802 [Debug] 74256: TFeature.drawExclusionZones: end part FRONT LEFT SIDE cam 1 in 0 ms(0 exclusion zones)
+08:04:45.802 [Debug] 124372: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c1 Fill r[4920,-1,7807,527] Memory 41023 MB
+08:04:45.802 [Debug] 124372: TFeature.drawExclusionZones: end part REAR LEFT DOOR cam 1 in 0 ms(0 exclusion zones)
+08:04:45.802 [Debug] 68708: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c5 erosion in 121 ms Memory 41029 MB
+08:04:45.817 [Debug] 6336: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c5 erosion in 160 ms Memory 41016 MB
+08:04:45.817 [Debug] 68708: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c5 
+08:04:45.817 [Debug] 6336: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c5 
+08:04:45.817 [Debug] 43912: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c1 Fill r[1417,1,4926,878] Memory 41041 MB
+08:04:45.817 [Debug] 43912: TFeature.drawExclusionZones: end part FRONT LEFT DOOR cam 1 in 0 ms(0 exclusion zones)
+08:04:45.817 [Debug] 84880: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c6 mask $40 in 71 ms Memory 41044 MB
+08:04:45.833 [Debug] 96648: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c9 erosion in 121 ms Memory 41067 MB
+08:04:45.833 [Debug] 68708: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c5 Fill r[5936,907,9432,1196] Memory 41080 MB
+08:04:45.833 [Debug] 68708: TFeature.drawExclusionZones: end part REAR LEFT DOOR cam 5 in 0 ms(0 exclusion zones)
+08:04:45.833 [Debug] 18452: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c4 mask $40 in 40 ms Memory 41081 MB
+08:04:45.833 [Debug] 74896: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c8 mask $40 in 40 ms Memory 41086 MB
+08:04:45.848 [Debug] 71244: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c8 mask $40 in 41 ms Memory 41087 MB
+08:04:45.848 [Debug] 43912: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c1 reducing 0 to 0 tasks size sendinterludio Memory 41086 MB
+08:04:45.848 [Debug] 43912: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c1 waiting 0 tasks sendinterludio Memory 41086 MB
+08:04:45.848 [Debug] 43912: DCK.HoleAutoFeature.DoApply: END FRONT LEFT DOOR c1. Region=[1417,1,4926,878]. 4 polygon points Memory 41086 MB
+08:04:45.848 [Info] 43912: THoleAutoFeature.DoApply.Times 1 967,14 637,40 71,95 530,08 0,01 63,89 86,76 176,31 66,05 86,89 3,22 31,71 7,50 0,00 2,23 0,01 0,00 0,00 0,00 0,00 0,00 0,00
+08:04:45.848 [Debug] 66876: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c3 mask $40 in 99 ms Memory 41084 MB
+08:04:45.848 [Debug] 132752: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c4 mask $40 in 47 ms Memory 41074 MB
+08:04:45.848 [Debug] 13044: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c2 mask $40 in 131 ms Memory 41052 MB
+08:04:45.848 [Debug] 80432: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c6 mask $40 in 84 ms Memory 41046 MB
+08:04:45.848 [Debug] 87400: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c2 mask $40 in 110 ms Memory 41047 MB
+08:04:45.848 [Debug] 60652: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c4 mask $40 in 74 ms Memory 41053 MB
+08:04:45.864 [Debug] 57784: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c10 
+08:04:45.880 [Debug] 113888: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c2 mask $40 in 166 ms Memory 41106 MB
+08:04:45.880 [Debug] 14424: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c9 reducing 0 to 0 tasks size sendinterludio Memory 41126 MB
+08:04:45.880 [Debug] 14424: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c9 waiting 0 tasks sendinterludio Memory 41126 MB
+08:04:45.880 [Debug] 14424: DCK.HoleAutoFeature.DoApply: END REAR LEFT SIDE c9. Region=[8863,735,12823,1194]. 4 polygon points Memory 41126 MB
+08:04:45.880 [Info] 14424: THoleAutoFeature.DoApply.Times 9 960,05 593,69 26,76 550,04 0,00 37,66 66,85 245,59 115,09 79,57 0,95 27,80 4,95 0,00 1,33 0,01 0,00 0,00 0,00 0,00 0,00 0,00
+08:04:45.895 [Debug] 96648: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c9 
+08:04:45.895 [Debug] 66640: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c6 mask $40 in 161 ms Memory 41186 MB
+08:04:45.895 [Debug] 44724: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c7 mask $40 in 107 ms Memory 41225 MB
+08:04:45.895 [Debug] 6336: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c5 Fill r[9342,667,12219,1195] Memory 41232 MB
+08:04:45.895 [Debug] 6336: TFeature.drawExclusionZones: end part REAR LEFT SIDE cam 5 in 0 ms(0 exclusion zones)
+08:04:45.911 [Debug] 83008: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c3 mask $40 in 161 ms Memory 41252 MB
+08:04:45.927 [Debug] 52876: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c7 mask $40 in 137 ms Memory 41337 MB
+08:04:45.927 [Debug] 60640: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c7 mask $40 in 118 ms Memory 41338 MB
+08:04:45.927 [Debug] 69584: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c8 mask $40 in 36 ms Memory 41340 MB
+08:04:45.942 [Debug] 93320: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c3 mask $40 in 169 ms Memory 41377 MB
+08:04:45.942 [Debug] 124372: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c1 reducing 0 to 0 tasks size sendinterludio Memory 41377 MB
+08:04:45.942 [Debug] 124372: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c1 waiting 0 tasks sendinterludio Memory 41377 MB
+08:04:45.942 [Debug] 124372: DCK.HoleAutoFeature.DoApply: END REAR LEFT DOOR c1. Region=[4920,-1,7807,527]. 4 polygon points Memory 41377 MB
+08:04:45.942 [Info] 124372: THoleAutoFeature.DoApply.Times 1 1076,01 649,05 83,50 530,10 0,01 57,57 135,22 232,22 102,83 44,50 24,97 18,42 4,58 0,00 1,13 0,01 0,00 0,00 0,00 0,00 0,00 0,00
+08:04:45.942 [Debug] 74256: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c1 reducing 0 to 0 tasks size sendinterludio Memory 41373 MB
+08:04:45.942 [Debug] 74256: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c1 waiting 0 tasks sendinterludio Memory 41373 MB
+08:04:45.942 [Debug] 74256: DCK.HoleAutoFeature.DoApply: END FRONT LEFT SIDE c1. Region=[926,1,1514,1043]. 4 polygon points Memory 41373 MB
+08:04:45.942 [Info] 74256: THoleAutoFeature.DoApply.Times 1 1366,40 935,81 370,25 530,08 0,00 53,41 126,05 243,42 127,31 23,17 1,01 1,82 0,64 0,00 0,62 0,01 0,01 0,00 0,00 0,00 0,00 0,00
+08:04:45.942 [Debug] 27316: TStationSide.Run StationSid=1 ProcessTime=1375 ms
+08:04:45.942 [Debug] 27316: TStationSide.Inspect: station 2 Side.Id=1 End
+08:04:45.942 [Debug] 115608: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c6 mask $40 in 216 ms Memory 41381 MB
+08:04:45.973 [Debug] 6336: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c5 reducing 0 to 0 tasks size sendinterludio Memory 41418 MB
+08:04:45.973 [Debug] 6336: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c5 waiting 0 tasks sendinterludio Memory 41418 MB
+08:04:45.973 [Debug] 6336: DCK.HoleAutoFeature.DoApply: END REAR LEFT SIDE c5. Region=[9342,667,12219,1195]. 4 polygon points Memory 41418 MB
+08:04:45.973 [Info] 6336: THoleAutoFeature.DoApply.Times 5 1055,06 698,27 25,62 629,48 0,01 28,06 160,77 153,98 31,30 75,40 18,94 11,30 3,47 0,00 1,13 0,01 0,00 0,00 0,00 0,00 0,00 0,00
+08:04:45.989 [Warning] 85096: DiscoverMask ROOF LEFT LINE cam 9 blob [L=9414,T=16,R=12298,B=1084] check borders delete 2669 points resulting only 6237 valid points. Restoring original contour 8906 points
+08:04:46.005 [Debug] 84880: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c6 erosion in 174 ms Memory 41463 MB
+08:04:46.005 [Debug] 69880: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c7 mask $40 in 71 ms Memory 41472 MB
+08:04:46.005 [Debug] 96648: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c9 Fill r[8863,-3,12721,1084] Memory 41489 MB
+08:04:46.005 [Debug] 96648: TFeature.drawExclusionZones: end part ROOF LEFT LINE cam 9 in 0 ms(0 exclusion zones)
+08:04:46.020 [Debug] 27364: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c2 erosion in 228 ms Memory 41488 MB
+08:04:46.020 [Debug] 24892: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c4 mask $40 in 128 ms Memory 41488 MB
+08:04:46.020 [Debug] 68708: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c5 reducing 0 to 0 tasks size sendinterludio Memory 41486 MB
+08:04:46.020 [Debug] 68708: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c5 waiting 0 tasks sendinterludio Memory 41486 MB
+08:04:46.020 [Debug] 68708: DCK.HoleAutoFeature.DoApply: END REAR LEFT DOOR c5. Region=[5936,907,9432,1196]. 4 polygon points Memory 41486 MB
+08:04:46.020 [Info] 68708: THoleAutoFeature.DoApply.Times 5 1103,59 698,07 25,37 629,45 0,00 25,88 121,82 209,03 147,66 21,98 4,94 1,66 0,54 0,00 0,74 0,00 0,01 0,00 0,00 0,00 0,00 0,00
+08:04:46.051 [Debug] 27364: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c2 
+08:04:46.051 [Debug] 21468: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c8 mask $40 in 104 ms Memory 41581 MB
+08:04:46.067 [Debug] 29132: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c5 erosion in 290 ms Memory 41597 MB
+08:04:46.098 [Debug] 84880: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c6 
+08:04:46.098 [Debug] 138544: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c4 mask $40 in 179 ms Memory 41658 MB
+08:04:46.098 [Debug] 18452: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c4 erosion in 257 ms Memory 41657 MB
+08:04:46.114 [Debug] 96648: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c9 reducing 0 to 0 tasks size sendinterludio Memory 41654 MB
+08:04:46.114 [Debug] 96648: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c9 waiting 0 tasks sendinterludio Memory 41654 MB
+08:04:46.114 [Debug] 96648: DCK.HoleAutoFeature.DoApply: END ROOF LEFT LINE c9. Region=[8863,-3,12721,1084]. 4 polygon points Memory 41654 MB
+08:04:46.114 [Info] 96648: THoleAutoFeature.DoApply.Times 9 1550,62 949,56 382,64 550,12 0,00 99,35 121,95 275,06 91,90 85,92 48,98 24,50 7,31 0,00 3,04 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+08:04:46.114 [Debug] 29604: TStationSide.Run StationSid=9 ProcessTime=1547 ms
+08:04:46.114 [Debug] 29604: TStationSide.Inspect: station 2 Side.Id=9 End
+08:04:46.130 [Debug] 29132: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c5 
+08:04:46.130 [Debug] 27364: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c2 Fill r[13535,-6,17310,760] Memory 41699 MB
+08:04:46.130 [Debug] 27364: TFeature.drawExclusionZones: end part REAR LEFT SIDE cam 2 in 0 ms(0 exclusion zones)
+08:04:46.161 [Warning] 102560: DiscoverMask REAR LEFT SIDE cam 6 blob [L=13669,T=1,R=14002,B=239] check borders delete 143 points resulting only 1007 valid points. Restoring original contour 1150 points
+08:04:46.161 [Debug] 66876: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c3 erosion in 276 ms Memory 41736 MB
+08:04:46.161 [Debug] 111504: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c3 mask $40 in 215 ms Memory 41746 MB
+08:04:46.161 [Debug] 18452: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c4 
+08:04:46.176 [Debug] 84880: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c6 Fill r[13669,-6,17431,1168] Memory 41820 MB
+08:04:46.176 [Debug] 84880: TFeature.drawExclusionZones: end part REAR LEFT SIDE cam 6 in 0 ms(0 exclusion zones)
+08:04:46.192 [Debug] 74896: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c8 erosion in 348 ms Memory 41822 MB
+08:04:46.223 [Debug] 44724: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c7 erosion in 301 ms Memory 41818 MB
+08:04:46.223 [Debug] 18452: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c4 Fill r[13369,185,15638,1193] Memory 41819 MB
+08:04:46.223 [Debug] 18452: TFeature.drawExclusionZones: end part REAR LEFT SIDE cam 4 in 0 ms(0 exclusion zones)
+08:04:46.239 [Debug] 29132: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c5 Fill r[1218,1,11927,1195] Memory 41846 MB
+08:04:46.239 [Debug] 29132: TFeature.drawExclusionZones: end part ROOF LEFT LINE cam 5 in 0 ms(0 exclusion zones)
+08:04:46.239 [Debug] 84880: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c6 reducing 0 to 0 tasks size sendinterludio Memory 41885 MB
+08:04:46.239 [Debug] 84880: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c6 waiting 0 tasks sendinterludio Memory 41885 MB
+08:04:46.239 [Debug] 84880: DCK.HoleAutoFeature.DoApply: END REAR LEFT SIDE c6. Region=[13669,-6,17431,1168]. 4 polygon points Memory 41885 MB
+08:04:46.239 [Info] 84880: THoleAutoFeature.DoApply.Times 6 1589,72 1053,57 289,17 716,85 0,00 107,77 174,39 245,86 116,06 29,17 17,09 0,38 0,13 0,00 3,16 0,01 0,01 0,00 0,00 0,00 0,00 0,00
+08:04:46.255 [Debug] 132752: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c4 erosion in 244 ms Memory 41881 MB
+08:04:46.255 [Debug] 66876: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c3 
+08:04:46.270 [Debug] 132752: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c4 
+08:04:46.286 [Debug] 71244: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c8 erosion in 374 ms Memory 41971 MB
+08:04:46.286 [Warning] 110676: DiscoverMask ROOF LEFT LINE cam 4 blob [L=4710,T=303,R=5428,B=444] check borders delete 360 points resulting only 1370 valid points. Restoring original contour 1730 points
+08:04:46.286 [Debug] 132752: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c4 Fill r[4516,-1,7020,444] Memory 41989 MB
+08:04:46.286 [Debug] 132752: TFeature.drawExclusionZones: end part ROOF LEFT LINE cam 4 in 0 ms(0 exclusion zones)
+08:04:46.301 [Debug] 27364: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c2 reducing 0 to 0 tasks size sendinterludio Memory 41957 MB
+08:04:46.301 [Debug] 27364: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c2 waiting 0 tasks sendinterludio Memory 41957 MB
+08:04:46.301 [Debug] 27364: DCK.HoleAutoFeature.DoApply: END REAR LEFT SIDE c2. Region=[13535,-6,17310,760]. 4 polygon points Memory 41957 MB
+08:04:46.301 [Info] 27364: THoleAutoFeature.DoApply.Times 2 1502,67 899,30 150,14 749,10 0,00 83,07 228,85 278,10 111,73 23,54 9,24 6,21 1,97 0,00 2,08 0,01 0,01 0,00 0,00 0,00 0,00 0,00
+08:04:46.301 [Warning] 133912: DiscoverMask REAR LEFT DOOR cam 3 blob [L=10760,T=13,R=10901,B=924] check borders delete 308 points resulting only 1836 valid points. Restoring original contour 2144 points
+08:04:46.301 [Debug] 80432: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c6 erosion in 432 ms Memory 41920 MB
+08:04:46.317 [Debug] 71244: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c8 
+08:04:46.348 [Debug] 80432: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c6 
+08:04:46.348 [Warning] 37184: DiscoverMask FRONT LEFT DOOR cam 8 blob [L=8948,T=578,R=9040,B=1192] check borders delete 339 points resulting only 1091 valid points. Restoring original contour 1430 points
+08:04:46.348 [Debug] 93320: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c3 erosion in 355 ms Memory 41937 MB
+08:04:46.364 [Debug] 18452: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c4 reducing 0 to 0 tasks size sendinterludio Memory 41918 MB
+08:04:46.364 [Debug] 18452: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c4 waiting 0 tasks sendinterludio Memory 41918 MB
+08:04:46.364 [Debug] 18452: DCK.HoleAutoFeature.DoApply: END REAR LEFT SIDE c4. Region=[13369,185,15638,1193]. 5 polygon points Memory 41918 MB
+08:04:46.364 [Info] 18452: THoleAutoFeature.DoApply.Times 4 1719,74 1120,66 306,96 769,04 0,01 79,17 257,77 249,98 147,95 10,96 0,64 4,43 0,19 0,00 1,72 0,01 0,01 0,00 0,00 0,00 0,00 0,00
+08:04:46.364 [Warning] 110612: DiscoverMask REAR LEFT DOOR cam 3 blob [L=15874,T=71,R=16142,B=1049] check borders delete 692 points resulting only 1808 valid points. Restoring original contour 2500 points
+08:04:46.364 [Debug] 87400: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c2 erosion in 499 ms Memory 41927 MB
+08:04:46.380 [Debug] 74896: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c8 
+08:04:46.395 [Debug] 29132: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c5 reducing 0 to 0 tasks size sendinterludio Memory 41920 MB
+08:04:46.395 [Debug] 29132: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c5 waiting 0 tasks sendinterludio Memory 41920 MB
+08:04:46.395 [Debug] 29132: DCK.HoleAutoFeature.DoApply: END ROOF LEFT LINE c5. Region=[1218,1,11927,1195]. 4 polygon points Memory 41920 MB
+08:04:46.395 [Info] 29132: THoleAutoFeature.DoApply.Times 5 1824,30 1055,15 382,62 629,48 0,01 137,50 290,59 323,33 171,39 64,22 42,42 10,90 6,33 0,00 8,88 0,01 0,01 0,00 0,00 0,00 0,00 0,00
+08:04:46.395 [Debug] 29492: TStationSide.Run StationSid=5 ProcessTime=1828 ms
+08:04:46.395 [Debug] 29492: TStationSide.Inspect: station 2 Side.Id=5 End
+08:04:46.395 [Debug] 57784: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c10 Fill r[1252,1,11699,1195] Memory 41914 MB
+08:04:46.395 [Debug] 57784: TFeature.drawExclusionZones: end part ROOF LEFT LINE cam 10 in 0 ms(0 exclusion zones)
+08:04:46.395 [Debug] 44724: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c7 
+08:04:46.395 [Debug] 87400: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c2 
+08:04:46.411 [Debug] 80432: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c6 Fill r[1264,1,4386,1199] Memory 41919 MB
+08:04:46.411 [Debug] 80432: TFeature.drawExclusionZones: end part FRONT LEFT SIDE cam 6 in 0 ms(0 exclusion zones)
+08:04:46.411 [Debug] 132752: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c4 reducing 0 to 0 tasks size sendinterludio Memory 41913 MB
+08:04:46.411 [Debug] 132752: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c4 waiting 0 tasks sendinterludio Memory 41913 MB
+08:04:46.411 [Debug] 132752: DCK.HoleAutoFeature.DoApply: END ROOF LEFT LINE c4. Region=[4516,-1,7020,444]. 4 polygon points Memory 41913 MB
+08:04:46.411 [Info] 132752: THoleAutoFeature.DoApply.Times 4 1843,60 1195,89 382,07 769,12 0,00 86,67 244,11 157,90 45,34 10,37 1,95 1,12 0,38 0,00 0,84 0,01 0,01 0,00 0,00 0,00 0,00 0,00
+08:04:46.426 [Warning] 13980: DiscoverMask FRONT LEFT SIDE cam 8 blob [L=4560,T=692,R=4672,B=1194] check borders delete 287 points resulting only 949 valid points. Restoring original contour 1236 points
+08:04:46.426 [Debug] 113888: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c2 erosion in 515 ms Memory 41931 MB
+08:04:46.442 [Debug] 13044: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c2 erosion in 557 ms Memory 41889 MB
+08:04:46.442 [Debug] 138544: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c4 erosion in 146 ms Memory 41857 MB
+08:04:46.458 [Debug] 52876: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c7 erosion in 394 ms Memory 41832 MB
+08:04:46.473 [Warning] 58168: DiscoverMask REAR LEFT SIDE cam 7 blob [L=15476,T=1,R=15801,B=1037] check borders delete 918 points resulting only 1816 valid points. Restoring original contour 2734 points
+08:04:46.489 [Debug] 66640: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c6 erosion in 569 ms Memory 41755 MB
+08:04:46.505 [Debug] 113888: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c2 
+08:04:46.505 [Debug] 87400: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c2 Fill r[-12,2,3650,1199] Memory 41756 MB
+08:04:46.505 [Debug] 87400: TFeature.drawExclusionZones: end part FRONT LEFT SIDE cam 2 in 0 ms(0 exclusion zones)
+08:04:46.505 [Debug] 13044: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c2 
+08:04:46.505 [Debug] 93320: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c3 
+08:04:46.505 [Debug] 57784: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c10 reducing 0 to 0 tasks size sendinterludio Memory 41745 MB
+08:04:46.505 [Debug] 57784: DCK.HoleAutoFeature.DoApply: ROOF LEFT LINE c10 waiting 0 tasks sendinterludio Memory 41745 MB
+08:04:46.505 [Debug] 57784: DCK.HoleAutoFeature.DoApply: END ROOF LEFT LINE c10. Region=[1252,1,11699,1195]. 4 polygon points Memory 41745 MB
+08:04:46.505 [Info] 57784: THoleAutoFeature.DoApply.Times 10 1942,50 937,93 382,46 515,69 0,01 78,14 174,53 744,66 187,04 496,22 35,65 114,52 33,38 0,00 8,71 0,01 0,01 0,00 0,00 0,00 0,00 0,00
+08:04:46.505 [Debug] 83520: TStationSide.Run StationSid=10 ProcessTime=1938 ms
+08:04:46.505 [Debug] 83520: TStationSide.Inspect: station 2 Side.Id=10 End
+08:04:46.505 [Debug] 69880: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c7 erosion in 486 ms Memory 41739 MB
+08:04:46.520 [Debug] 60652: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c4 erosion in 642 ms Memory 41723 MB
+08:04:46.520 [Debug] 71244: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c8 Fill r[4523,296,9045,1197] Memory 41694 MB
+08:04:46.520 [Debug] 71244: TFeature.drawExclusionZones: end part FRONT LEFT DOOR cam 8 in 0 ms(0 exclusion zones)
+08:04:46.520 [Warning] 60596: DiscoverMask FRONT LEFT DOOR cam 2 blob [L=8600,T=384,R=8651,B=1172] check borders delete 271 points resulting only 1417 valid points. Restoring original contour 1688 points
+08:04:46.520 [Debug] 80432: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c6 reducing 0 to 0 tasks size sendinterludio Memory 41672 MB
+08:04:46.520 [Debug] 80432: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c6 waiting 0 tasks sendinterludio Memory 41672 MB
+08:04:46.520 [Debug] 80432: DCK.HoleAutoFeature.DoApply: END FRONT LEFT SIDE c6. Region=[1264,1,4386,1199]. 5 polygon points Memory 41672 MB
+08:04:46.520 [Info] 80432: THoleAutoFeature.DoApply.Times 6 1714,45 898,00 133,60 716,96 0,00 141,93 432,37 214,70 126,56 41,47 20,53 0,33 0,11 0,00 2,74 0,01 0,01 0,00 0,00 0,00 0,00 0,00
+08:04:46.536 [Warning] 76248: DiscoverMask REAR LEFT DOOR cam 2 blob [L=8535,T=1,R=8598,B=662] check borders delete 257 points resulting only 1199 valid points. Restoring original contour 1456 points
+08:04:46.536 [Debug] 24892: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c4 erosion in 381 ms Memory 41601 MB
+08:04:46.536 [Debug] 21468: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c8 erosion in 458 ms Memory 41546 MB
+08:04:46.536 [Debug] 83008: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c3 erosion in 611 ms Memory 41540 MB
+08:04:46.536 [Debug] 60652: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c4 
+08:04:46.551 [Debug] 66640: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c6 
+08:04:46.551 [Debug] 138544: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c4 
+08:04:46.567 [Warning] 56300: DiscoverMask REAR LEFT DOOR cam 4 blob [L=9165,T=438,R=9254,B=863] check borders delete 328 points resulting only 762 valid points. Restoring original contour 1090 points
+08:04:46.567 [Warning] 56300: DiscoverMask REAR LEFT DOOR cam 4 blob [L=13421,T=792,R=13535,B=1166] check borders delete 257 points resulting only 727 valid points. Restoring original contour 984 points
+08:04:46.583 [Debug] 74896: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c8 Fill r[1378,342,4677,1199] Memory 41581 MB
+08:04:46.583 [Debug] 74896: TFeature.drawExclusionZones: end part FRONT LEFT SIDE cam 8 in 0 ms(0 exclusion zones)
+08:04:46.583 [Debug] 69584: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c8 erosion in 518 ms Memory 41570 MB
+08:04:46.583 [Debug] 115608: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c6 erosion in 621 ms Memory 41558 MB
+08:04:46.598 [Debug] 60640: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c7 erosion in 642 ms Memory 41548 MB
+08:04:46.614 [Debug] 111504: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c3 erosion in 427 ms Memory 41500 MB
+08:04:46.614 [Debug] 52876: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c7 
+08:04:46.614 [Debug] 69584: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c8 
+08:04:46.614 [Warning] 89912: DiscoverMask REAR LEFT SIDE cam 3 blob [L=15758,T=1,R=16058,B=1072] check borders delete 946 points resulting only 1828 valid points. Restoring original contour 2774 points
+08:04:46.629 [Debug] 21468: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c8 
+08:04:46.629 [Debug] 69880: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c7 
+08:04:46.645 [Warning] 101292: DiscoverMask FRONT LEFT SIDE cam 4 blob [L=5262,T=665,R=5444,B=1089] check borders delete 335 points resulting only 925 valid points. Restoring original contour 1260 points
+08:04:46.645 [Warning] 125496: DiscoverMask REAR LEFT SIDE cam 8 blob [L=13125,T=124,R=13210,B=1168] check borders delete 717 points resulting only 1599 valid points. Restoring original contour 2316 points
+08:04:46.692 [Debug] 24892: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c4 
+08:04:46.692 [Debug] 60640: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c7 
+08:04:46.692 [Debug] 138544: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c4 Fill r[1228,245,5448,1199] Memory 41400 MB
+08:04:46.692 [Debug] 138544: TFeature.drawExclusionZones: end part FRONT LEFT SIDE cam 4 in 0 ms(0 exclusion zones)
+08:04:46.708 [Debug] 113888: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c2 Fill r[8535,-3,13705,1194] Memory 41392 MB
+08:04:46.708 [Debug] 113888: TFeature.drawExclusionZones: end part REAR LEFT DOOR cam 2 in 0 ms(0 exclusion zones)
+08:04:46.708 [Debug] 66876: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c3 Fill r[10760,-4,16147,1193] Memory 41396 MB
+08:04:46.708 [Debug] 66876: TFeature.drawExclusionZones: end part REAR LEFT DOOR cam 3 in 0 ms(0 exclusion zones)
+08:04:46.723 [Warning] 27556: DiscoverMask FRONT LEFT DOOR cam 7 blob [L=5780,T=1,R=5895,B=379] check borders delete 212 points resulting only 782 valid points. Restoring original contour 994 points
+08:04:46.723 [Debug] 13044: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c2 Fill r[3607,0,8656,1197] Memory 41420 MB
+08:04:46.723 [Debug] 13044: TFeature.drawExclusionZones: end part FRONT LEFT DOOR cam 2 in 0 ms(0 exclusion zones)
+08:04:46.723 [Debug] 66640: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c6 Fill r[9082,-3,14060,1194] Memory 41420 MB
+08:04:46.723 [Debug] 66640: TFeature.drawExclusionZones: end part REAR LEFT DOOR cam 6 in 0 ms(0 exclusion zones)
+08:04:46.739 [Debug] 111504: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c3 
+08:04:46.754 [Debug] 115608: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c6 
+08:04:46.754 [Warning] 81028: DiscoverMask REAR LEFT DOOR cam 8 blob [L=13191,T=786,R=13264,B=1189] check borders delete 115 points resulting only 845 valid points. Restoring original contour 960 points
+08:04:46.754 [Debug] 87400: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c2 reducing 0 to 0 tasks size sendinterludio Memory 41458 MB
+08:04:46.754 [Debug] 87400: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c2 waiting 0 tasks sendinterludio Memory 41458 MB
+08:04:46.754 [Debug] 87400: DCK.HoleAutoFeature.DoApply: END FRONT LEFT SIDE c2. Region=[-12,2,3650,1199]. 5 polygon points Memory 41458 MB
+08:04:46.754 [Info] 87400: THoleAutoFeature.DoApply.Times 2 2088,62 1022,86 0,00 749,11 0,00 157,51 499,36 384,06 267,11 39,27 15,27 14,83 4,88 0,00 3,16 0,01 0,01 0,00 0,00 0,00 0,00 0,00
+08:04:46.770 [Debug] 71244: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c8 reducing 0 to 0 tasks size sendinterludio Memory 41423 MB
+08:04:46.770 [Debug] 71244: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c8 waiting 0 tasks sendinterludio Memory 41423 MB
+08:04:46.770 [Debug] 71244: DCK.HoleAutoFeature.DoApply: END FRONT LEFT DOOR c8. Region=[4523,296,9045,1197]. 4 polygon points Memory 41423 MB
+08:04:46.770 [Info] 71244: THoleAutoFeature.DoApply.Times 8 1832,28 839,52 10,23 767,07 0,00 65,42 374,30 480,14 135,89 180,59 0,48 69,57 13,86 0,00 2,97 0,01 0,01 0,00 0,00 0,00 0,00 0,00
+08:04:46.770 [Warning] 77156: DiscoverMask FRONT LEFT SIDE cam 3 blob [L=5822,T=128,R=5959,B=1193] check borders delete 868 points resulting only 1610 valid points. Restoring original contour 2478 points
+08:04:46.770 [Warning] 122748: DiscoverMask REAR LEFT DOOR cam 7 blob [L=15597,T=49,R=15849,B=1014] check borders delete 688 points resulting only 1754 valid points. Restoring original contour 2442 points
+08:04:46.786 [Warning] 106788: DiscoverMask FRONT LEFT DOOR cam 4 blob [L=5212,T=417,R=5422,B=955] check borders delete 493 points resulting only 1013 valid points. Restoring original contour 1506 points
+08:04:46.786 [Warning] 106788: DiscoverMask FRONT LEFT DOOR cam 4 blob [L=9209,T=952,R=9316,B=1191] check borders delete 165 points resulting only 535 valid points. Restoring original contour 700 points
+08:04:46.801 [Debug] 83008: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c3 
+08:04:46.801 [Warning] 88788: DiscoverMask REAR LEFT DOOR cam 8 blob [L=8905,T=327,R=8982,B=903] check borders delete 286 points resulting only 1088 valid points. Restoring original contour 1374 points
+08:04:46.817 [Warning] 70712: DiscoverMask FRONT LEFT DOOR cam 3 blob [L=10813,T=212,R=10936,B=1190] check borders delete 651 points resulting only 1563 valid points. Restoring original contour 2214 points
+08:04:46.817 [Debug] 74896: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c8 reducing 0 to 0 tasks size sendinterludio Memory 41304 MB
+08:04:46.817 [Debug] 74896: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c8 waiting 0 tasks sendinterludio Memory 41304 MB
+08:04:46.817 [Debug] 74896: DCK.HoleAutoFeature.DoApply: END FRONT LEFT SIDE c8. Region=[1378,342,4677,1199]. 4 polygon points Memory 41304 MB
+08:04:46.817 [Info] 74896: THoleAutoFeature.DoApply.Times 8 2093,41 1054,65 225,47 750,11 0,01 65,16 348,63 612,22 396,82 180,85 5,99 13,85 4,26 0,00 2,07 0,01 0,00 0,00 0,00 0,00 0,00 0,00
+08:04:46.817 [Warning] 63996: DiscoverMask FRONT LEFT SIDE cam 7 blob [L=5814,T=84,R=5942,B=1193] check borders delete 849 points resulting only 1693 valid points. Restoring original contour 2542 points
+08:04:46.833 [Debug] 24892: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c4 Fill r[5208,413,9321,1196] Memory 41278 MB
+08:04:46.833 [Debug] 24892: TFeature.drawExclusionZones: end part FRONT LEFT DOOR cam 4 in 0 ms(0 exclusion zones)
+08:04:46.848 [Debug] 113888: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c2 reducing 0 to 0 tasks size sendinterludio Memory 41240 MB
+08:04:46.848 [Debug] 113888: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c2 waiting 0 tasks sendinterludio Memory 41240 MB
+08:04:46.848 [Debug] 113888: DCK.HoleAutoFeature.DoApply: END REAR LEFT DOOR c2. Region=[8535,-3,13705,1194]. 4 polygon points Memory 41240 MB
+08:04:46.848 [Info] 113888: THoleAutoFeature.DoApply.Times 2 2017,29 866,44 117,40 749,01 0,00 177,37 515,22 413,91 173,41 179,25 1,70 74,32 21,72 0,00 4,39 0,01 0,01 0,00 0,00 0,00 0,00 0,00
+08:04:46.848 [Debug] 60652: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c4 Fill r[9161,177,13540,1194] Memory 41240 MB
+08:04:46.848 [Debug] 60652: TFeature.drawExclusionZones: end part REAR LEFT DOOR cam 4 in 0 ms(0 exclusion zones)
+08:04:46.848 [Warning] 35608: DiscoverMask FRONT LEFT DOOR cam 7 blob [L=10804,T=142,R=10919,B=1190] check borders delete 801 points resulting only 1541 valid points. Restoring original contour 2342 points
+08:04:46.848 [Debug] 69584: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c8 Fill r[13125,-6,16729,1192] Memory 41213 MB
+08:04:46.848 [Debug] 69584: TFeature.drawExclusionZones: end part REAR LEFT SIDE cam 8 in 0 ms(0 exclusion zones)
+08:04:46.864 [Debug] 138544: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c4 reducing 0 to 0 tasks size sendinterludio Memory 41188 MB
+08:04:46.864 [Debug] 138544: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c4 waiting 0 tasks sendinterludio Memory 41188 MB
+08:04:46.864 [Debug] 138544: DCK.HoleAutoFeature.DoApply: END FRONT LEFT SIDE c4. Region=[1228,245,5448,1199]. 7 polygon points Memory 41188 MB
+08:04:46.864 [Info] 138544: THoleAutoFeature.DoApply.Times 4 2248,42 1150,31 338,27 753,19 0,01 341,58 146,11 408,10 241,35 131,04 71,48 37,73 0,10 0,00 2,90 0,01 0,01 0,02 0,02 0,00 0,00 0,00
+08:04:46.864 [Warning] 126148: DiscoverMask FRONT LEFT DOOR cam 3 blob [L=5790,T=1,R=5918,B=398] check borders delete 213 points resulting only 853 valid points. Restoring original contour 1066 points
+08:04:46.895 [Debug] 93320: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c3 Fill r[15758,-7,19690,1191] Memory 41184 MB
+08:04:46.895 [Debug] 93320: TFeature.drawExclusionZones: end part REAR LEFT SIDE cam 3 in 0 ms(0 exclusion zones)
+08:04:46.911 [Debug] 21468: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c8 Fill r[8901,80,13269,1194] Memory 41163 MB
+08:04:46.911 [Debug] 21468: TFeature.drawExclusionZones: end part REAR LEFT DOOR cam 8 in 0 ms(0 exclusion zones)
+08:04:46.911 [Debug] 24892: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c4 reducing 0 to 0 tasks size sendinterludio Memory 41126 MB
+08:04:46.911 [Debug] 24892: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c4 waiting 0 tasks sendinterludio Memory 41126 MB
+08:04:46.911 [Debug] 24892: DCK.HoleAutoFeature.DoApply: END FRONT LEFT DOOR c4. Region=[5208,413,9321,1196]. 5 polygon points Memory 41126 MB
+08:04:46.911 [Info] 24892: THoleAutoFeature.DoApply.Times 4 2074,97 917,07 104,81 753,22 0,00 256,59 381,80 376,70 217,98 102,69 57,63 12,07 2,63 0,00 2,36 0,01 0,01 0,00 0,00 0,00 0,00 0,00
+08:04:46.926 [Warning] 60652: DCK.HoleAutoFeature.DoApply: Discard by small size in pixel value 0 at camera 4 position 12981, 300. PixelCount 6 < MinPixCountZeroType 20. 78202680648522 (2603498886 ms) Memory 41129 MB
+08:04:46.926 [Debug] 69584: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c8 reducing 0 to 0 tasks size sendinterludio Memory 41132 MB
+08:04:46.926 [Debug] 69584: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c8 waiting 0 tasks sendinterludio Memory 41132 MB
+08:04:46.926 [Debug] 69584: DCK.HoleAutoFeature.DoApply: END REAR LEFT SIDE c8. Region=[13125,-6,16729,1192]. 6 polygon points Memory 41132 MB
+08:04:46.926 [Info] 69584: THoleAutoFeature.DoApply.Times 8 2204,24 1057,25 228,08 767,11 0,01 152,24 518,43 340,47 70,63 213,47 4,00 94,43 14,62 0,00 3,14 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+08:04:46.942 [Debug] 66876: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c3 reducing 0 to 0 tasks size sendinterludio Memory 41083 MB
+08:04:46.942 [Debug] 66876: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c3 waiting 0 tasks sendinterludio Memory 41083 MB
+08:04:46.942 [Debug] 66876: DCK.HoleAutoFeature.DoApply: END REAR LEFT DOOR c3. Region=[10760,-4,16147,1193]. 5 polygon points Memory 41083 MB
+08:04:46.942 [Info] 66876: THoleAutoFeature.DoApply.Times 3 1985,63 748,18 0,00 698,52 0,00 142,25 276,17 772,15 276,42 425,77 11,49 334,64 25,62 0,00 4,59 0,01 0,01 0,00 0,00 0,00 0,00 0,00
+08:04:46.942 [Debug] 115608: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c6 Fill r[4316,-1,9118,1196] Memory 41083 MB
+08:04:46.942 [Debug] 115608: TFeature.drawExclusionZones: end part FRONT LEFT DOOR cam 6 in 0 ms(0 exclusion zones)
+08:04:46.973 [Debug] 52876: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c7 Fill r[1662,1,5947,1198] Memory 41068 MB
+08:04:46.973 [Debug] 52876: TFeature.drawExclusionZones: end part FRONT LEFT SIDE cam 7 in 0 ms(0 exclusion zones)
+08:04:46.973 [Debug] 60652: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c4 reducing 0 to 0 tasks size sendinterludio Memory 41052 MB
+08:04:46.973 [Debug] 60652: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c4 waiting 0 tasks sendinterludio Memory 41052 MB
+08:04:46.973 [Debug] 60652: DCK.HoleAutoFeature.DoApply: END REAR LEFT DOOR c4. Region=[9161,177,13540,1194]. 5 polygon points Memory 41052 MB
+08:04:46.973 [Info] 60652: THoleAutoFeature.DoApply.Times 4 2359,47 1148,39 336,11 753,33 0,00 94,41 642,71 453,59 138,62 289,40 6,01 157,16 7,79 0,00 3,22 0,01 0,00 0,02 0,00 0,00 0,00 0,00
+08:04:46.973 [Debug] 124324: TStationSide.Run StationSid=4 ProcessTime=2406 ms
+08:04:46.973 [Debug] 124324: TStationSide.Inspect: station 2 Side.Id=4 End
+08:04:46.973 [Debug] 111504: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c3 Fill r[1417,1,5964,1198] Memory 41056 MB
+08:04:46.973 [Debug] 111504: TFeature.drawExclusionZones: end part FRONT LEFT SIDE cam 3 in 0 ms(0 exclusion zones)
+08:04:47.004 [Debug] 66640: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c6 reducing 0 to 0 tasks size sendinterludio Memory 41040 MB
+08:04:47.004 [Debug] 66640: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c6 waiting 0 tasks sendinterludio Memory 41041 MB
+08:04:47.004 [Debug] 66640: DCK.HoleAutoFeature.DoApply: END REAR LEFT DOOR c6. Region=[9082,-3,14060,1194]. 4 polygon points Memory 41041 MB
+08:04:47.004 [Info] 66640: THoleAutoFeature.DoApply.Times 6 2261,68 975,01 221,51 716,85 0,00 178,94 569,78 506,58 304,68 161,58 87,78 72,15 21,07 0,00 4,21 0,01 0,00 0,00 0,00 0,00 0,00 0,00
+08:04:47.004 [Debug] 44724: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c7 Fill r[15476,-7,19637,1191] Memory 41043 MB
+08:04:47.004 [Debug] 44724: TFeature.drawExclusionZones: end part REAR LEFT SIDE cam 7 in 0 ms(0 exclusion zones)
+08:04:47.036 [Debug] 69880: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c7 Fill r[5780,-2,10924,1195] Memory 41048 MB
+08:04:47.036 [Debug] 69880: TFeature.drawExclusionZones: end part FRONT LEFT DOOR cam 7 in 0 ms(0 exclusion zones)
+08:04:47.051 [Debug] 115608: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c6 reducing 0 to 0 tasks size sendinterludio Memory 41017 MB
+08:04:47.051 [Debug] 115608: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c6 waiting 0 tasks sendinterludio Memory 41017 MB
+08:04:47.051 [Debug] 115608: DCK.HoleAutoFeature.DoApply: END FRONT LEFT DOOR c6. Region=[4316,-1,9118,1196]. 4 polygon points Memory 41017 MB
+08:04:47.051 [Info] 115608: THoleAutoFeature.DoApply.Times 6 2466,91 1130,64 377,23 716,86 0,00 233,71 621,66 460,17 254,86 180,24 35,99 79,16 23,44 0,00 4,11 0,01 0,00 0,00 0,00 0,00 0,00 0,00
+08:04:47.051 [Debug] 115540: TStationSide.Run StationSid=6 ProcessTime=2485 ms
+08:04:47.051 [Debug] 115540: TStationSide.Inspect: station 2 Side.Id=6 End
+08:04:47.051 [Info] 49932: TStation.WaitForInspect: station 2 waiting sideId 6 End
+08:04:47.051 [Info] 49932: TStation.WaitForInspect: stationid 2 waiting sideId 9...
+08:04:47.051 [Info] 49932: TStation.WaitForInspect: station 2 waiting sideId 9 End
+08:04:47.051 [Info] 49932: TStation.WaitForInspect: stationid 2 waiting sideId 10...
+08:04:47.051 [Info] 49932: TStation.WaitForInspect: station 2 waiting sideId 10 End
+08:04:47.051 [Info] 49932: TStation.WaitForInspect: stationid 2 waiting sideId 5...
+08:04:47.051 [Info] 49932: TStation.WaitForInspect: station 2 waiting sideId 5 End
+08:04:47.051 [Info] 49932: TStation.WaitForInspect: stationid 2 waiting sideId 8...
+08:04:47.051 [Debug] 111504: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c3 reducing 0 to 0 tasks size sendinterludio Memory 40999 MB
+08:04:47.051 [Debug] 111504: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c3 waiting 0 tasks sendinterludio Memory 40999 MB
+08:04:47.051 [Debug] 111504: DCK.HoleAutoFeature.DoApply: END FRONT LEFT SIDE c3. Region=[1417,1,5964,1198]. 7 polygon points Memory 40999 MB
+08:04:47.051 [Info] 111504: THoleAutoFeature.DoApply.Times 3 2360,62 1011,90 257,10 698,39 0,01 457,25 427,31 440,98 171,38 221,20 11,71 131,48 14,06 0,00 3,90 0,01 0,00 0,02 0,02 0,00 0,00 0,00
+08:04:47.051 [Debug] 93320: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c3 reducing 0 to 0 tasks size sendinterludio Memory 40999 MB
+08:04:47.051 [Debug] 93320: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c3 waiting 0 tasks sendinterludio Memory 40999 MB
+08:04:47.051 [Debug] 93320: DCK.HoleAutoFeature.DoApply: END REAR LEFT SIDE c3. Region=[15758,-7,19690,1191]. 5 polygon points Memory 40999 MB
+08:04:47.051 [Info] 93320: THoleAutoFeature.DoApply.Times 3 1613,64 264,85 0,00 264,82 0,00 237,48 355,68 689,23 267,10 322,58 43,66 271,10 13,93 0,00 3,38 0,01 0,00 0,04 0,03 0,00 0,00 0,00
+08:04:47.098 [Debug] 21468: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c8 reducing 0 to 0 tasks size sendinterludio Memory 40885 MB
+08:04:47.098 [Debug] 21468: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c8 waiting 0 tasks sendinterludio Memory 40885 MB
+08:04:47.098 [Debug] 21468: DCK.HoleAutoFeature.DoApply: END REAR LEFT DOOR c8. Region=[8901,80,13269,1194]. 5 polygon points Memory 40885 MB
+08:04:47.098 [Info] 21468: THoleAutoFeature.DoApply.Times 8 2377,06 1052,07 222,76 750,13 0,00 278,90 458,55 553,65 240,71 254,98 90,76 5,24 0,08 0,00 3,53 0,01 0,01 0,00 0,00 0,00 0,00 0,00
+08:04:47.098 [Debug] 61620: TStationSide.Run StationSid=8 ProcessTime=2531 ms
+08:04:47.098 [Debug] 61620: TStationSide.Inspect: station 2 Side.Id=8 End
+08:04:47.098 [Info] 49932: TStation.WaitForInspect: station 2 waiting sideId 8 End
+08:04:47.098 [Info] 49932: TStation.WaitForInspect: stationid 2 waiting sideId 4...
+08:04:47.098 [Info] 49932: TStation.WaitForInspect: station 2 waiting sideId 4 End
+08:04:47.098 [Info] 49932: TStation.WaitForInspect: stationid 2 waiting sideId 7...
+08:04:47.129 [Debug] 13044: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c2 reducing 0 to 0 tasks size sendinterludio Memory 40830 MB
+08:04:47.129 [Debug] 13044: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c2 waiting 0 tasks sendinterludio Memory 40830 MB
+08:04:47.129 [Debug] 13044: DCK.HoleAutoFeature.DoApply: END FRONT LEFT DOOR c2. Region=[3607,0,8656,1197]. 5 polygon points Memory 40830 MB
+08:04:47.129 [Info] 13044: THoleAutoFeature.DoApply.Times 2 2496,54 1069,14 320,08 749,01 0,00 155,91 557,18 683,37 431,71 204,87 6,35 101,33 24,73 0,00 4,30 0,01 0,00 0,00 0,00 0,00 0,00 0,00
+08:04:47.129 [Debug] 65332: TStationSide.Run StationSid=2 ProcessTime=2563 ms
+08:04:47.129 [Debug] 65332: TStationSide.Inspect: station 2 Side.Id=2 End
+08:04:47.129 [Debug] 52876: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c7 reducing 0 to 0 tasks size sendinterludio Memory 40795 MB
+08:04:47.129 [Debug] 52876: DCK.HoleAutoFeature.DoApply: FRONT LEFT SIDE c7 waiting 0 tasks sendinterludio Memory 40795 MB
+08:04:47.129 [Debug] 52876: DCK.HoleAutoFeature.DoApply: END FRONT LEFT SIDE c7. Region=[1662,1,5947,1198]. 6 polygon points Memory 40795 MB
+08:04:47.129 [Info] 52876: THoleAutoFeature.DoApply.Times 7 1441,61 69,86 0,00 69,84 0,00 171,74 394,09 657,44 244,22 334,31 170,98 17,81 15,90 0,00 3,72 0,01 0,00 0,02 0,02 0,00 0,00 0,00
+08:04:47.176 [Debug] 44724: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c7 reducing 0 to 0 tasks size sendinterludio Memory 40614 MB
+08:04:47.176 [Debug] 44724: DCK.HoleAutoFeature.DoApply: REAR LEFT SIDE c7 waiting 0 tasks sendinterludio Memory 40614 MB
+08:04:47.176 [Debug] 44724: DCK.HoleAutoFeature.DoApply: END REAR LEFT SIDE c7. Region=[15476,-7,19637,1191]. 4 polygon points Memory 40614 MB
+08:04:47.176 [Info] 44724: THoleAutoFeature.DoApply.Times 7 2608,66 1186,77 378,23 752,72 0,00 141,88 301,07 947,52 312,38 584,27 33,81 403,22 19,71 0,00 3,55 0,00 0,00 0,03 0,02 0,00 0,00 0,00
+08:04:47.192 [Debug] 60640: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c7 Fill r[10762,-4,15854,1193] Memory 40541 MB
+08:04:47.192 [Debug] 60640: TFeature.drawExclusionZones: end part REAR LEFT DOOR cam 7 in 0 ms(0 exclusion zones)
+08:04:47.239 [Debug] 69880: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c7 reducing 0 to 0 tasks size sendinterludio Memory 40500 MB
+08:04:47.239 [Debug] 69880: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c7 waiting 0 tasks sendinterludio Memory 40500 MB
+08:04:47.239 [Debug] 69880: DCK.HoleAutoFeature.DoApply: END FRONT LEFT DOOR c7. Region=[5780,-2,10924,1195]. 7 polygon points Memory 40500 MB
+08:04:47.239 [Info] 69880: THoleAutoFeature.DoApply.Times 7 2532,19 1050,35 241,78 752,83 0,01 247,80 486,24 723,57 261,26 376,52 47,92 125,73 26,15 0,00 4,39 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+08:04:47.239 [Debug] 83008: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c3 Fill r[5790,-2,10941,1195] Memory 40494 MB
+08:04:47.239 [Debug] 83008: TFeature.drawExclusionZones: end part FRONT LEFT DOOR cam 3 in 0 ms(0 exclusion zones)
+08:04:47.254 [Debug] 60640: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c7 reducing 0 to 0 tasks size sendinterludio Memory 40410 MB
+08:04:47.254 [Debug] 60640: DCK.HoleAutoFeature.DoApply: REAR LEFT DOOR c7 waiting 0 tasks sendinterludio Memory 40410 MB
+08:04:47.254 [Debug] 60640: DCK.HoleAutoFeature.DoApply: END REAR LEFT DOOR c7. Region=[10762,-4,15854,1193]. 5 polygon points Memory 40410 MB
+08:04:47.254 [Info] 60640: THoleAutoFeature.DoApply.Times 7 2660,86 1159,72 351,30 752,66 0,01 172,35 642,99 654,08 128,25 492,38 47,24 372,43 24,44 0,00 4,33 0,01 0,01 0,00 0,00 0,00 0,00 0,00
+08:04:47.254 [Debug] 62016: TStationSide.Run StationSid=7 ProcessTime=2688 ms
+08:04:47.254 [Debug] 62016: TStationSide.Inspect: station 2 Side.Id=7 End
+08:04:47.254 [Info] 49932: TStation.WaitForInspect: station 2 waiting sideId 7 End
+08:04:47.254 [Info] 49932: TStation.WaitForInspect: stationid 2 waiting sideId 3...
+08:04:47.317 [Debug] 83008: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c3 reducing 0 to 0 tasks size sendinterludio Memory 40268 MB
+08:04:47.317 [Debug] 83008: DCK.HoleAutoFeature.DoApply: FRONT LEFT DOOR c3 waiting 0 tasks sendinterludio Memory 40268 MB
+08:04:47.317 [Debug] 83008: DCK.HoleAutoFeature.DoApply: END FRONT LEFT DOOR c3. Region=[5790,-2,10941,1195]. 7 polygon points Memory 40268 MB
+08:04:47.317 [Info] 83008: THoleAutoFeature.DoApply.Times 3 2430,77 809,56 54,86 698,38 0,01 204,58 611,52 774,52 284,08 438,27 0,86 309,33 25,03 0,00 4,40 0,00 0,00 0,00 0,00 0,00 0,00 0,00
+08:04:47.317 [Debug] 135416: TStationSide.Run StationSid=3 ProcessTime=2750 ms
+08:04:47.317 [Debug] 135416: TStationSide.Inspect: station 2 Side.Id=3 End
+08:04:47.317 [Info] 49932: TStation.WaitForInspect: station 2 waiting sideId 3 End
+08:04:47.317 [Info] 49932: TStation.WaitForInspect: stationid 2 waiting sideId 2...
+08:04:47.317 [Info] 49932: TStation.WaitForInspect: station 2 waiting sideId 2 End
+08:04:47.317 [Info] 49932: TStation.WaitForInspect: stationid 2 waiting sideId 1...
+08:04:47.317 [Info] 49932: TStation.WaitForInspect: station 2 waiting sideId 1 End
+08:04:47.317 [Debug] 49932: TStation.Processing: Station.Id=2 ProcessTime=2750 ms
+08:04:47.317 [Debug] 49932: TStation.Processing: Stationid 2. Time since End grabber  2750 ms.
+08:04:47.317 [Debug] 49932: DCK.Station.Initialize.Leave Station.Id =2
+08:04:47.317 [Info] 59240: TStation.Finalize: start stationid 2 Inspect Memory 40266 MB Cache 1276
+08:04:47.317 [Info] 59240: TStation.SetState: stationid 2 Writing Memory 40266 MB Cache 1276
+08:04:47.317 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part FRONT LEFT SIDE - partfeature 1 done True
+08:04:47.317 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part FRONT LEFT SIDE - partfeature 3 done True
+08:04:47.332 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part FRONT LEFT SIDE - partfeature 4 done True
+08:04:47.332 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part FRONT LEFT SIDE - partfeature 5 done True
+08:04:47.332 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part FRONT LEFT SIDE - partfeature 6 done True
+08:04:47.332 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part FRONT LEFT SIDE - partfeature 7 done True
+08:04:47.332 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part FRONT LEFT SIDE - partfeature 8 done True
+08:04:47.332 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part FRONT LEFT DOOR - partfeature 1 done True
+08:04:47.348 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part FRONT LEFT DOOR - partfeature 2 done True
+08:04:47.348 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part FRONT LEFT DOOR - partfeature 3 done True
+08:04:47.348 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part FRONT LEFT DOOR - partfeature 4 done True
+08:04:47.348 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part FRONT LEFT DOOR - partfeature 5 done True
+08:04:47.348 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part FRONT LEFT DOOR - partfeature 6 done True
+08:04:47.348 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part FRONT LEFT DOOR - partfeature 7 done True
+08:04:47.364 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part REAR LEFT DOOR - partfeature 1 done True
+08:04:47.364 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part REAR LEFT DOOR - partfeature 2 done True
+08:04:47.364 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part REAR LEFT DOOR - partfeature 3 done True
+08:04:47.364 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part REAR LEFT DOOR - partfeature 4 done True
+08:04:47.364 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part REAR LEFT DOOR - partfeature 5 done True
+08:04:47.364 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part REAR LEFT DOOR - partfeature 6 done True
+08:04:47.379 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part REAR LEFT DOOR - partfeature 7 done True
+08:04:47.379 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part REAR LEFT DOOR - partfeature 8 done True
+08:04:47.379 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part REAR LEFT DOOR - partfeature 9 done True
+08:04:47.379 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part REAR LEFT SIDE - partfeature 1 done True
+08:04:47.379 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part REAR LEFT SIDE - partfeature 2 done True
+08:04:47.379 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part REAR LEFT SIDE - partfeature 3 done True
+08:04:47.379 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part REAR LEFT SIDE - partfeature 4 done True
+08:04:47.379 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part REAR LEFT SIDE - partfeature 5 done True
+08:04:47.395 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part REAR LEFT SIDE - partfeature 6 done True
+08:04:47.395 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part REAR LEFT SIDE - partfeature 7 done True
+08:04:47.395 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part REAR LEFT SIDE - partfeature 8 done True
+08:04:47.395 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part ROOF LEFT LINE - partfeature 1 done True
+08:04:47.395 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part ROOF LEFT LINE - partfeature 2 done True
+08:04:47.395 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part ROOF LEFT LINE - partfeature 3 done True
+08:04:47.395 [Debug] 59240: TStation.Finalize: history adding model Tiguan L - part ROOF LEFT LINE - partfeature 4 done True
+08:04:47.395 [Info] 59240: THistoryList.SaveToXML: saving C:\Eines\Surface Quality\history\historical_260206080447395_78202680648522.xml.tmp...
+08:04:47.426 [Info] 59240: THistoryList.SaveToXML: saved C:\Eines\Surface Quality\history\historical_260206080447395_78202680648522.xml.tmp
+08:04:47.426 [Debug] 59240: TStation.Finalize: stationid 2 step 1
+08:04:47.426 [Debug] 66424: TProcess.StationFinalize: stationid 2 witing iosignals 40159 MB
+08:04:47.426 [Debug] 66424: TProcess.StationFinalize: stationid 2 iosignals pass False 40159 MB
+08:04:47.426 [Info] 98196: TProcess.StationFinalize: stationid 2 all stations inspect DONE memory 40159 MB
+08:04:47.489 [Info] 98196: TProcess.StationFinalize: stationid 2 unassigning clearing tasks memory 40048 MB
+08:04:47.489 [Info] 98196: TProcess.StationFinalize: stationid 2 begin clearing tasks memory 40048 MB
+08:04:47.489 [Info] 98196: TProcess.StationFinalize: stationid 2 clear camera 1 id 0 thread start
+08:04:47.489 [Info] 98196: TProcess.StationFinalize: stationid 2 clear camera 2 id 1 thread start
+08:04:47.489 [Info] 98196: TProcess.StationFinalize: stationid 2 clear camera 3 id 2 thread start
+08:04:47.489 [Info] 98196: TProcess.StationFinalize: stationid 2 clear camera 4 id 3 thread start
+08:04:47.489 [Info] 98196: TProcess.StationFinalize: stationid 2 clear camera 5 id 4 thread start
+08:04:47.489 [Info] 98196: TProcess.StationFinalize: stationid 2 clear camera 6 id 5 thread start
+08:04:47.489 [Info] 98196: TProcess.StationFinalize: stationid 2 clear camera 7 id 6 thread start
+08:04:47.489 [Info] 98196: TProcess.StationFinalize: stationid 2 clear camera 8 id 7 thread start
+08:04:47.489 [Info] 98196: TProcess.StationFinalize: stationid 2 clear camera 9 id 8 thread start
+08:04:47.489 [Info] 98196: TProcess.StationFinalize: stationid 2 clear camera 10 id 9 thread start
+08:04:47.489 [Debug] 50828: TProcess.ClearCameraGrab camid 1 begin
+08:04:47.489 [Debug] 126304: TProcess.ClearCameraGrab camid 2 begin
+08:04:47.489 [Debug] 115312: TProcess.ClearCameraGrab camid 3 begin
+08:04:47.489 [Debug] 85588: TProcess.ClearCameraGrab camid 4 begin
+08:04:47.489 [Debug] 47356: TProcess.ClearCameraGrab camid 5 begin
+08:04:47.489 [Debug] 75580: TProcess.ClearCameraGrab camid 6 begin
+08:04:47.489 [Debug] 87732: TProcess.ClearCameraGrab camid 7 begin
+08:04:47.489 [Debug] 47296: TProcess.ClearCameraGrab camid 8 begin
+08:04:47.489 [Debug] 62844: TProcess.ClearCameraGrab camid 9 begin
+08:04:47.489 [Debug] 38092: TProcess.ClearCameraGrab camid 10 begin
+08:04:47.536 [Info] 87732: TCameraGrabMantoThread.Clear done camera 7
+08:04:47.551 [Debug] 87732: TProcess.ClearCameraGrab camid 7 end
+08:04:47.567 [Info] 38092: TCameraGrabMantoThread.Clear done camera 10
+08:04:47.567 [Debug] 38092: TProcess.ClearCameraGrab camid 10 end
+08:04:47.582 [Info] 85588: TCameraGrabMantoThread.Clear done camera 4
+08:04:47.582 [Debug] 85588: TProcess.ClearCameraGrab camid 4 end
+08:04:47.598 [Info] 47296: TCameraGrabMantoThread.Clear done camera 8
+08:04:47.598 [Debug] 47296: TProcess.ClearCameraGrab camid 8 end
+08:04:47.598 [Info] 47356: TCameraGrabMantoThread.Clear done camera 5
+08:04:47.598 [Debug] 47356: TProcess.ClearCameraGrab camid 5 end
+08:04:47.614 [Info] 50828: TCameraGrabMantoThread.Clear done camera 1
+08:04:47.614 [Debug] 50828: TProcess.ClearCameraGrab camid 1 end
+08:04:47.614 [Info] 115312: TCameraGrabMantoThread.Clear done camera 3
+08:04:47.614 [Debug] 115312: TProcess.ClearCameraGrab camid 3 end
+08:04:47.629 [Info] 75580: TCameraGrabMantoThread.Clear done camera 6
+08:04:47.629 [Debug] 75580: TProcess.ClearCameraGrab camid 6 end
+08:04:47.645 [Info] 126304: TCameraGrabMantoThread.Clear done camera 2
+08:04:47.645 [Debug] 126304: TProcess.ClearCameraGrab camid 2 end
+08:04:47.661 [Info] 62844: TCameraGrabMantoThread.Clear done camera 9
+08:04:47.661 [Debug] 62844: TProcess.ClearCameraGrab camid 9 end
+08:04:47.661 [Info] 98196: TProcess.StationFinalize: stationid 2 end Memory 39972 MB
+08:04:47.661 [Debug] 59240: TStation.Finalize: stationid 2 step 2
+08:04:47.661 [Debug] 59240: TStation.Finalize: stationid 2 pip sent
+08:04:47.661 [Info] 59240: TStation.Finalize: done stationid 2 Writing Memory 39972  MB Cache 1276
+08:04:47.661 [Info] 66424: DCK.Station.MessageWaitingPIP
+08:04:47.661 [Info] 66424: TStation.SetState: stationid 2 Waiting Memory 39972 MB Cache 1276
+08:04:47.661 [Debug] 66424: Restart Timer stopped
+08:04:47.661 [Info] 66424: stationid 2 Cycle finished in 42827 ms 

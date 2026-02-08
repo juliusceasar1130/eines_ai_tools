@@ -1,0 +1,959 @@
+12:53:35.595 [Error] 16032: Executing batfile C:\Eines\RestartDentcheck.bat 41780...
+12:53:36.157 [Info] 16032: Bat file executed correctly. Code 42
+12:53:46.551 [Info] 5808: TEnvironment.Load: SaveImagesWithDefectsBigSize = 0. SaveImagesWithDefects = 0 MaxDefectsSave = 100
+12:53:46.551 [Info] 5808: TEnvironment.Load: Lower Contrast = False
+12:54:14.286 [Info] 78140: TEnvironment.Load: SaveImagesWithDefectsBigSize = 0. SaveImagesWithDefects = 0 MaxDefectsSave = 100
+12:54:14.286 [Info] 78140: TEnvironment.Load: Lower Contrast = False
+12:54:14.301 [Info] 78140: TProcess.Create: Commander active listening in 2102 port
+12:54:14.301 [Debug] 78140: Init-------------
+12:54:14.301 [Info] 78140: Starting EINES® esφi Scanner 1.6.61.357 (64 bits). [ioserver] Working each 1 image. COMPUTELIMITS COMPUTETIME WHITEBLOBS PYLON_5 THREADING_LEVEL_1 CHECKMISSEDFRAMES 
+12:54:14.520 [Debug] 78140: DCK.Process.Load.Enter 46MB
+12:54:14.520 [Debug] 78140: DCK.Process.Load affinity 0000000000FFFFFF, 0000000000FFFFFF 46MB
+12:54:14.520 [Debug] 78140: Loading info...
+12:54:14.520 [Critical] 78140: TProcess.Load: 1/0 unfinished restarts
+12:54:14.520 [Debug] 78140: DCK.Process.Load Calibrations loading 46 MB
+12:54:14.520 [Info] 78140: TCalibrationList.LoadFromXML: loading C:\Eines\Dent Check\Program\..\data\calibrations.xml
+12:54:22.066 [Debug] 78140: DCK.Process.Load Calibrations loaded 418 MB
+12:54:22.066 [Debug] 78140: DCK.Process.Load Defects loading 418 MB
+12:54:22.066 [Debug] 78140: DCK.Process.Load Defects loaded 419 MB
+12:54:22.066 [Debug] 78140: DCK.Process.Load: Initializing Pylon 419MB
+12:54:22.081 [Debug] 78140: DCK.Process.Load: PylonInitialize res = 0. Cameras loading 420MB
+12:54:22.081 [Debug] 78140: DCK.Process.Load Cameras loading 420 MB
+12:54:22.081 [Info] 78140: TCameraList.LoadFromXML: Connecting Camera uid:2_CAM1_1LL 420 MB
+12:54:22.081 [Info] 78140: TCamera.Open: Serialnumber uid:2_CAM1_1LL
+12:54:22.081 [Info] 78140: TCameraAPI.Open: uid:2_CAM1_1LL
+12:54:22.347 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM1_1LL PylonEnumerateDevices 10
+12:54:22.347 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM1_1LL PylonGetDeviceInfo 24071165
+12:54:22.347 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM1_1LL PylonGetDeviceInfo 24071180
+12:54:22.347 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM1_1LL PylonGetDeviceInfo 24071151
+12:54:22.347 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM1_1LL device 0. Closing False
+12:54:22.456 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM1_1LL device 0 newdevice 1
+12:54:22.456 [Info] 78140: TCamera.SetDevice: Camera uid:2_CAM1_1LL device 0 -> 1
+12:54:22.503 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM1_1LL Value -1
+12:54:22.503 [Info] 78140: TCamera.InternalOpen: Camera uid:2_CAM1_1LL. Result True
+12:54:22.503 [Debug] 78140: Camera uid:2_CAM1_1LL affined to $1 435 MB
+12:54:22.503 [Debug] 78140: Bytemap manager affitiny: 00000001
+12:54:22.534 [Debug] 78140: Camera uid:2_CAM1_1LL rotate angle 0,00 461 MB
+12:54:22.534 [Debug] 78140: Camera uid:2_CAM1_1LL AoiEnabled True Region[L=0,T=0,R=1600,B=1200] 461 MB
+12:54:22.534 [Debug] 78140: TCameraList.LoadFromXML: Camera uid:2_CAM1_1LL loading dataset 461 MB
+12:54:22.534 [Info] 78140: TByteMapManager.GetNumaIdeal: Creating TByteMapManagerMask(1600x1200) affinity 00000FFF 461 MB
+12:54:22.534 [Debug] 78140: Bytemap manager affitiny: 00000FFF
+12:54:22.534 [Info] 78140: TByteMapManager.GetNumaIdeal: Created TByteMapManagerMask(1600x1200) affinity 00000FFF 462 MB
+12:54:22.550 [Debug] 78140: TCameraList.LoadFromXML: Camera uid:2_CAM1_1LL dataset loaded affined to 0x1 , manto original to 0x801, manto to 0xFFFFFFFFFFFFFFFF thread 0x801 467 MB
+12:54:22.550 [Info] 78140: TCameraList.LoadFromXMl: camera Cam 1 temperature camera 0,00 sensor 0,00 fpga 0,00
+12:54:22.565 [Info] 78140: TCameraList.LoadFromXML: camera Cam 1 exposure 20000,00(Max = 840000,00) gain analog 3 digital 3 (MaxGain = 3) snap in 2619347603 ms 532 MB
+12:54:22.565 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM1_1LL Value 0
+12:54:22.878 [Debug] 78140: TCameraList.LoadFromXML: Camera Cam 1 setting grab to true for testing image
+12:54:22.878 [Info] 58184: TCameraGrabThread.Execute: PylonStreamGrabberRegisterBuffer camera uid:2_CAM1_1LL CallbackHandle 0
+12:54:22.878 [Info] 58184: TCameraGrabThread.Execute: camera uid:2_CAM1_1LL FBuffersHandle length = 60
+12:54:22.878 [Info] 58184: TCameraGrabThread.Execute: PylonStreamGrabberGetWaitObject camera uid:2_CAM1_1LL 
+12:54:22.878 [Info] 58184: TCameraGrabThread.Execute: PylonDeviceGetNumStreamGrabberChannels camera uid:2_CAM1_1LL 1 
+12:54:22.878 [Info] 58184: TCameraGrabThread.Execute: PylonDeviceGetNodeMap camera uid:2_CAM1_1LL
+12:54:22.878 [Info] 58184: TCameraGrabThread.Execute: GenApiNodeMapGetNode camera uid:2_CAM1_1LL
+12:54:22.878 [Info] 58184: TCameraGrabThread.Execute: PylonWaitObjectsCreate camera uid:2_CAM1_1LL
+12:54:22.878 [Info] 58184: TCameraGrabThread.Execute: PylonWaitObjectsAdd camera uid:2_CAM1_1LL
+12:54:22.878 [Info] 58184: TCameraGrabThread.Execute: AcquisitionStart camera uid:2_CAM1_1LL
+12:54:22.987 [Info] 78140: TCameraList.LoadFromXML: camera Cam 1 exposure 20000,00 gain analog 3 digital gain 3 snap in 410 ms
+12:54:22.987 [Info] 78140: TCameraList.LoadFromXML: camera Cam 1 snap received(1600x1200) Black = False
+12:54:22.987 [Info] 78140: TCameraList.LoadFromXML: camera Cam 1 snap correct 2078 MB
+12:54:22.987 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM1_1LL] Stopping FGrabThread
+12:54:23.003 [Info] 58184: TCameraGrabThread.Execute: camera uid:2_CAM1_1LL end while Terminated = False callbackhandle = 1 waitobjects = 81 FStopped = True 
+12:54:23.003 [Info] 58184: TCameraGrabThread.Execute: AcquisitionStop camera uid:2_CAM1_1LL
+12:54:23.003 [Info] 58184: TCameraGrabThread.Execute: PylonWaitObjectsDestroy camera uid:2_CAM1_1LL
+12:54:23.003 [Info] 58184: TCameraGrabThread.Execute: WaitObjects := 0 camera uid:2_CAM1_1LL
+12:54:23.003 [Info] 58184: TCameraGrabThread.Execute: PylonStreamGrabberCancelGrab camera uid:2_CAM1_1LL 
+12:54:23.050 [Info] 58184: TCameraGrabThread.Execute: PylonStreamGrabberFinishGrab camera uid:2_CAM1_1LL 
+12:54:23.050 [Info] 58184: TCameraGrabThread.Execute: PylonStreamGrabberClose camera uid:2_CAM1_1LL 
+12:54:23.050 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM1_1LL] After Stop
+12:54:23.050 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM1_1LL] After nil
+12:54:23.050 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM1_1LL Value -1
+12:54:23.050 [Info] 78140: TCameraList.LoadFromXMl: loaded camera Cam 1 2347 MB
+12:54:23.206 [Info] 78140: TCameraList.LoadFromXML: Connecting Camera uid:2_CAM2_2LL 2857 MB
+12:54:23.206 [Info] 78140: TCamera.Open: Serialnumber uid:2_CAM2_2LL
+12:54:23.206 [Info] 78140: TCameraAPI.Open: uid:2_CAM2_2LL
+12:54:23.472 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM2_2LL PylonEnumerateDevices 10
+12:54:23.472 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM2_2LL PylonGetDeviceInfo 24071165
+12:54:23.472 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM2_2LL PylonGetDeviceInfo 24071180
+12:54:23.472 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM2_2LL PylonGetDeviceInfo 24071151
+12:54:23.472 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM2_2LL PylonGetDeviceInfo 24071177
+12:54:23.472 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM2_2LL PylonGetDeviceInfo 24071140
+12:54:23.472 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM2_2LL PylonGetDeviceInfo 24071139
+12:54:23.472 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM2_2LL PylonGetDeviceInfo 24071178
+12:54:23.472 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM2_2LL PylonGetDeviceInfo 24071179
+12:54:23.472 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM2_2LL PylonGetDeviceInfo 24071142
+12:54:23.472 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM2_2LL PylonGetDeviceInfo 24064668
+12:54:23.472 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM2_2LL device 0. Closing False
+12:54:23.581 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM2_2LL device 0 newdevice 84
+12:54:23.581 [Info] 78140: TCamera.SetDevice: Camera uid:2_CAM2_2LL device 0 -> 84
+12:54:23.628 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM2_2LL Value -1
+12:54:23.628 [Info] 78140: TCamera.InternalOpen: Camera uid:2_CAM2_2LL. Result True
+12:54:23.628 [Debug] 78140: Camera uid:2_CAM2_2LL affined to $1000 2869 MB
+12:54:23.628 [Debug] 78140: Bytemap manager affitiny: 00001000
+12:54:23.659 [Debug] 78140: Camera uid:2_CAM2_2LL rotate angle 0,00 2895 MB
+12:54:23.659 [Debug] 78140: Camera uid:2_CAM2_2LL AoiEnabled True Region[L=0,T=0,R=1600,B=1200] 2895 MB
+12:54:23.659 [Debug] 78140: TCameraList.LoadFromXML: Camera uid:2_CAM2_2LL loading dataset 2895 MB
+12:54:23.659 [Info] 78140: TByteMapManager.GetNumaIdeal: Creating TByteMapManagerMask(1600x1200) affinity 00FFF000 2895 MB
+12:54:23.659 [Debug] 78140: Bytemap manager affitiny: 00FFF000
+12:54:23.659 [Info] 78140: TByteMapManager.GetNumaIdeal: Created TByteMapManagerMask(1600x1200) affinity 00FFF000 2896 MB
+12:54:23.690 [Debug] 78140: TCameraList.LoadFromXML: Camera uid:2_CAM2_2LL dataset loaded affined to 0x1000 , manto original to 0x801000, manto to 0xFFFFFFFFFFFFFFFF thread 0x801000 2937 MB
+12:54:23.690 [Info] 78140: TCameraList.LoadFromXMl: camera Cam 2 temperature camera 0,00 sensor 0,00 fpga 0,00
+12:54:23.721 [Info] 78140: TCameraList.LoadFromXML: camera Cam 2 exposure 20000,00(Max = 840000,00) gain analog 3 digital 3 (MaxGain = 3) snap in 1141 ms 3007 MB
+12:54:23.721 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM2_2LL Value 0
+12:54:24.034 [Debug] 78140: TCameraList.LoadFromXML: Camera Cam 2 setting grab to true for testing image
+12:54:24.034 [Info] 43040: TCameraGrabThread.Execute: PylonStreamGrabberRegisterBuffer camera uid:2_CAM2_2LL CallbackHandle 0
+12:54:24.034 [Info] 43040: TCameraGrabThread.Execute: camera uid:2_CAM2_2LL FBuffersHandle length = 60
+12:54:24.034 [Info] 43040: TCameraGrabThread.Execute: PylonStreamGrabberGetWaitObject camera uid:2_CAM2_2LL 
+12:54:24.034 [Info] 43040: TCameraGrabThread.Execute: PylonDeviceGetNumStreamGrabberChannels camera uid:2_CAM2_2LL 1 
+12:54:24.034 [Info] 43040: TCameraGrabThread.Execute: PylonDeviceGetNodeMap camera uid:2_CAM2_2LL
+12:54:24.034 [Info] 43040: TCameraGrabThread.Execute: GenApiNodeMapGetNode camera uid:2_CAM2_2LL
+12:54:24.034 [Info] 43040: TCameraGrabThread.Execute: PylonWaitObjectsCreate camera uid:2_CAM2_2LL
+12:54:24.034 [Info] 43040: TCameraGrabThread.Execute: PylonWaitObjectsAdd camera uid:2_CAM2_2LL
+12:54:24.034 [Info] 43040: TCameraGrabThread.Execute: AcquisitionStart camera uid:2_CAM2_2LL
+12:54:24.143 [Info] 78140: TCameraList.LoadFromXML: camera Cam 2 exposure 20000,00 gain analog 3 digital gain 3 snap in 418 ms
+12:54:24.143 [Info] 78140: TCameraList.LoadFromXML: camera Cam 2 snap received(1600x1200) Black = False
+12:54:24.143 [Info] 78140: TCameraList.LoadFromXML: camera Cam 2 snap correct 4596 MB
+12:54:24.143 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM2_2LL] Stopping FGrabThread
+12:54:24.159 [Info] 43040: TCameraGrabThread.Execute: camera uid:2_CAM2_2LL end while Terminated = False callbackhandle = 1 waitobjects = 164 FStopped = True 
+12:54:24.159 [Info] 43040: TCameraGrabThread.Execute: AcquisitionStop camera uid:2_CAM2_2LL
+12:54:24.159 [Info] 43040: TCameraGrabThread.Execute: PylonWaitObjectsDestroy camera uid:2_CAM2_2LL
+12:54:24.159 [Info] 43040: TCameraGrabThread.Execute: WaitObjects := 0 camera uid:2_CAM2_2LL
+12:54:24.159 [Info] 43040: TCameraGrabThread.Execute: PylonStreamGrabberCancelGrab camera uid:2_CAM2_2LL 
+12:54:24.206 [Info] 43040: TCameraGrabThread.Execute: PylonStreamGrabberFinishGrab camera uid:2_CAM2_2LL 
+12:54:24.206 [Info] 43040: TCameraGrabThread.Execute: PylonStreamGrabberClose camera uid:2_CAM2_2LL 
+12:54:24.206 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM2_2LL] After Stop
+12:54:24.206 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM2_2LL] After nil
+12:54:24.206 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM2_2LL Value -1
+12:54:24.206 [Info] 78140: TCameraList.LoadFromXMl: loaded camera Cam 2 4844 MB
+12:54:24.362 [Info] 78140: TCameraList.LoadFromXML: Connecting Camera uid:2_CAM3_3LL 5417 MB
+12:54:24.362 [Info] 78140: TCamera.Open: Serialnumber uid:2_CAM3_3LL
+12:54:24.362 [Info] 78140: TCameraAPI.Open: uid:2_CAM3_3LL
+12:54:24.628 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM3_3LL PylonEnumerateDevices 10
+12:54:24.628 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM3_3LL PylonGetDeviceInfo 24071165
+12:54:24.628 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM3_3LL PylonGetDeviceInfo 24071180
+12:54:24.628 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM3_3LL PylonGetDeviceInfo 24071151
+12:54:24.628 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM3_3LL PylonGetDeviceInfo 24071177
+12:54:24.628 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM3_3LL device 0. Closing False
+12:54:24.737 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM3_3LL device 0 newdevice 167
+12:54:24.737 [Info] 78140: TCamera.SetDevice: Camera uid:2_CAM3_3LL device 0 -> 167
+12:54:24.784 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM3_3LL Value -1
+12:54:24.784 [Info] 78140: TCamera.InternalOpen: Camera uid:2_CAM3_3LL. Result True
+12:54:24.784 [Debug] 78140: Camera uid:2_CAM3_3LL affined to $2 5536 MB
+12:54:24.784 [Debug] 78140: Bytemap manager affitiny: 00000002
+12:54:24.815 [Debug] 78140: Camera uid:2_CAM3_3LL rotate angle 0,00 5561 MB
+12:54:24.815 [Debug] 78140: Camera uid:2_CAM3_3LL AoiEnabled True Region[L=0,T=0,R=1600,B=1200] 5561 MB
+12:54:24.815 [Debug] 78140: TCameraList.LoadFromXML: Camera uid:2_CAM3_3LL loading dataset 5561 MB
+12:54:24.862 [Debug] 78140: TCameraList.LoadFromXML: Camera uid:2_CAM3_3LL dataset loaded affined to 0x2 , manto original to 0x402, manto to 0xFFFFFFFFFFFFFFFF thread 0x402 5571 MB
+12:54:24.862 [Info] 78140: TCameraList.LoadFromXMl: camera Cam 3 temperature camera 0,00 sensor 0,00 fpga 0,00
+12:54:24.877 [Info] 78140: TCameraList.LoadFromXML: camera Cam 3 exposure 20000,00(Max = 840000,00) gain analog 3 digital 3 (MaxGain = 3) snap in 1159 ms 5642 MB
+12:54:24.893 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM3_3LL Value 0
+12:54:25.206 [Debug] 78140: TCameraList.LoadFromXML: Camera Cam 3 setting grab to true for testing image
+12:54:25.206 [Info] 124516: TCameraGrabThread.Execute: PylonStreamGrabberRegisterBuffer camera uid:2_CAM3_3LL CallbackHandle 0
+12:54:25.206 [Info] 124516: TCameraGrabThread.Execute: camera uid:2_CAM3_3LL FBuffersHandle length = 60
+12:54:25.206 [Info] 124516: TCameraGrabThread.Execute: PylonStreamGrabberGetWaitObject camera uid:2_CAM3_3LL 
+12:54:25.206 [Info] 124516: TCameraGrabThread.Execute: PylonDeviceGetNumStreamGrabberChannels camera uid:2_CAM3_3LL 1 
+12:54:25.206 [Info] 124516: TCameraGrabThread.Execute: PylonDeviceGetNodeMap camera uid:2_CAM3_3LL
+12:54:25.206 [Info] 124516: TCameraGrabThread.Execute: GenApiNodeMapGetNode camera uid:2_CAM3_3LL
+12:54:25.206 [Info] 124516: TCameraGrabThread.Execute: PylonWaitObjectsCreate camera uid:2_CAM3_3LL
+12:54:25.206 [Info] 124516: TCameraGrabThread.Execute: PylonWaitObjectsAdd camera uid:2_CAM3_3LL
+12:54:25.221 [Info] 124516: TCameraGrabThread.Execute: AcquisitionStart camera uid:2_CAM3_3LL
+12:54:25.315 [Info] 78140: TCameraList.LoadFromXML: camera Cam 3 exposure 20000,00 gain analog 3 digital gain 3 snap in 424 ms
+12:54:25.315 [Info] 78140: TCameraList.LoadFromXML: camera Cam 3 snap received(1600x1200) Black = False
+12:54:25.315 [Info] 78140: TCameraList.LoadFromXML: camera Cam 3 snap correct 7310 MB
+12:54:25.315 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM3_3LL] Stopping FGrabThread
+12:54:25.331 [Info] 124516: TCameraGrabThread.Execute: camera uid:2_CAM3_3LL end while Terminated = False callbackhandle = 1 waitobjects = 247 FStopped = True 
+12:54:25.331 [Info] 124516: TCameraGrabThread.Execute: AcquisitionStop camera uid:2_CAM3_3LL
+12:54:25.331 [Info] 124516: TCameraGrabThread.Execute: PylonWaitObjectsDestroy camera uid:2_CAM3_3LL
+12:54:25.331 [Info] 124516: TCameraGrabThread.Execute: WaitObjects := 0 camera uid:2_CAM3_3LL
+12:54:25.331 [Info] 124516: TCameraGrabThread.Execute: PylonStreamGrabberCancelGrab camera uid:2_CAM3_3LL 
+12:54:25.377 [Info] 124516: TCameraGrabThread.Execute: PylonStreamGrabberFinishGrab camera uid:2_CAM3_3LL 
+12:54:25.377 [Info] 124516: TCameraGrabThread.Execute: PylonStreamGrabberClose camera uid:2_CAM3_3LL 
+12:54:25.377 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM3_3LL] After Stop
+12:54:25.377 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM3_3LL] After nil
+12:54:25.377 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM3_3LL Value -1
+12:54:25.377 [Info] 78140: TCameraList.LoadFromXMl: loaded camera Cam 3 7572 MB
+12:54:25.534 [Info] 78140: TCameraList.LoadFromXML: Connecting Camera uid:2_CAM4_4LL 8063 MB
+12:54:25.534 [Info] 78140: TCamera.Open: Serialnumber uid:2_CAM4_4LL
+12:54:25.534 [Info] 78140: TCameraAPI.Open: uid:2_CAM4_4LL
+12:54:25.799 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM4_4LL PylonEnumerateDevices 10
+12:54:25.799 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM4_4LL PylonGetDeviceInfo 24071165
+12:54:25.799 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM4_4LL PylonGetDeviceInfo 24071180
+12:54:25.799 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM4_4LL PylonGetDeviceInfo 24071151
+12:54:25.799 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM4_4LL PylonGetDeviceInfo 24071177
+12:54:25.799 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM4_4LL PylonGetDeviceInfo 24071140
+12:54:25.799 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM4_4LL PylonGetDeviceInfo 24071139
+12:54:25.799 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM4_4LL PylonGetDeviceInfo 24071178
+12:54:25.799 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM4_4LL PylonGetDeviceInfo 24071179
+12:54:25.799 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM4_4LL PylonGetDeviceInfo 24071142
+12:54:25.799 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM4_4LL device 0. Closing False
+12:54:25.909 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM4_4LL device 0 newdevice 250
+12:54:25.909 [Info] 78140: TCamera.SetDevice: Camera uid:2_CAM4_4LL device 0 -> 250
+12:54:25.955 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM4_4LL Value -1
+12:54:25.955 [Info] 78140: TCamera.InternalOpen: Camera uid:2_CAM4_4LL. Result True
+12:54:25.955 [Debug] 78140: Camera uid:2_CAM4_4LL affined to $2000 8273 MB
+12:54:25.955 [Debug] 78140: Bytemap manager affitiny: 00002000
+12:54:25.987 [Debug] 78140: Camera uid:2_CAM4_4LL rotate angle 0,00 8298 MB
+12:54:25.987 [Debug] 78140: Camera uid:2_CAM4_4LL AoiEnabled True Region[L=0,T=0,R=1600,B=1200] 8298 MB
+12:54:25.987 [Debug] 78140: TCameraList.LoadFromXML: Camera uid:2_CAM4_4LL loading dataset 8298 MB
+12:54:26.049 [Debug] 78140: TCameraList.LoadFromXML: Camera uid:2_CAM4_4LL dataset loaded affined to 0x2000 , manto original to 0x402000, manto to 0xFFFFFFFFFFFFFFFF thread 0x402000 8304 MB
+12:54:26.049 [Info] 78140: TCameraList.LoadFromXMl: camera Cam 4 temperature camera 0,00 sensor 0,00 fpga 0,00
+12:54:26.065 [Info] 78140: TCameraList.LoadFromXML: camera Cam 4 exposure 20000,00(Max = 840000,00) gain analog 3 digital 3 (MaxGain = 3) snap in 1177 ms 8344 MB
+12:54:26.065 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM4_4LL Value 0
+12:54:26.377 [Debug] 78140: TCameraList.LoadFromXML: Camera Cam 4 setting grab to true for testing image
+12:54:26.377 [Info] 52576: TCameraGrabThread.Execute: PylonStreamGrabberRegisterBuffer camera uid:2_CAM4_4LL CallbackHandle 0
+12:54:26.377 [Info] 52576: TCameraGrabThread.Execute: camera uid:2_CAM4_4LL FBuffersHandle length = 60
+12:54:26.377 [Info] 52576: TCameraGrabThread.Execute: PylonStreamGrabberGetWaitObject camera uid:2_CAM4_4LL 
+12:54:26.377 [Info] 52576: TCameraGrabThread.Execute: PylonDeviceGetNumStreamGrabberChannels camera uid:2_CAM4_4LL 1 
+12:54:26.408 [Info] 52576: TCameraGrabThread.Execute: PylonDeviceGetNodeMap camera uid:2_CAM4_4LL
+12:54:26.408 [Info] 52576: TCameraGrabThread.Execute: GenApiNodeMapGetNode camera uid:2_CAM4_4LL
+12:54:26.408 [Info] 52576: TCameraGrabThread.Execute: PylonWaitObjectsCreate camera uid:2_CAM4_4LL
+12:54:26.408 [Info] 52576: TCameraGrabThread.Execute: PylonWaitObjectsAdd camera uid:2_CAM4_4LL
+12:54:26.408 [Info] 52576: TCameraGrabThread.Execute: AcquisitionStart camera uid:2_CAM4_4LL
+12:54:26.596 [Info] 78140: TCameraList.LoadFromXML: camera Cam 4 exposure 20000,00 gain analog 3 digital gain 3 snap in 520 ms
+12:54:26.596 [Info] 78140: TCameraList.LoadFromXML: camera Cam 4 snap received(1600x1200) Black = False
+12:54:26.596 [Info] 78140: TCameraList.LoadFromXML: camera Cam 4 snap correct 9398 MB
+12:54:26.596 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM4_4LL] Stopping FGrabThread
+12:54:26.612 [Info] 52576: TCameraGrabThread.Execute: camera uid:2_CAM4_4LL end while Terminated = False callbackhandle = 1 waitobjects = 330 FStopped = True 
+12:54:26.612 [Info] 52576: TCameraGrabThread.Execute: AcquisitionStop camera uid:2_CAM4_4LL
+12:54:26.612 [Info] 52576: TCameraGrabThread.Execute: PylonWaitObjectsDestroy camera uid:2_CAM4_4LL
+12:54:26.612 [Info] 52576: TCameraGrabThread.Execute: WaitObjects := 0 camera uid:2_CAM4_4LL
+12:54:26.612 [Info] 52576: TCameraGrabThread.Execute: PylonStreamGrabberCancelGrab camera uid:2_CAM4_4LL 
+12:54:26.627 [Info] 52576: TCameraGrabThread.Execute: PylonStreamGrabberFinishGrab camera uid:2_CAM4_4LL 
+12:54:26.627 [Info] 52576: TCameraGrabThread.Execute: PylonStreamGrabberClose camera uid:2_CAM4_4LL 
+12:54:26.627 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM4_4LL] After Stop
+12:54:26.627 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM4_4LL] After nil
+12:54:26.627 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM4_4LL Value -1
+12:54:26.627 [Info] 78140: TCameraList.LoadFromXMl: loaded camera Cam 4 9469 MB
+12:54:26.783 [Info] 78140: TCameraList.LoadFromXML: Connecting Camera uid:2_CAM5_5LL 9739 MB
+12:54:26.783 [Info] 78140: TCamera.Open: Serialnumber uid:2_CAM5_5LL
+12:54:26.783 [Info] 78140: TCameraAPI.Open: uid:2_CAM5_5LL
+12:54:27.049 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM5_5LL PylonEnumerateDevices 10
+12:54:27.049 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM5_5LL PylonGetDeviceInfo 24071165
+12:54:27.049 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM5_5LL device 0. Closing False
+12:54:27.174 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM5_5LL device 0 newdevice 333
+12:54:27.174 [Info] 78140: TCamera.SetDevice: Camera uid:2_CAM5_5LL device 0 -> 333
+12:54:27.221 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM5_5LL Value -1
+12:54:27.221 [Info] 78140: TCamera.InternalOpen: Camera uid:2_CAM5_5LL. Result True
+12:54:27.221 [Debug] 78140: Camera uid:2_CAM5_5LL affined to $4 10520 MB
+12:54:27.221 [Debug] 78140: Bytemap manager affitiny: 00000004
+12:54:27.268 [Debug] 78140: Camera uid:2_CAM5_5LL rotate angle 0,00 10602 MB
+12:54:27.283 [Debug] 78140: Camera uid:2_CAM5_5LL AoiEnabled True Region[L=0,T=0,R=1600,B=1200] 10602 MB
+12:54:27.283 [Debug] 78140: TCameraList.LoadFromXML: Camera uid:2_CAM5_5LL loading dataset 10603 MB
+12:54:27.361 [Debug] 78140: TCameraList.LoadFromXML: Camera uid:2_CAM5_5LL dataset loaded affined to 0x4 , manto original to 0x204, manto to 0xFFFFFFFFFFFFFFFF thread 0x204 10755 MB
+12:54:27.361 [Info] 78140: TCameraList.LoadFromXMl: camera Cam 5 temperature camera 0,00 sensor 0,00 fpga 0,00
+12:54:27.377 [Info] 78140: TCameraList.LoadFromXML: camera Cam 5 exposure 20000,00(Max = 840000,00) gain analog 3 digital 3 (MaxGain = 3) snap in 1309 ms 10789 MB
+12:54:27.393 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM5_5LL Value 0
+12:54:27.705 [Debug] 78140: TCameraList.LoadFromXML: Camera Cam 5 setting grab to true for testing image
+12:54:27.705 [Info] 21668: TCameraGrabThread.Execute: PylonStreamGrabberRegisterBuffer camera uid:2_CAM5_5LL CallbackHandle 0
+12:54:27.705 [Info] 21668: TCameraGrabThread.Execute: camera uid:2_CAM5_5LL FBuffersHandle length = 60
+12:54:27.705 [Info] 21668: TCameraGrabThread.Execute: PylonStreamGrabberGetWaitObject camera uid:2_CAM5_5LL 
+12:54:27.705 [Info] 21668: TCameraGrabThread.Execute: PylonDeviceGetNumStreamGrabberChannels camera uid:2_CAM5_5LL 1 
+12:54:27.830 [Info] 21668: TCameraGrabThread.Execute: PylonDeviceGetNodeMap camera uid:2_CAM5_5LL
+12:54:27.830 [Info] 21668: TCameraGrabThread.Execute: GenApiNodeMapGetNode camera uid:2_CAM5_5LL
+12:54:27.830 [Info] 21668: TCameraGrabThread.Execute: PylonWaitObjectsCreate camera uid:2_CAM5_5LL
+12:54:27.830 [Info] 21668: TCameraGrabThread.Execute: PylonWaitObjectsAdd camera uid:2_CAM5_5LL
+12:54:27.830 [Info] 21668: TCameraGrabThread.Execute: AcquisitionStart camera uid:2_CAM5_5LL
+12:54:27.924 [Info] 78140: TCameraList.LoadFromXML: camera Cam 5 exposure 20000,00 gain analog 3 digital gain 3 snap in 535 ms
+12:54:27.924 [Info] 78140: TCameraList.LoadFromXML: camera Cam 5 snap received(1600x1200) Black = False
+12:54:27.924 [Info] 78140: TCameraList.LoadFromXML: camera Cam 5 snap correct 11811 MB
+12:54:27.924 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM5_5LL] Stopping FGrabThread
+12:54:27.939 [Info] 21668: TCameraGrabThread.Execute: camera uid:2_CAM5_5LL end while Terminated = False callbackhandle = 1 waitobjects = 413 FStopped = True 
+12:54:27.955 [Info] 21668: TCameraGrabThread.Execute: AcquisitionStop camera uid:2_CAM5_5LL
+12:54:27.955 [Info] 21668: TCameraGrabThread.Execute: PylonWaitObjectsDestroy camera uid:2_CAM5_5LL
+12:54:27.955 [Info] 21668: TCameraGrabThread.Execute: WaitObjects := 0 camera uid:2_CAM5_5LL
+12:54:27.955 [Info] 21668: TCameraGrabThread.Execute: PylonStreamGrabberCancelGrab camera uid:2_CAM5_5LL 
+12:54:27.955 [Info] 21668: TCameraGrabThread.Execute: PylonStreamGrabberFinishGrab camera uid:2_CAM5_5LL 
+12:54:27.971 [Info] 21668: TCameraGrabThread.Execute: PylonStreamGrabberClose camera uid:2_CAM5_5LL 
+12:54:27.971 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM5_5LL] After Stop
+12:54:27.971 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM5_5LL] After nil
+12:54:27.971 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM5_5LL Value -1
+12:54:27.971 [Info] 78140: TCameraList.LoadFromXMl: loaded camera Cam 5 11902 MB
+12:54:28.127 [Info] 78140: TCameraList.LoadFromXML: Connecting Camera uid:2_CAM6_2LR 12180 MB
+12:54:28.127 [Info] 78140: TCamera.Open: Serialnumber uid:2_CAM6_2LR
+12:54:28.127 [Info] 78140: TCameraAPI.Open: uid:2_CAM6_2LR
+12:54:28.392 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM6_2LR PylonEnumerateDevices 10
+12:54:28.392 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM6_2LR PylonGetDeviceInfo 24071165
+12:54:28.392 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM6_2LR PylonGetDeviceInfo 24071180
+12:54:28.392 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM6_2LR PylonGetDeviceInfo 24071151
+12:54:28.392 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM6_2LR PylonGetDeviceInfo 24071177
+12:54:28.392 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM6_2LR PylonGetDeviceInfo 24071140
+12:54:28.392 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM6_2LR PylonGetDeviceInfo 24071139
+12:54:28.392 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM6_2LR PylonGetDeviceInfo 24071178
+12:54:28.392 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM6_2LR PylonGetDeviceInfo 24071179
+12:54:28.392 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM6_2LR device 0. Closing False
+12:54:28.517 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM6_2LR device 0 newdevice 416
+12:54:28.517 [Info] 78140: TCamera.SetDevice: Camera uid:2_CAM6_2LR device 0 -> 416
+12:54:28.564 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM6_2LR Value -1
+12:54:28.564 [Info] 78140: TCamera.InternalOpen: Camera uid:2_CAM6_2LR. Result True
+12:54:28.564 [Debug] 78140: Camera uid:2_CAM6_2LR affined to $4000 12968 MB
+12:54:28.564 [Debug] 78140: Bytemap manager affitiny: 00004000
+12:54:28.627 [Debug] 78140: Camera uid:2_CAM6_2LR rotate angle 0,00 13039 MB
+12:54:28.627 [Debug] 78140: Camera uid:2_CAM6_2LR AoiEnabled True Region[L=0,T=0,R=1600,B=1200] 13040 MB
+12:54:28.627 [Debug] 78140: TCameraList.LoadFromXML: Camera uid:2_CAM6_2LR loading dataset 13042 MB
+12:54:28.736 [Debug] 78140: TCameraList.LoadFromXML: Camera uid:2_CAM6_2LR dataset loaded affined to 0x4000 , manto original to 0x204000, manto to 0xFFFFFFFFFFFFFFFF thread 0x204000 13191 MB
+12:54:28.736 [Info] 78140: TCameraList.LoadFromXMl: camera Cam 6 temperature camera 0,00 sensor 0,00 fpga 0,00
+12:54:28.752 [Info] 78140: TCameraList.LoadFromXML: camera Cam 6 exposure 20000,00(Max = 840000,00) gain analog 3 digital 3 (MaxGain = 3) snap in 1365 ms 13223 MB
+12:54:28.767 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM6_2LR Value 0
+12:54:29.080 [Debug] 78140: TCameraList.LoadFromXML: Camera Cam 6 setting grab to true for testing image
+12:54:29.080 [Info] 11836: TCameraGrabThread.Execute: PylonStreamGrabberRegisterBuffer camera uid:2_CAM6_2LR CallbackHandle 0
+12:54:29.080 [Info] 11836: TCameraGrabThread.Execute: camera uid:2_CAM6_2LR FBuffersHandle length = 60
+12:54:29.080 [Info] 11836: TCameraGrabThread.Execute: PylonStreamGrabberGetWaitObject camera uid:2_CAM6_2LR 
+12:54:29.080 [Info] 11836: TCameraGrabThread.Execute: PylonDeviceGetNumStreamGrabberChannels camera uid:2_CAM6_2LR 1 
+12:54:29.111 [Info] 11836: TCameraGrabThread.Execute: PylonDeviceGetNodeMap camera uid:2_CAM6_2LR
+12:54:29.111 [Info] 11836: TCameraGrabThread.Execute: GenApiNodeMapGetNode camera uid:2_CAM6_2LR
+12:54:29.111 [Info] 11836: TCameraGrabThread.Execute: PylonWaitObjectsCreate camera uid:2_CAM6_2LR
+12:54:29.111 [Info] 11836: TCameraGrabThread.Execute: PylonWaitObjectsAdd camera uid:2_CAM6_2LR
+12:54:29.111 [Info] 11836: TCameraGrabThread.Execute: AcquisitionStart camera uid:2_CAM6_2LR
+12:54:29.298 [Info] 78140: TCameraList.LoadFromXML: camera Cam 6 exposure 20000,00 gain analog 3 digital gain 3 snap in 534 ms
+12:54:29.298 [Info] 78140: TCameraList.LoadFromXML: camera Cam 6 snap received(1600x1200) Black = False
+12:54:29.298 [Info] 78140: TCameraList.LoadFromXML: camera Cam 6 snap correct 14091 MB
+12:54:29.298 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM6_2LR] Stopping FGrabThread
+12:54:29.314 [Info] 11836: TCameraGrabThread.Execute: camera uid:2_CAM6_2LR end while Terminated = False callbackhandle = 1 waitobjects = 496 FStopped = True 
+12:54:29.314 [Info] 11836: TCameraGrabThread.Execute: AcquisitionStop camera uid:2_CAM6_2LR
+12:54:29.314 [Info] 11836: TCameraGrabThread.Execute: PylonWaitObjectsDestroy camera uid:2_CAM6_2LR
+12:54:29.314 [Info] 11836: TCameraGrabThread.Execute: WaitObjects := 0 camera uid:2_CAM6_2LR
+12:54:29.314 [Info] 11836: TCameraGrabThread.Execute: PylonStreamGrabberCancelGrab camera uid:2_CAM6_2LR 
+12:54:29.330 [Info] 11836: TCameraGrabThread.Execute: PylonStreamGrabberFinishGrab camera uid:2_CAM6_2LR 
+12:54:29.330 [Info] 11836: TCameraGrabThread.Execute: PylonStreamGrabberClose camera uid:2_CAM6_2LR 
+12:54:29.330 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM6_2LR] After Stop
+12:54:29.330 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM6_2LR] After nil
+12:54:29.330 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM6_2LR Value -1
+12:54:29.330 [Info] 78140: TCameraList.LoadFromXMl: loaded camera Cam 6 14173 MB
+12:54:29.486 [Info] 78140: TCameraList.LoadFromXML: Connecting Camera uid:2_CAM7_3LR 14441 MB
+12:54:29.486 [Info] 78140: TCamera.Open: Serialnumber uid:2_CAM7_3LR
+12:54:29.486 [Info] 78140: TCameraAPI.Open: uid:2_CAM7_3LR
+12:54:29.752 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM7_3LR PylonEnumerateDevices 10
+12:54:29.752 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM7_3LR PylonGetDeviceInfo 24071165
+12:54:29.752 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM7_3LR PylonGetDeviceInfo 24071180
+12:54:29.752 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM7_3LR device 0. Closing False
+12:54:29.876 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM7_3LR device 0 newdevice 499
+12:54:29.876 [Info] 78140: TCamera.SetDevice: Camera uid:2_CAM7_3LR device 0 -> 499
+12:54:29.923 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM7_3LR Value -1
+12:54:29.923 [Info] 78140: TCamera.InternalOpen: Camera uid:2_CAM7_3LR. Result True
+12:54:29.923 [Debug] 78140: Camera uid:2_CAM7_3LR affined to $8 15255 MB
+12:54:29.923 [Debug] 78140: Bytemap manager affitiny: 00000008
+12:54:29.986 [Debug] 78140: Camera uid:2_CAM7_3LR rotate angle 0,00 15325 MB
+12:54:29.986 [Debug] 78140: Camera uid:2_CAM7_3LR AoiEnabled True Region[L=0,T=0,R=1600,B=1200] 15326 MB
+12:54:29.986 [Debug] 78140: TCameraList.LoadFromXML: Camera uid:2_CAM7_3LR loading dataset 15327 MB
+12:54:30.142 [Debug] 78140: TCameraList.LoadFromXML: Camera uid:2_CAM7_3LR dataset loaded affined to 0x8 , manto original to 0x108, manto to 0xFFFFFFFFFFFFFFFF thread 0x108 15546 MB
+12:54:30.142 [Info] 78140: TCameraList.LoadFromXMl: camera Cam 7 temperature camera 0,00 sensor 0,00 fpga 0,00
+12:54:30.158 [Info] 78140: TCameraList.LoadFromXML: camera Cam 7 exposure 20000,00(Max = 840000,00) gain analog 3 digital 3 (MaxGain = 3) snap in 1393 ms 15573 MB
+12:54:30.158 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM7_3LR Value 0
+12:54:30.470 [Debug] 78140: TCameraList.LoadFromXML: Camera Cam 7 setting grab to true for testing image
+12:54:30.470 [Info] 109504: TCameraGrabThread.Execute: PylonStreamGrabberRegisterBuffer camera uid:2_CAM7_3LR CallbackHandle 0
+12:54:30.470 [Info] 109504: TCameraGrabThread.Execute: camera uid:2_CAM7_3LR FBuffersHandle length = 60
+12:54:30.470 [Info] 109504: TCameraGrabThread.Execute: PylonStreamGrabberGetWaitObject camera uid:2_CAM7_3LR 
+12:54:30.470 [Info] 109504: TCameraGrabThread.Execute: PylonDeviceGetNumStreamGrabberChannels camera uid:2_CAM7_3LR 1 
+12:54:30.673 [Info] 109504: TCameraGrabThread.Execute: PylonDeviceGetNodeMap camera uid:2_CAM7_3LR
+12:54:30.673 [Info] 109504: TCameraGrabThread.Execute: GenApiNodeMapGetNode camera uid:2_CAM7_3LR
+12:54:30.673 [Info] 109504: TCameraGrabThread.Execute: PylonWaitObjectsCreate camera uid:2_CAM7_3LR
+12:54:30.673 [Info] 109504: TCameraGrabThread.Execute: PylonWaitObjectsAdd camera uid:2_CAM7_3LR
+12:54:30.673 [Info] 109504: TCameraGrabThread.Execute: AcquisitionStart camera uid:2_CAM7_3LR
+12:54:30.798 [Info] 78140: TCameraList.LoadFromXML: camera Cam 7 exposure 20000,00 gain analog 3 digital gain 3 snap in 633 ms
+12:54:30.798 [Info] 78140: TCameraList.LoadFromXML: camera Cam 7 snap received(1600x1200) Black = False
+12:54:30.798 [Info] 78140: TCameraList.LoadFromXML: camera Cam 7 snap correct 16471 MB
+12:54:30.798 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM7_3LR] Stopping FGrabThread
+12:54:30.814 [Info] 109504: TCameraGrabThread.Execute: camera uid:2_CAM7_3LR end while Terminated = False callbackhandle = 1 waitobjects = 579 FStopped = True 
+12:54:30.814 [Info] 109504: TCameraGrabThread.Execute: AcquisitionStop camera uid:2_CAM7_3LR
+12:54:30.814 [Info] 109504: TCameraGrabThread.Execute: PylonWaitObjectsDestroy camera uid:2_CAM7_3LR
+12:54:30.814 [Info] 109504: TCameraGrabThread.Execute: WaitObjects := 0 camera uid:2_CAM7_3LR
+12:54:30.814 [Info] 109504: TCameraGrabThread.Execute: PylonStreamGrabberCancelGrab camera uid:2_CAM7_3LR 
+12:54:30.829 [Info] 109504: TCameraGrabThread.Execute: PylonStreamGrabberFinishGrab camera uid:2_CAM7_3LR 
+12:54:30.829 [Info] 109504: TCameraGrabThread.Execute: PylonStreamGrabberClose camera uid:2_CAM7_3LR 
+12:54:30.829 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM7_3LR] After Stop
+12:54:30.829 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM7_3LR] After nil
+12:54:30.845 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM7_3LR Value -1
+12:54:30.845 [Info] 78140: TCameraList.LoadFromXMl: loaded camera Cam 7 16529 MB
+12:54:31.001 [Info] 78140: TCameraList.LoadFromXML: Connecting Camera uid:2_CAM8_4LR 16730 MB
+12:54:31.001 [Info] 78140: TCamera.Open: Serialnumber uid:2_CAM8_4LR
+12:54:31.001 [Info] 78140: TCameraAPI.Open: uid:2_CAM8_4LR
+12:54:31.267 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM8_4LR PylonEnumerateDevices 10
+12:54:31.267 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM8_4LR PylonGetDeviceInfo 24071165
+12:54:31.267 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM8_4LR PylonGetDeviceInfo 24071180
+12:54:31.267 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM8_4LR PylonGetDeviceInfo 24071151
+12:54:31.267 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM8_4LR PylonGetDeviceInfo 24071177
+12:54:31.267 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM8_4LR PylonGetDeviceInfo 24071140
+12:54:31.267 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM8_4LR PylonGetDeviceInfo 24071139
+12:54:31.267 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM8_4LR PylonGetDeviceInfo 24071178
+12:54:31.267 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM8_4LR device 0. Closing False
+12:54:31.392 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM8_4LR device 0 newdevice 582
+12:54:31.392 [Info] 78140: TCamera.SetDevice: Camera uid:2_CAM8_4LR device 0 -> 582
+12:54:31.439 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM8_4LR Value -1
+12:54:31.439 [Info] 78140: TCamera.InternalOpen: Camera uid:2_CAM8_4LR. Result True
+12:54:31.439 [Debug] 78140: Camera uid:2_CAM8_4LR affined to $8000 17349 MB
+12:54:31.439 [Debug] 78140: Bytemap manager affitiny: 00008000
+12:54:31.517 [Debug] 78140: Camera uid:2_CAM8_4LR rotate angle 0,00 17430 MB
+12:54:31.517 [Debug] 78140: Camera uid:2_CAM8_4LR AoiEnabled True Region[L=0,T=0,R=1600,B=1200] 17430 MB
+12:54:31.517 [Debug] 78140: TCameraList.LoadFromXML: Camera uid:2_CAM8_4LR loading dataset 17431 MB
+12:54:31.704 [Debug] 78140: TCameraList.LoadFromXML: Camera uid:2_CAM8_4LR dataset loaded affined to 0x8000 , manto original to 0x108000, manto to 0xFFFFFFFFFFFFFFFF thread 0x108000 17783 MB
+12:54:31.704 [Info] 78140: TCameraList.LoadFromXMl: camera Cam 8 temperature camera 0,00 sensor 0,00 fpga 0,00
+12:54:31.720 [Info] 78140: TCameraList.LoadFromXML: camera Cam 8 exposure 20000,00(Max = 840000,00) gain analog 3 digital 3 (MaxGain = 3) snap in 1558 ms 17821 MB
+12:54:31.720 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM8_4LR Value 0
+12:54:32.032 [Debug] 78140: TCameraList.LoadFromXML: Camera Cam 8 setting grab to true for testing image
+12:54:32.032 [Info] 27148: TCameraGrabThread.Execute: PylonStreamGrabberRegisterBuffer camera uid:2_CAM8_4LR CallbackHandle 0
+12:54:32.032 [Info] 27148: TCameraGrabThread.Execute: camera uid:2_CAM8_4LR FBuffersHandle length = 60
+12:54:32.032 [Info] 27148: TCameraGrabThread.Execute: PylonStreamGrabberGetWaitObject camera uid:2_CAM8_4LR 
+12:54:32.048 [Info] 27148: TCameraGrabThread.Execute: PylonDeviceGetNumStreamGrabberChannels camera uid:2_CAM8_4LR 1 
+12:54:32.079 [Info] 27148: TCameraGrabThread.Execute: PylonDeviceGetNodeMap camera uid:2_CAM8_4LR
+12:54:32.079 [Info] 27148: TCameraGrabThread.Execute: GenApiNodeMapGetNode camera uid:2_CAM8_4LR
+12:54:32.079 [Info] 27148: TCameraGrabThread.Execute: PylonWaitObjectsCreate camera uid:2_CAM8_4LR
+12:54:32.079 [Info] 27148: TCameraGrabThread.Execute: PylonWaitObjectsAdd camera uid:2_CAM8_4LR
+12:54:32.079 [Info] 27148: TCameraGrabThread.Execute: AcquisitionStart camera uid:2_CAM8_4LR
+12:54:32.251 [Info] 78140: TCameraList.LoadFromXML: camera Cam 8 exposure 20000,00 gain analog 3 digital gain 3 snap in 521 ms
+12:54:32.251 [Info] 78140: TCameraList.LoadFromXML: camera Cam 8 snap received(1600x1200) Black = False
+12:54:32.251 [Info] 78140: TCameraList.LoadFromXML: camera Cam 8 snap correct 18946 MB
+12:54:32.251 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM8_4LR] Stopping FGrabThread
+12:54:32.267 [Info] 27148: TCameraGrabThread.Execute: camera uid:2_CAM8_4LR end while Terminated = False callbackhandle = 1 waitobjects = 662 FStopped = True 
+12:54:32.267 [Info] 27148: TCameraGrabThread.Execute: AcquisitionStop camera uid:2_CAM8_4LR
+12:54:32.267 [Info] 27148: TCameraGrabThread.Execute: PylonWaitObjectsDestroy camera uid:2_CAM8_4LR
+12:54:32.267 [Info] 27148: TCameraGrabThread.Execute: WaitObjects := 0 camera uid:2_CAM8_4LR
+12:54:32.267 [Info] 27148: TCameraGrabThread.Execute: PylonStreamGrabberCancelGrab camera uid:2_CAM8_4LR 
+12:54:32.282 [Info] 27148: TCameraGrabThread.Execute: PylonStreamGrabberFinishGrab camera uid:2_CAM8_4LR 
+12:54:32.282 [Info] 27148: TCameraGrabThread.Execute: PylonStreamGrabberClose camera uid:2_CAM8_4LR 
+12:54:32.282 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM8_4LR] After Stop
+12:54:32.282 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM8_4LR] After nil
+12:54:32.282 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM8_4LR Value -1
+12:54:32.282 [Info] 78140: TCameraList.LoadFromXMl: loaded camera Cam 8 19013 MB
+12:54:32.438 [Info] 78140: TCameraList.LoadFromXML: Connecting Camera uid:2_CAM9_5LR 19282 MB
+12:54:32.438 [Info] 78140: TCamera.Open: Serialnumber uid:2_CAM9_5LR
+12:54:32.438 [Info] 78140: TCameraAPI.Open: uid:2_CAM9_5LR
+12:54:32.704 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM9_5LR PylonEnumerateDevices 10
+12:54:32.704 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM9_5LR PylonGetDeviceInfo 24071165
+12:54:32.704 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM9_5LR PylonGetDeviceInfo 24071180
+12:54:32.704 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM9_5LR PylonGetDeviceInfo 24071151
+12:54:32.704 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM9_5LR PylonGetDeviceInfo 24071177
+12:54:32.704 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM9_5LR PylonGetDeviceInfo 24071140
+12:54:32.704 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM9_5LR PylonGetDeviceInfo 24071139
+12:54:32.704 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM9_5LR device 0. Closing False
+12:54:32.845 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM9_5LR device 0 newdevice 665
+12:54:32.845 [Info] 78140: TCamera.SetDevice: Camera uid:2_CAM9_5LR device 0 -> 665
+12:54:32.892 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM9_5LR Value -1
+12:54:32.892 [Info] 78140: TCamera.InternalOpen: Camera uid:2_CAM9_5LR. Result True
+12:54:32.892 [Debug] 78140: Camera uid:2_CAM9_5LR affined to $10 20093 MB
+12:54:32.892 [Debug] 78140: Bytemap manager affitiny: 00000010
+12:54:32.970 [Debug] 78140: Camera uid:2_CAM9_5LR rotate angle 0,00 20218 MB
+12:54:32.970 [Debug] 78140: Camera uid:2_CAM9_5LR AoiEnabled True Region[L=0,T=0,R=1600,B=1200] 20219 MB
+12:54:32.970 [Debug] 78140: TCameraList.LoadFromXML: Camera uid:2_CAM9_5LR loading dataset 20219 MB
+12:54:33.220 [Debug] 78140: TCameraList.LoadFromXML: Camera uid:2_CAM9_5LR dataset loaded affined to 0x10 , manto original to 0x90, manto to 0xFFFFFFFFFFFFFFFF thread 0x90 20539 MB
+12:54:33.220 [Info] 78140: TCameraList.LoadFromXMl: camera Cam 9 temperature camera 0,00 sensor 0,00 fpga 0,00
+12:54:33.235 [Info] 78140: TCameraList.LoadFromXML: camera Cam 9 exposure 20000,00(Max = 840000,00) gain analog 3 digital 3 (MaxGain = 3) snap in 1508 ms 20568 MB
+12:54:33.235 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM9_5LR Value 0
+12:54:33.548 [Debug] 78140: TCameraList.LoadFromXML: Camera Cam 9 setting grab to true for testing image
+12:54:33.548 [Info] 124424: TCameraGrabThread.Execute: PylonStreamGrabberRegisterBuffer camera uid:2_CAM9_5LR CallbackHandle 0
+12:54:33.548 [Info] 124424: TCameraGrabThread.Execute: camera uid:2_CAM9_5LR FBuffersHandle length = 60
+12:54:33.548 [Info] 124424: TCameraGrabThread.Execute: PylonStreamGrabberGetWaitObject camera uid:2_CAM9_5LR 
+12:54:33.563 [Info] 124424: TCameraGrabThread.Execute: PylonDeviceGetNumStreamGrabberChannels camera uid:2_CAM9_5LR 1 
+12:54:33.735 [Info] 124424: TCameraGrabThread.Execute: PylonDeviceGetNodeMap camera uid:2_CAM9_5LR
+12:54:33.735 [Info] 124424: TCameraGrabThread.Execute: GenApiNodeMapGetNode camera uid:2_CAM9_5LR
+12:54:33.735 [Info] 124424: TCameraGrabThread.Execute: PylonWaitObjectsCreate camera uid:2_CAM9_5LR
+12:54:33.735 [Info] 124424: TCameraGrabThread.Execute: PylonWaitObjectsAdd camera uid:2_CAM9_5LR
+12:54:33.751 [Info] 124424: TCameraGrabThread.Execute: AcquisitionStart camera uid:2_CAM9_5LR
+12:54:33.876 [Info] 78140: TCameraList.LoadFromXML: camera Cam 9 exposure 20000,00 gain analog 3 digital gain 3 snap in 633 ms
+12:54:33.876 [Info] 78140: TCameraList.LoadFromXML: camera Cam 9 snap received(1600x1200) Black = False
+12:54:33.876 [Info] 78140: TCameraList.LoadFromXML: camera Cam 9 snap correct 21559 MB
+12:54:33.876 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM9_5LR] Stopping FGrabThread
+12:54:33.891 [Info] 124424: TCameraGrabThread.Execute: camera uid:2_CAM9_5LR end while Terminated = False callbackhandle = 1 waitobjects = 745 FStopped = True 
+12:54:33.891 [Info] 124424: TCameraGrabThread.Execute: AcquisitionStop camera uid:2_CAM9_5LR
+12:54:33.891 [Info] 124424: TCameraGrabThread.Execute: PylonWaitObjectsDestroy camera uid:2_CAM9_5LR
+12:54:33.891 [Info] 124424: TCameraGrabThread.Execute: WaitObjects := 0 camera uid:2_CAM9_5LR
+12:54:33.891 [Info] 124424: TCameraGrabThread.Execute: PylonStreamGrabberCancelGrab camera uid:2_CAM9_5LR 
+12:54:33.891 [Info] 124424: TCameraGrabThread.Execute: PylonStreamGrabberFinishGrab camera uid:2_CAM9_5LR 
+12:54:33.891 [Info] 124424: TCameraGrabThread.Execute: PylonStreamGrabberClose camera uid:2_CAM9_5LR 
+12:54:33.891 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM9_5LR] After Stop
+12:54:33.891 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM9_5LR] After nil
+12:54:33.907 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM9_5LR Value -1
+12:54:33.907 [Info] 78140: TCameraList.LoadFromXMl: loaded camera Cam 9 21603 MB
+12:54:34.063 [Info] 78140: TCameraList.LoadFromXML: Connecting Camera uid:2_CAM10_6LR 21824 MB
+12:54:34.063 [Info] 78140: TCamera.Open: Serialnumber uid:2_CAM10_6LR
+12:54:34.063 [Info] 78140: TCameraAPI.Open: uid:2_CAM10_6LR
+12:54:34.329 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM10_6LR PylonEnumerateDevices 10
+12:54:34.329 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM10_6LR PylonGetDeviceInfo 24071165
+12:54:34.329 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM10_6LR PylonGetDeviceInfo 24071180
+12:54:34.329 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM10_6LR PylonGetDeviceInfo 24071151
+12:54:34.329 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM10_6LR PylonGetDeviceInfo 24071177
+12:54:34.329 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM10_6LR PylonGetDeviceInfo 24071140
+12:54:34.329 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM10_6LR device 0. Closing False
+12:54:34.454 [Info] 78140: TCameraAPIPylon.DoOpen: uid:2_CAM10_6LR device 0 newdevice 748
+12:54:34.454 [Info] 78140: TCamera.SetDevice: Camera uid:2_CAM10_6LR device 0 -> 748
+12:54:34.501 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM10_6LR Value -1
+12:54:34.501 [Info] 78140: TCamera.InternalOpen: Camera uid:2_CAM10_6LR. Result True
+12:54:34.501 [Debug] 78140: Camera uid:2_CAM10_6LR affined to $10000 22670 MB
+12:54:34.516 [Debug] 78140: Bytemap manager affitiny: 00010000
+12:54:34.594 [Debug] 78140: Camera uid:2_CAM10_6LR rotate angle 0,00 22791 MB
+12:54:34.594 [Debug] 78140: Camera uid:2_CAM10_6LR AoiEnabled True Region[L=0,T=0,R=1600,B=1200] 22792 MB
+12:54:34.594 [Debug] 78140: TCameraList.LoadFromXML: Camera uid:2_CAM10_6LR loading dataset 22792 MB
+12:54:34.844 [Debug] 78140: TCameraList.LoadFromXML: Camera uid:2_CAM10_6LR dataset loaded affined to 0x10000 , manto original to 0x90000, manto to 0xFFFFFFFFFFFFFFFF thread 0x90000 23164 MB
+12:54:34.844 [Info] 78140: TCameraList.LoadFromXMl: camera Cam 10 temperature camera 0,00 sensor 0,00 fpga 0,00
+12:54:34.860 [Info] 78140: TCameraList.LoadFromXML: camera Cam 10 exposure 20000,00(Max = 840000,00) gain analog 3 digital 3 (MaxGain = 3) snap in 1617 ms 23195 MB
+12:54:34.860 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM10_6LR Value 0
+12:54:35.172 [Debug] 78140: TCameraList.LoadFromXML: Camera Cam 10 setting grab to true for testing image
+12:54:35.172 [Info] 79628: TCameraGrabThread.Execute: PylonStreamGrabberRegisterBuffer camera uid:2_CAM10_6LR CallbackHandle 0
+12:54:35.172 [Info] 79628: TCameraGrabThread.Execute: camera uid:2_CAM10_6LR FBuffersHandle length = 60
+12:54:35.172 [Info] 79628: TCameraGrabThread.Execute: PylonStreamGrabberGetWaitObject camera uid:2_CAM10_6LR 
+12:54:35.188 [Info] 79628: TCameraGrabThread.Execute: PylonDeviceGetNumStreamGrabberChannels camera uid:2_CAM10_6LR 1 
+12:54:35.250 [Info] 79628: TCameraGrabThread.Execute: PylonDeviceGetNodeMap camera uid:2_CAM10_6LR
+12:54:35.250 [Info] 79628: TCameraGrabThread.Execute: GenApiNodeMapGetNode camera uid:2_CAM10_6LR
+12:54:35.250 [Info] 79628: TCameraGrabThread.Execute: PylonWaitObjectsCreate camera uid:2_CAM10_6LR
+12:54:35.250 [Info] 79628: TCameraGrabThread.Execute: PylonWaitObjectsAdd camera uid:2_CAM10_6LR
+12:54:35.250 [Info] 79628: TCameraGrabThread.Execute: AcquisitionStart camera uid:2_CAM10_6LR
+12:54:35.391 [Info] 78140: TCameraList.LoadFromXML: camera Cam 10 exposure 20000,00 gain analog 3 digital gain 3 snap in 522 ms
+12:54:35.391 [Info] 78140: TCameraList.LoadFromXML: camera Cam 10 snap received(1600x1200) Black = False
+12:54:35.391 [Info] 78140: TCameraList.LoadFromXML: camera Cam 10 snap correct 24399 MB
+12:54:35.407 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM10_6LR] Stopping FGrabThread
+12:54:35.407 [Info] 79628: TCameraGrabThread.Execute: camera uid:2_CAM10_6LR end while Terminated = False callbackhandle = 1 waitobjects = 828 FStopped = True 
+12:54:35.422 [Info] 79628: TCameraGrabThread.Execute: AcquisitionStop camera uid:2_CAM10_6LR
+12:54:35.422 [Info] 79628: TCameraGrabThread.Execute: PylonWaitObjectsDestroy camera uid:2_CAM10_6LR
+12:54:35.422 [Info] 79628: TCameraGrabThread.Execute: WaitObjects := 0 camera uid:2_CAM10_6LR
+12:54:35.422 [Info] 79628: TCameraGrabThread.Execute: PylonStreamGrabberCancelGrab camera uid:2_CAM10_6LR 
+12:54:35.422 [Info] 79628: TCameraGrabThread.Execute: PylonStreamGrabberFinishGrab camera uid:2_CAM10_6LR 
+12:54:35.422 [Info] 79628: TCameraGrabThread.Execute: PylonStreamGrabberClose camera uid:2_CAM10_6LR 
+12:54:35.422 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM10_6LR] After Stop
+12:54:35.422 [Debug] 78140: TCamera.SetGrab [Camera=uid:2_CAM10_6LR] After nil
+12:54:35.438 [Info] 78140: TCameraAPIPylon.SetGrabHardware: Camera uid:2_CAM10_6LR Value -1
+12:54:35.438 [Info] 78140: TCameraList.LoadFromXMl: loaded camera Cam 10 24490 MB
+12:54:35.594 [Debug] 78140: DCK.Process.Load Cameras loaded 24793 MB
+12:54:35.594 [Debug] 78140: DCK.Process.Load Cameras cache populating 24793 MB
+12:54:36.016 [Debug] 78140: TCameraList.PopulateCache: camera Cam 1 grab 1 populated 25526 MB
+12:54:36.360 [Debug] 78140: TCameraList.PopulateCache: camera Cam 2 grab 1 populated 26179 MB
+12:54:36.406 [Debug] 78140: TCameraList.PopulateCache: camera Cam 3 grab 1 populated 26255 MB
+12:54:36.438 [Debug] 78140: TCameraList.PopulateCache: camera Cam 4 grab 1 populated 26323 MB
+12:54:36.469 [Debug] 78140: TCameraList.PopulateCache: camera Cam 5 grab 1 populated 26369 MB
+12:54:36.500 [Debug] 78140: TCameraList.PopulateCache: camera Cam 6 grab 1 populated 26414 MB
+12:54:36.516 [Debug] 78140: TCameraList.PopulateCache: camera Cam 7 grab 1 populated 26461 MB
+12:54:36.547 [Debug] 78140: TCameraList.PopulateCache: camera Cam 8 grab 1 populated 26510 MB
+12:54:36.578 [Debug] 78140: TCameraList.PopulateCache: camera Cam 9 grab 1 populated 26558 MB
+12:54:36.594 [Debug] 78140: TCameraList.PopulateCache: camera Cam 10 grab 1 populated 26607 MB
+12:54:36.594 [Debug] 78140: DCK.Process.Load Cameras cache populated 26607 MB
+12:54:36.594 [Debug] 78140: DCK.Process.Load: Loading stations 26607MB
+12:54:36.610 [Debug] 78140: DCK.Process.Load Stations loaded 26629 MB
+12:54:36.610 [Debug] 78140: DCK.Process.Load: Connecting with IOServer 26631MB
+12:54:36.610 [Debug] 78140: DCK.Process.Load station 2 reset ioserver inputs 26640MB
+12:54:36.610 [Debug] 78140: DCK.Process.Load: Loading colors 26640MB
+12:54:38.000 [Debug] 78140: DCK.Process.Load Colors loaded 28129 MB
+12:54:38.000 [Debug] 78140: DCK.Process.Load: Loading Features 28129MB
+12:54:38.000 [Debug] 78140: DCK.Process.Load Features loaded 28129 MB
+12:54:38.000 [Debug] 78140: DCK.Process.Load: Loading masks 28129 MB
+12:54:38.000 [Info] 78140: Loading c:\eines\dent check\data\mask\4_tiguan l\cam1.ebm 28129 MB
+12:54:38.265 [Info] 48960: TProcess.CommanderConnect: conected
+12:54:38.390 [Info] 48960: TCommanderServer.DoExecute: station token add colorcode.5J5J
+12:54:38.390 [Info] 48960: TStationEntityCommand.DoRun: stationid 2 new token colorcode.5J5J
+12:54:38.390 [Info] 48960: TProcess.CommanderDisconnect: disconected
+12:54:38.390 [Info] 48960: TProcess.CommanderException: Connection Closed Gracefully.
+12:54:38.515 [Info] 78140: Loading c:\eines\dent check\data\mask\4_tiguan l\cam2_master.ebm 28213 MB
+12:54:38.562 [Info] 78140: Loading c:\eines\dent check\data\mask\4_tiguan l\cam3.ebm 28161 MB
+12:54:38.609 [Info] 78140: Loading c:\eines\dent check\data\mask\4_tiguan l\cam4.ebm 28201 MB
+12:54:38.656 [Info] 78140: Loading c:\eines\dent check\data\mask\4_tiguan l\cam6.ebm 28238 MB
+12:54:38.703 [Info] 78140: Loading c:\eines\dent check\data\mask\4_tiguan l\cam7.ebm 28324 MB
+12:54:38.750 [Info] 78140: Loading c:\eines\dent check\data\mask\4_tiguan l\cam8.ebm 28381 MB
+12:54:38.797 [Info] 78140: Loading c:\eines\dent check\data\mask\4_tiguan l\cam5.ebm 28460 MB
+12:54:38.843 [Info] 78140: Loading c:\eines\dent check\data\mask\4_tiguan l\cam9.ebm 28563 MB
+12:54:38.890 [Info] 78140: Loading c:\eines\dent check\data\mask\4_tiguan l\cam10.ebm 28671 MB
+12:54:38.937 [Info] 78140: Loading c:\eines\dent check\data\mask\5_lounge\5_lounge_cam1.ebm 28780 MB
+12:54:41.765 [Info] 70756: TByteMapManager.GetNumaIdeal: Creating TByteMapManagerMask(18222x1200) affinity FFFFFFFFFFFFFFFF 29267 MB
+12:54:41.765 [Info] 70756: TByteMapManager.GetNumaIdeal: Created TByteMapManagerMask(18222x1200) affinity FFFFFFFFFFFFFFFF 29267 MB
+12:54:41.796 [Info] 70756: TByteMapManager.GetNumaIdeal: Creating TByteMapManagerMask(9111x600) affinity FFFFFFFFFFFFFFFF 29268 MB
+12:54:41.796 [Info] 70756: TByteMapManager.GetNumaIdeal: Created TByteMapManagerMask(9111x600) affinity FFFFFFFFFFFFFFFF 29269 MB
+12:54:41.968 [Info] 70756: TByteMapManager.GetNumaIdeal: Creating TByteMapManagerMask(6074x400) affinity FFFFFFFFFFFFFFFF 29321 MB
+12:54:41.983 [Info] 70756: TByteMapManager.GetNumaIdeal: Created TByteMapManagerMask(6074x400) affinity FFFFFFFFFFFFFFFF 29280 MB
+12:54:42.374 [Info] 78140: Loading c:\eines\dent check\data\mask\5_lounge\5_lounge_cam2.ebm 28632 MB
+12:54:42.421 [Info] 78140: Loading c:\eines\dent check\data\mask\5_lounge\5_lounge_cam3.ebm 28450 MB
+12:54:42.468 [Info] 78140: Loading c:\eines\dent check\data\mask\5_lounge\5_lounge_cam4.ebm 28491 MB
+12:54:42.515 [Info] 78140: Loading c:\eines\dent check\data\mask\5_lounge\5_lounge_cam6.ebm 28534 MB
+12:54:42.561 [Info] 78140: Loading c:\eines\dent check\data\mask\5_lounge\5_lounge_cam7.ebm 28610 MB
+12:54:42.608 [Info] 78140: Loading c:\eines\dent check\data\mask\5_lounge\5_lounge_cam8.ebm 28667 MB
+12:54:42.655 [Info] 78140: Loading c:\eines\dent check\data\mask\5_lounge\5_lounge_cam10.ebm 28786 MB
+12:54:42.702 [Info] 78140: Loading c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam1.ebm 28923 MB
+12:54:42.749 [Info] 78140: Loading c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam2.ebm 29082 MB
+12:54:42.796 [Info] 78140: Loading c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam3.ebm 29155 MB
+12:54:44.686 [Info] 78140: Loading c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam4.ebm 28783 MB
+12:54:44.733 [Info] 78140: Loading c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam6.ebm 28659 MB
+12:54:44.780 [Info] 78140: Loading c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam7.ebm 28702 MB
+12:54:44.827 [Info] 78140: Loading c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam8.ebm 28745 MB
+12:54:44.874 [Info] 78140: Loading c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam5.ebm 28816 MB
+12:54:44.920 [Info] 78140: Loading c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam9.ebm 28950 MB
+12:54:44.967 [Info] 78140: Loading c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam10.ebm 29088 MB
+12:54:45.014 [Info] 78140: Loading c:\eines\dent check\data\mask\7_a7l\7_a7l_cam1.ebm 29217 MB
+12:54:45.061 [Info] 78140: Loading c:\eines\dent check\data\mask\7_a7l\7_a7l_cam2.ebm 29279 MB
+12:54:45.108 [Info] 78140: Loading c:\eines\dent check\data\mask\7_a7l\7_a7l_cam3.ebm 29463 MB
+12:54:46.842 [Info] 78140: Loading c:\eines\dent check\data\mask\7_a7l\7_a7l_cam4.ebm 29088 MB
+12:54:46.889 [Info] 78140: Loading c:\eines\dent check\data\mask\7_a7l\7_a7l_cam6.ebm 28850 MB
+12:54:46.936 [Info] 78140: Loading c:\eines\dent check\data\mask\7_a7l\7_a7l_cam7.ebm 28900 MB
+12:54:46.982 [Info] 78140: Loading c:\eines\dent check\data\mask\7_a7l\7_a7l_cam8.ebm 28945 MB
+12:54:47.029 [Info] 78140: Loading c:\eines\dent check\data\mask\7_a7l\7_a7l_cam9.ebm 29048 MB
+12:54:47.076 [Info] 78140: Loading c:\eines\dent check\data\mask\7_a7l\7_a7l_cam5.ebm 29168 MB
+12:54:47.123 [Info] 78140: Loading c:\eines\dent check\data\mask\7_a7l\7_a7l_cam10.ebm 29315 MB
+12:54:47.170 [Info] 78140: Loading c:\eines\dent check\data\mask\6_id3\6_id3_cam1.ebm 29354 MB
+12:54:47.217 [Info] 78140: Loading c:\eines\dent check\data\mask\6_id3\6_id3_cam2.ebm 29519 MB
+12:54:47.264 [Info] 78140: Loading c:\eines\dent check\data\mask\6_id3\6_id3_cam3.ebm 29748 MB
+12:54:48.716 [Info] 78140: Loading c:\eines\dent check\data\mask\6_id3\6_id3_cam4.ebm 29430 MB
+12:54:48.763 [Info] 78140: Loading c:\eines\dent check\data\mask\6_id3\6_id3_cam6.ebm 29258 MB
+12:54:48.810 [Info] 78140: Loading c:\eines\dent check\data\mask\6_id3\6_id3_cam7.ebm 29287 MB
+12:54:48.857 [Info] 78140: Loading c:\eines\dent check\data\mask\6_id3\6_id3_cam8.ebm 29159 MB
+12:54:48.904 [Info] 78140: Loading c:\eines\dent check\data\mask\6_id3\6_id3_cam9.ebm 29236 MB
+12:54:48.951 [Info] 78140: Loading c:\eines\dent check\data\mask\6_id3\6_id3_cam5.ebm 29308 MB
+12:54:48.998 [Info] 78140: Loading c:\eines\dent check\data\mask\6_id3\6_id3_cam10.ebm 29444 MB
+12:54:49.045 [Info] 78140: Loading c:\eines\dent check\data\mask\1_asuve\1_asuve_cam1.ebm 29573 MB
+12:54:49.091 [Info] 78140: Loading c:\eines\dent check\data\mask\1_asuve\1_asuve_cam3.ebm 29784 MB
+12:54:49.138 [Info] 78140: Loading c:\eines\dent check\data\mask\1_asuve\1_asuve_cam4.ebm 29858 MB
+12:54:50.669 [Info] 78140: Loading c:\eines\dent check\data\mask\1_asuve\1_asuve_cam6.ebm 29311 MB
+12:54:50.716 [Info] 78140: Loading c:\eines\dent check\data\mask\1_asuve\1_asuve_cam7.ebm 29225 MB
+12:54:50.763 [Info] 78140: Loading c:\eines\dent check\data\mask\1_asuve\1_asuve_cam8.ebm 29251 MB
+12:54:50.810 [Info] 78140: Loading c:\eines\dent check\data\mask\1_asuve\1_asuve_cam2.ebm 29327 MB
+12:54:50.857 [Info] 78140: Loading c:\eines\dent check\data\mask\1_asuve\1_asuve_cam5.ebm 29363 MB
+12:54:50.904 [Info] 78140: Loading c:\eines\dent check\data\mask\1_asuve\1_asuve_cam9.ebm 29542 MB
+12:54:50.950 [Info] 78140: Loading c:\eines\dent check\data\mask\1_asuve\1_asuve_cam10.ebm 29720 MB
+12:54:50.997 [Info] 78140: Loading c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam1.ebm 29958 MB
+12:54:51.044 [Info] 78140: Loading c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam2.ebm 30184 MB
+12:54:51.091 [Info] 78140: Loading c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam3.ebm 30338 MB
+12:54:52.778 [Info] 78140: Loading c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam4.ebm 29499 MB
+12:54:52.825 [Info] 78140: Loading c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam6.ebm 29407 MB
+12:54:52.872 [Info] 78140: Loading c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam7.ebm 29406 MB
+12:54:52.919 [Info] 78140: Loading c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam8.ebm 29462 MB
+12:54:52.966 [Info] 78140: Loading c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam5.ebm 29573 MB
+12:54:53.013 [Info] 78140: Loading c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam9.ebm 29705 MB
+12:54:53.059 [Info] 78140: Loading c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam10.ebm 29888 MB
+12:54:53.106 [Info] 78140: Loading c:\eines\dent check\data\mask\19_tiguan nf\cam1.ebm 30055 MB
+12:54:53.153 [Info] 78140: Loading c:\eines\dent check\data\mask\19_tiguan nf\cam3.ebm 30224 MB
+12:54:53.200 [Info] 78140: Loading c:\eines\dent check\data\mask\19_tiguan nf\cam4.ebm 30252 MB
+12:54:54.887 [Info] 78140: Loading c:\eines\dent check\data\mask\19_tiguan nf\cam7.ebm 29787 MB
+12:54:54.934 [Info] 78140: Loading c:\eines\dent check\data\mask\19_tiguan nf\cam8.ebm 29617 MB
+12:54:54.981 [Info] 78140: Loading c:\eines\dent check\data\mask\19_tiguan nf\cam5.ebm 29662 MB
+12:54:55.028 [Info] 78140: Loading c:\eines\dent check\data\mask\19_tiguan nf\cam9.ebm 29676 MB
+12:54:55.075 [Info] 78140: Loading c:\eines\dent check\data\mask\19_tiguan nf\cam10.ebm 29776 MB
+12:54:55.121 [Info] 78140: Loading c:\eines\dent check\data\mask\19_tiguan nf\cam2.ebm 29853 MB
+12:54:55.168 [Info] 78140: Loading c:\eines\dent check\data\mask\19_tiguan nf\cam6_master.ebm 30043 MB
+12:54:55.215 [Info] 78140: Loading c:\eines\dent check\data\mask\20_a5\cam1.ebm 30211 MB
+12:54:55.262 [Info] 78140: Loading c:\eines\dent check\data\mask\20_a5\cam2_master.ebm 30415 MB
+12:54:55.309 [Info] 78140: Loading c:\eines\dent check\data\mask\20_a5\cam3.ebm 30545 MB
+12:54:58.230 [Info] 46276: TByteMapManager.GetNumaIdeal: Creating TByteMapManagerMask(20043x1200) affinity FFFFFFFFFFFFFFFF 31851 MB
+12:54:58.230 [Info] 46276: TByteMapManager.GetNumaIdeal: Created TByteMapManagerMask(20043x1200) affinity FFFFFFFFFFFFFFFF 31853 MB
+12:54:58.277 [Info] 46276: TByteMapManager.GetNumaIdeal: Creating TByteMapManagerMask(10022x600) affinity FFFFFFFFFFFFFFFF 31898 MB
+12:54:58.277 [Info] 46276: TByteMapManager.GetNumaIdeal: Created TByteMapManagerMask(10022x600) affinity FFFFFFFFFFFFFFFF 31902 MB
+12:54:58.543 [Info] 46276: TByteMapManager.GetNumaIdeal: Creating TByteMapManagerMask(6681x400) affinity FFFFFFFFFFFFFFFF 32085 MB
+12:54:58.543 [Info] 46276: TByteMapManager.GetNumaIdeal: Created TByteMapManagerMask(6681x400) affinity FFFFFFFFFFFFFFFF 32085 MB
+12:54:58.652 [Info] 83076: TByteMapManager.GetNumaIdeal: Creating TByteMapManagerMask(21230x1200) affinity FFFFFFFFFFFFFFFF 31712 MB
+12:54:58.652 [Info] 83076: TByteMapManager.GetNumaIdeal: Created TByteMapManagerMask(21230x1200) affinity FFFFFFFFFFFFFFFF 31713 MB
+12:54:58.746 [Info] 83076: TByteMapManager.GetNumaIdeal: Creating TByteMapManagerMask(10615x600) affinity FFFFFFFFFFFFFFFF 31410 MB
+12:54:58.746 [Info] 83076: TByteMapManager.GetNumaIdeal: Created TByteMapManagerMask(10615x600) affinity FFFFFFFFFFFFFFFF 31415 MB
+12:54:58.964 [Info] 83076: TByteMapManager.GetNumaIdeal: Creating TByteMapManagerMask(7077x400) affinity FFFFFFFFFFFFFFFF 31358 MB
+12:54:58.964 [Info] 83076: TByteMapManager.GetNumaIdeal: Created TByteMapManagerMask(7077x400) affinity FFFFFFFFFFFFFFFF 31360 MB
+12:54:59.371 [Info] 78140: Loading c:\eines\dent check\data\mask\20_a5\cam4.ebm 30436 MB
+12:54:59.417 [Info] 78140: Loading c:\eines\dent check\data\mask\20_a5\cam6.ebm 30116 MB
+12:54:59.464 [Info] 78140: Loading c:\eines\dent check\data\mask\20_a5\cam7.ebm 30156 MB
+12:54:59.511 [Info] 78140: Loading c:\eines\dent check\data\mask\20_a5\cam8.ebm 30054 MB
+12:54:59.558 [Info] 78140: Loading c:\eines\dent check\data\mask\20_a5\cam5.ebm 30133 MB
+12:54:59.605 [Info] 78140: Loading c:\eines\dent check\data\mask\20_a5\cam9.ebm 30196 MB
+12:54:59.652 [Info] 78140: Loading c:\eines\dent check\data\mask\20_a5\cam10.ebm 30299 MB
+12:54:59.699 [Info] 78140: Loading c:\eines\dent check\data\mask\23_audie5\cam1.ebm 30418 MB
+12:54:59.746 [Info] 78140: Loading c:\eines\dent check\data\mask\23_audie5\cam2_master.ebm 30536 MB
+12:54:59.792 [Info] 78140: Loading c:\eines\dent check\data\mask\23_audie5\cam3.ebm 30615 MB
+12:55:02.979 [Info] 31340: TByteMapManager.GetNumaIdeal: Creating TByteMapManagerMask(21071x1200) affinity FFFFFFFFFFFFFFFF 31246 MB
+12:55:02.979 [Info] 31340: TByteMapManager.GetNumaIdeal: Created TByteMapManagerMask(21071x1200) affinity FFFFFFFFFFFFFFFF 31246 MB
+12:55:03.011 [Info] 31340: TByteMapManager.GetNumaIdeal: Creating TByteMapManagerMask(10536x600) affinity FFFFFFFFFFFFFFFF 31248 MB
+12:55:03.011 [Info] 31340: TByteMapManager.GetNumaIdeal: Created TByteMapManagerMask(10536x600) affinity FFFFFFFFFFFFFFFF 31249 MB
+12:55:03.198 [Info] 31340: TByteMapManager.GetNumaIdeal: Creating TByteMapManagerMask(7024x400) affinity FFFFFFFFFFFFFFFF 31259 MB
+12:55:03.198 [Info] 31340: TByteMapManager.GetNumaIdeal: Created TByteMapManagerMask(7024x400) affinity FFFFFFFFFFFFFFFF 31260 MB
+12:55:03.635 [Info] 78140: Loading c:\eines\dent check\data\mask\23_audie5\cam4.ebm 30529 MB
+12:55:03.682 [Info] 78140: Loading c:\eines\dent check\data\mask\23_audie5\cam6.ebm 30274 MB
+12:55:03.729 [Info] 78140: Loading c:\eines\dent check\data\mask\23_audie5\cam7.ebm 30314 MB
+12:55:03.776 [Info] 78140: Loading c:\eines\dent check\data\mask\23_audie5\cam8.ebm 30362 MB
+12:55:03.823 [Info] 78140: Loading c:\eines\dent check\data\mask\23_audie5\cam9.ebm 30437 MB
+12:55:03.870 [Info] 78140: Loading c:\eines\dent check\data\mask\23_audie5\cam5.ebm 30557 MB
+12:55:03.917 [Info] 78140: Loading c:\eines\dent check\data\mask\23_audie5\cam10.ebm 30673 MB
+12:55:03.963 [Info] 78140: Loading c:\eines\dent check\data\mask\27_e7\cam1.ebm 30793 MB
+12:55:04.010 [Info] 78140: Loading c:\eines\dent check\data\mask\27_e7\cam2_master.ebm 30831 MB
+12:55:04.057 [Info] 78140: Loading c:\eines\dent check\data\mask\27_e7\cam3.ebm 30957 MB
+12:55:07.385 [Info] 83076: TByteMapManager.GetNumaIdeal: Creating TByteMapManagerMask(22182x1200) affinity FFFFFFFFFFFFFFFF 31629 MB
+12:55:07.385 [Info] 83076: TByteMapManager.GetNumaIdeal: Created TByteMapManagerMask(22182x1200) affinity FFFFFFFFFFFFFFFF 31630 MB
+12:55:07.432 [Info] 83076: TByteMapManager.GetNumaIdeal: Creating TByteMapManagerMask(11091x600) affinity FFFFFFFFFFFFFFFF 31631 MB
+12:55:07.432 [Info] 83076: TByteMapManager.GetNumaIdeal: Created TByteMapManagerMask(11091x600) affinity FFFFFFFFFFFFFFFF 31631 MB
+12:55:07.603 [Info] 83076: TByteMapManager.GetNumaIdeal: Creating TByteMapManagerMask(7394x400) affinity FFFFFFFFFFFFFFFF 31643 MB
+12:55:07.603 [Info] 83076: TByteMapManager.GetNumaIdeal: Created TByteMapManagerMask(7394x400) affinity FFFFFFFFFFFFFFFF 31643 MB
+12:55:07.963 [Info] 78140: Loading c:\eines\dent check\data\mask\27_e7\cam4.ebm 30834 MB
+12:55:08.010 [Info] 78140: Loading c:\eines\dent check\data\mask\27_e7\cam6.ebm 30621 MB
+12:55:08.056 [Info] 78140: Loading c:\eines\dent check\data\mask\27_e7\cam7.ebm 30667 MB
+12:55:08.103 [Info] 78140: Loading c:\eines\dent check\data\mask\27_e7\cam8.ebm 30718 MB
+12:55:08.150 [Info] 78140: Loading c:\eines\dent check\data\mask\27_e7\cam5.ebm 30819 MB
+12:55:08.197 [Info] 78140: Loading c:\eines\dent check\data\mask\27_e7\cam9.ebm 30964 MB
+12:55:08.244 [Info] 78140: Loading c:\eines\dent check\data\mask\27_e7\cam10.ebm 31111 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\4_tiguan l\cam1.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\4_tiguan l\cam1.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\4_tiguan l\cam2_master.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\4_tiguan l\cam2_master.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\4_tiguan l\cam3.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\4_tiguan l\cam3.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\4_tiguan l\cam4.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\4_tiguan l\cam4.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\4_tiguan l\cam6.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\4_tiguan l\cam6.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\4_tiguan l\cam7.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\4_tiguan l\cam7.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\4_tiguan l\cam8.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\4_tiguan l\cam8.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\4_tiguan l\cam5.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\4_tiguan l\cam5.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\4_tiguan l\cam9.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\4_tiguan l\cam9.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\4_tiguan l\cam10.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\4_tiguan l\cam10.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\5_lounge\5_lounge_cam1.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\5_lounge\5_lounge_cam1.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\5_lounge\5_lounge_cam2.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\5_lounge\5_lounge_cam2.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\5_lounge\5_lounge_cam3.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\5_lounge\5_lounge_cam3.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\5_lounge\5_lounge_cam4.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\5_lounge\5_lounge_cam4.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\5_lounge\5_lounge_cam6.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\5_lounge\5_lounge_cam6.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\5_lounge\5_lounge_cam7.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\5_lounge\5_lounge_cam7.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\5_lounge\5_lounge_cam8.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\5_lounge\5_lounge_cam8.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\5_lounge\5_lounge_cam10.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\5_lounge\5_lounge_cam10.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam1.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam1.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam2.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam2.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam3.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam3.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam4.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam4.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam6.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam6.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam7.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam7.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam8.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam8.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam5.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam5.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam9.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam9.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam10.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\2_aplussuve\2_aplussuve_cam10.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\7_a7l\7_a7l_cam1.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\7_a7l\7_a7l_cam1.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\7_a7l\7_a7l_cam2.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\7_a7l\7_a7l_cam2.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\7_a7l\7_a7l_cam3.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\7_a7l\7_a7l_cam3.ebm 31169 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\7_a7l\7_a7l_cam4.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\7_a7l\7_a7l_cam4.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\7_a7l\7_a7l_cam6.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\7_a7l\7_a7l_cam6.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\7_a7l\7_a7l_cam7.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\7_a7l\7_a7l_cam7.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\7_a7l\7_a7l_cam8.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\7_a7l\7_a7l_cam8.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\7_a7l\7_a7l_cam9.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\7_a7l\7_a7l_cam9.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\7_a7l\7_a7l_cam5.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\7_a7l\7_a7l_cam5.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\7_a7l\7_a7l_cam10.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\7_a7l\7_a7l_cam10.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\6_id3\6_id3_cam1.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\6_id3\6_id3_cam1.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\6_id3\6_id3_cam2.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\6_id3\6_id3_cam2.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\6_id3\6_id3_cam3.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\6_id3\6_id3_cam3.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\6_id3\6_id3_cam4.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\6_id3\6_id3_cam4.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\6_id3\6_id3_cam6.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\6_id3\6_id3_cam6.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\6_id3\6_id3_cam7.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\6_id3\6_id3_cam7.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\6_id3\6_id3_cam8.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\6_id3\6_id3_cam8.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\6_id3\6_id3_cam9.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\6_id3\6_id3_cam9.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\6_id3\6_id3_cam5.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\6_id3\6_id3_cam5.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\6_id3\6_id3_cam10.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\6_id3\6_id3_cam10.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\1_asuve\1_asuve_cam1.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\1_asuve\1_asuve_cam1.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\1_asuve\1_asuve_cam3.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\1_asuve\1_asuve_cam3.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\1_asuve\1_asuve_cam4.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\1_asuve\1_asuve_cam4.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\1_asuve\1_asuve_cam6.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\1_asuve\1_asuve_cam6.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\1_asuve\1_asuve_cam7.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\1_asuve\1_asuve_cam7.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\1_asuve\1_asuve_cam8.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\1_asuve\1_asuve_cam8.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\1_asuve\1_asuve_cam2.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\1_asuve\1_asuve_cam2.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\1_asuve\1_asuve_cam5.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\1_asuve\1_asuve_cam5.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\1_asuve\1_asuve_cam9.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\1_asuve\1_asuve_cam9.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\1_asuve\1_asuve_cam10.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\1_asuve\1_asuve_cam10.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam1.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam1.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam2.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam2.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam3.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam3.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam4.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam4.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam6.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam6.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam7.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam7.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam8.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam8.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam5.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam5.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam9.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam9.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam10.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\3_tiguan coupe\3_tiguancoupe_cam10.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\19_tiguan nf\cam1.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\19_tiguan nf\cam1.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\19_tiguan nf\cam3.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\19_tiguan nf\cam3.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\19_tiguan nf\cam4.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\19_tiguan nf\cam4.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\19_tiguan nf\cam7.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\19_tiguan nf\cam7.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\19_tiguan nf\cam8.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\19_tiguan nf\cam8.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\19_tiguan nf\cam5.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\19_tiguan nf\cam5.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\19_tiguan nf\cam9.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\19_tiguan nf\cam9.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\19_tiguan nf\cam10.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\19_tiguan nf\cam10.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\19_tiguan nf\cam2.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\19_tiguan nf\cam2.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\19_tiguan nf\cam6_master.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\19_tiguan nf\cam6_master.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\20_a5\cam1.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\20_a5\cam1.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\20_a5\cam2_master.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\20_a5\cam2_master.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\20_a5\cam3.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\20_a5\cam3.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\20_a5\cam4.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\20_a5\cam4.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\20_a5\cam6.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\20_a5\cam6.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\20_a5\cam7.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\20_a5\cam7.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\20_a5\cam8.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\20_a5\cam8.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\20_a5\cam5.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\20_a5\cam5.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\20_a5\cam9.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\20_a5\cam9.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\20_a5\cam10.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\20_a5\cam10.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\23_audie5\cam1.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\23_audie5\cam1.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\23_audie5\cam2_master.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\23_audie5\cam2_master.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\23_audie5\cam3.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\23_audie5\cam3.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\23_audie5\cam4.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\23_audie5\cam4.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\23_audie5\cam6.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\23_audie5\cam6.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\23_audie5\cam7.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\23_audie5\cam7.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\23_audie5\cam8.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\23_audie5\cam8.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\23_audie5\cam9.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\23_audie5\cam9.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\23_audie5\cam5.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\23_audie5\cam5.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\23_audie5\cam10.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\23_audie5\cam10.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\27_e7\cam1.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\27_e7\cam1.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\27_e7\cam2_master.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\27_e7\cam2_master.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\27_e7\cam3.ebm
+12:55:08.291 [Debug] 78140: Load end c:\eines\dent check\data\mask\27_e7\cam3.ebm 31170 MB
+12:55:08.291 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\27_e7\cam4.ebm
+12:55:09.041 [Debug] 78140: Load end c:\eines\dent check\data\mask\27_e7\cam4.ebm 32359 MB
+12:55:09.041 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\27_e7\cam6.ebm
+12:55:09.556 [Debug] 78140: Load end c:\eines\dent check\data\mask\27_e7\cam6.ebm 31776 MB
+12:55:09.556 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\27_e7\cam7.ebm
+12:55:09.728 [Debug] 78140: Load end c:\eines\dent check\data\mask\27_e7\cam7.ebm 30935 MB
+12:55:09.728 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\27_e7\cam8.ebm
+12:55:09.728 [Debug] 78140: Load end c:\eines\dent check\data\mask\27_e7\cam8.ebm 30935 MB
+12:55:09.728 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\27_e7\cam5.ebm
+12:55:09.728 [Debug] 78140: Load end c:\eines\dent check\data\mask\27_e7\cam5.ebm 30935 MB
+12:55:09.728 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\27_e7\cam9.ebm
+12:55:09.728 [Debug] 78140: Load end c:\eines\dent check\data\mask\27_e7\cam9.ebm 30935 MB
+12:55:09.728 [Debug] 78140: Waiting for c:\eines\dent check\data\mask\27_e7\cam10.ebm
+12:55:09.728 [Debug] 78140: Load end c:\eines\dent check\data\mask\27_e7\cam10.ebm 30935 MB
+12:55:09.728 [Debug] 78140: DCK.Process.Load masks loaded(31717 ms) 30908 MB
+12:55:09.728 [Debug] 78140: DCK.Process.Load: Loading models 30908MB
+12:55:09.884 [Info] 78140: TByteMapManager.GetNumaIdeal: Creating TByteMapManagerMask(1600x1200) affinity FFFFFFFFFFFFFFFF 30768 MB
+12:55:09.884 [Info] 78140: TByteMapManager.GetNumaIdeal: Created TByteMapManagerMask(1600x1200) affinity FFFFFFFFFFFFFFFF 30769 MB
+12:55:09.884 [Info] 78140: TByteMapManager.GetNumaIdeal: Creating TByteMapManagerMask(800x600) affinity FFFFFFFFFFFFFFFF 30772 MB
+12:55:09.884 [Info] 78140: TByteMapManager.GetNumaIdeal: Created TByteMapManagerMask(800x600) affinity FFFFFFFFFFFFFFFF 30773 MB
+12:55:09.900 [Info] 78140: TByteMapManager.GetNumaIdeal: Creating TByteMapManagerMask(533x400) affinity FFFFFFFFFFFFFFFF 30773 MB
+12:55:09.900 [Info] 78140: TByteMapManager.GetNumaIdeal: Created TByteMapManagerMask(533x400) affinity FFFFFFFFFFFFFFFF 30773 MB
+12:55:10.056 [Info] 78140: TModelList.LoadFromXML: model ASUVE stereo P1 Left Frame 383 Camera 2 Pattern C:\Eines\Dent check\Data\Stereos\ID4\P1_1_cam2_1_383.elc | Right Frame 347 Camera 6 Pattern C:\Eines\Dent check\Data\Stereos\ID4\P1_2_cam6_1_347.elc
+12:55:10.337 [Info] 78140: TModelList.LoadFromXML: model ASUVE stereo P3 Left Frame 1221 Camera 2 Pattern C:\Eines\Dent check\Data\Stereos\ID4\P3_1_cam2_1_1221.elc | Right Frame 1186 Camera 6 Pattern C:\Eines\Dent check\Data\Stereos\ID4\P3_2_cam6_1_1186.elc
+12:55:11.337 [Info] 78140: TModelList.LoadFromXML: model A+SUVE stereo P1 Left Frame 405 Camera 3 Pattern C:\Eines\Dent check\Data\Stereos\Q5E\P1_1_cam3_2_405.elc | Right Frame 371 Camera 7 Pattern C:\Eines\Dent check\Data\Stereos\Q5E\P1_2_cam7_2_371.elc
+12:55:11.587 [Info] 78140: TModelList.LoadFromXML: model A+SUVE stereo P3 Left Frame 1133 Camera 3 Pattern C:\Eines\Dent check\Data\Stereos\Q5E\P3_1_cam3_2_1133.elc | Right Frame 1097 Camera 7 Pattern C:\Eines\Dent check\Data\Stereos\Q5E\P3_2_cam7_2_1097.elc
+12:55:13.430 [Info] 78140: TModelList.LoadFromXML: model Tiguan L stereo P1 Left Frame 422 Camera 2 Pattern C:\Eines\Dent check\Data\Stereos\TiguanL\P1_1_cam2_4_422.elc | Right Frame 387 Camera 6 Pattern C:\Eines\Dent check\Data\Stereos\TiguanL\P1_2_cam6_4_387.elc
+12:55:13.680 [Info] 78140: TModelList.LoadFromXML: model Tiguan L stereo P3 Left Frame 1223 Camera 2 Pattern C:\Eines\Dent check\Data\Stereos\TiguanL\P3_1_cam2_4_1223.elc | Right Frame 1189 Camera 6 Pattern C:\Eines\Dent check\Data\Stereos\TiguanL\P3_2_cam6_4_1189.elc
+12:55:14.649 [Info] 78140: TModelList.LoadFromXML: model Lounge stereo P1 Left Frame 387 Camera 2 Pattern C:\Eines\Dent check\Data\Stereos\ID6\P1_1_cam2_5_387.elc | Right Frame 352 Camera 6 Pattern C:\Eines\Dent check\Data\Stereos\ID6\P1_2_cam6_5_352.elc
+12:55:14.883 [Info] 78140: TModelList.LoadFromXML: model Lounge stereo P3 Left Frame 1262 Camera 2 Pattern C:\Eines\Dent check\Data\Stereos\ID6\P3_1_cam2_5_1262.elc | Right Frame 1227 Camera 6 Pattern C:\Eines\Dent check\Data\Stereos\ID6\P3_2_cam6_5_1227.elc
+12:55:15.805 [Info] 78140: TModelList.LoadFromXML: model NEO stereo P1 Left Frame 408 Camera 2 Pattern C:\Eines\Dent check\Data\Stereos\ID3\P1_1_cam2_6_408.elc | Right Frame 373 Camera 6 Pattern C:\Eines\Dent check\Data\Stereos\ID3\P1_2_cam6_6_373.elc
+12:55:16.055 [Info] 78140: TModelList.LoadFromXML: model NEO stereo P3 Left Frame 1190 Camera 2 Pattern C:\Eines\Dent check\Data\Stereos\ID3\P3_1_cam2_6_1190.elc | Right Frame 1155 Camera 6 Pattern C:\Eines\Dent check\Data\Stereos\ID3\P3_2_cam6_6_1155.elc
+12:55:17.023 [Info] 78140: TModelList.LoadFromXML: model A7L stereo P1 Left Frame 371 Camera 2 Pattern C:\Eines\Dent check\Data\Stereos\A7L\P1_1_cam2_7_371.elc | Right Frame 334 Camera 6 Pattern C:\Eines\Dent check\Data\Stereos\A7L\P1_2_cam6_7_334.elc
+12:55:17.273 [Info] 78140: TModelList.LoadFromXML: model A7L stereo P3 Left Frame 1271 Camera 2 Pattern C:\Eines\Dent check\Data\Stereos\A7L\P3_1_cam2_7_1271.elc | Right Frame 1235 Camera 6 Pattern C:\Eines\Dent check\Data\Stereos\A7L\P3_2_cam6_7_1235.elc
+12:55:24.002 [Debug] 78140: DCK.Process.Load models loaded(14277 ms) 32785MB
+12:55:24.002 [Debug] 78140: DCK.Process.Load Loading tokens 32785 MB
+12:55:24.018 [Debug] 78140: DCK.Process.Load tokens loaded(9 ms) 32785 MB
+12:55:24.018 [Debug] 78140: DCK.Process.Load: Loading vinstosave 32785MB
+12:55:24.018 [Debug] 78140: DCK.Process.Load: Loaded vinstosave 32785MB
+12:55:24.111 [Debug] 78140: Map size: 0
+12:55:24.111 [Debug] 78140: Map large size: 0
+12:55:24.111 [Debug] 78140: Map size for [0]FFFFFFFFFFFFFFFF: 0
+12:55:24.111 [Debug] 78140: Map size for [1]FFFFFFFFFFFFFFFF: 0
+12:55:24.111 [Debug] 78140: Map size for [0]00000001: 0
+12:55:24.111 [Debug] 78140: Map size for [1]00001000: 0
+12:55:24.111 [Debug] 78140: Map size for [0]00000002: 0
+12:55:24.111 [Debug] 78140: Map size for [1]00002000: 0
+12:55:24.111 [Debug] 78140: Map size for [0]00000004: 0
+12:55:24.111 [Debug] 78140: Map size for [1]00004000: 0
+12:55:24.111 [Debug] 78140: Map size for [0]00000008: 0
+12:55:24.111 [Debug] 78140: Map size for [1]00008000: 0
+12:55:24.111 [Debug] 78140: Map size for [0]00000010: 0
+12:55:24.111 [Debug] 78140: Map size for [1]00010000: 0
+12:55:24.111 [Debug] 78140: Map large size for [0]FFFFFFFFFFFFFFFF: 0
+12:55:24.111 [Debug] 78140: Map large size for [1]FFFFFFFFFFFFFFFF: 0
+12:55:24.111 [Debug] 78140: Map ideal size for [0][1600x1200]00000FFF: 100 [0 | 0]
+12:55:24.111 [Debug] 78140: Map ideal size for [1][1600x1200]00FFF000: 100 [0 | 0]
+12:55:24.111 [Debug] 78140: Map ideal size for [0][18222x1200]FFFFFFFFFFFFFFFF: 4 [0 | 0]
+12:55:24.111 [Debug] 78140: Map ideal size for [0][9111x600]FFFFFFFFFFFFFFFF: 2 [0 | 0]
+12:55:24.111 [Debug] 78140: Map ideal size for [0][6074x400]FFFFFFFFFFFFFFFF: 2 [0 | 0]
+12:55:24.111 [Debug] 78140: Map ideal size for [0][20043x1200]FFFFFFFFFFFFFFFF: 4 [0 | 0]
+12:55:24.111 [Debug] 78140: Map ideal size for [0][10022x600]FFFFFFFFFFFFFFFF: 2 [0 | 0]
+12:55:24.111 [Debug] 78140: Map ideal size for [0][6681x400]FFFFFFFFFFFFFFFF: 2 [0 | 0]
+12:55:24.111 [Debug] 78140: Map ideal size for [0][21230x1200]FFFFFFFFFFFFFFFF: 4 [0 | 0]
+12:55:24.111 [Debug] 78140: Map ideal size for [0][10615x600]FFFFFFFFFFFFFFFF: 2 [0 | 0]
+12:55:24.111 [Debug] 78140: Map ideal size for [0][7077x400]FFFFFFFFFFFFFFFF: 2 [0 | 0]
+12:55:24.111 [Debug] 78140: Map ideal size for [0][21071x1200]FFFFFFFFFFFFFFFF: 4 [0 | 0]
+12:55:24.111 [Debug] 78140: Map ideal size for [0][10536x600]FFFFFFFFFFFFFFFF: 2 [0 | 0]
+12:55:24.111 [Debug] 78140: Map ideal size for [0][7024x400]FFFFFFFFFFFFFFFF: 2 [0 | 0]
+12:55:24.111 [Debug] 78140: Map ideal size for [0][22182x1200]FFFFFFFFFFFFFFFF: 4 [0 | 0]
+12:55:24.111 [Debug] 78140: Map ideal size for [0][11091x600]FFFFFFFFFFFFFFFF: 2 [0 | 0]
+12:55:24.111 [Debug] 78140: Map ideal size for [0][7394x400]FFFFFFFFFFFFFFFF: 2 [0 | 0]
+12:55:24.111 [Debug] 78140: Map ideal size for [0][1600x1200]FFFFFFFFFFFFFFFF: 1 [0 | 0]
+12:55:24.111 [Debug] 78140: Map ideal size for [0][800x600]FFFFFFFFFFFFFFFF: 1 [0 | 0]
+12:55:24.111 [Debug] 78140: Map ideal size for [0][533x400]FFFFFFFFFFFFFFFF: 1 [0 | 0]
+12:55:24.111 [Debug] 78140: Map cache memory: 737 MB
+12:55:24.111 [Debug] 78140: DCK.Process.Load.Exit step 20(69598 ms)
+12:55:24.252 [Debug] 78140: DCK.Station.PartInPosition.Down: Id = 2 State = Waiting
+12:55:24.252 [Info] 78140: TStation.SetState: stationid 2 Waiting PIP Memory 32796 MB Cache 737
+12:55:49.263 [Debug] 78140: DCK.Station.PartInPosition: stationid 2 0 cameras ready

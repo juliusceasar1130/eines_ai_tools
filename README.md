@@ -128,6 +128,8 @@ python .claude/skills/eines-mask-loading-evaluator/scripts/analyze_mask.py <rest
 
 ### 环境要求
 
+- **Python 环境**: `py3.11eines` (Conda 环境)
+- **激活方式**: `conda activate py3.11eines`
 - Python 3.8+
 - Windows/Cygwin 环境
 

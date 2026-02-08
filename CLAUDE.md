@@ -6,6 +6,11 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 这是 Eines/DCK/ESPQI 视觉检测系统的日志分析工具集，用于分析汽车制造领域的视觉检测日志（车身表面缺陷检测 DCK、视觉质量检测 ESPQI）。
 
+## Environment
+
+- **Python 环境**: `py3.11eines` (Conda 环境)
+- **激活方式**: `conda activate py3.11eines`
+
 ## Common Commands
 
 ```bash
